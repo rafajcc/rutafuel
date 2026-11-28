@@ -32077,9 +32077,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 2,
-    "lat": 37.97025,
-    "lon": -2.383875,
+    "stationCount": 1,
+    "lat": 37.983278,
+    "lon": -2.333306,
     "postalCodes": [
       "18820"
     ]
@@ -45794,6 +45794,20 @@
     ]
   },
   {
+    "id": "4863",
+    "name": "Villatuerta",
+    "slug": "villatuerta-4863",
+    "provinceId": "31",
+    "provinceName": "Navarra",
+    "provinceSlug": "navarra-31",
+    "stationCount": 1,
+    "lat": 42.653583,
+    "lon": -2.004667,
+    "postalCodes": [
+      "31292"
+    ]
+  },
+  {
     "id": "3800",
     "name": "Villaturiel",
     "slug": "villaturiel-3800",
@@ -46059,20 +46073,6 @@
     "lon": -4.197889,
     "postalCodes": [
       "29713"
-    ]
-  },
-  {
-    "id": "3117",
-    "name": "Viñuelas",
-    "slug": "vinuelas-3117",
-    "provinceId": "19",
-    "provinceName": "Guadalajara",
-    "provinceSlug": "guadalajara-19",
-    "stationCount": 1,
-    "lat": 40.798111,
-    "lon": -3.345389,
-    "postalCodes": [
-      "19183"
     ]
   },
   {

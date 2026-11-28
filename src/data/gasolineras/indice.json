@@ -130,13 +130,13 @@
       "id": "18",
       "name": "Granada",
       "slug": "granada-18",
-      "stationCount": 289
+      "stationCount": 288
     },
     {
       "id": "19",
       "name": "Guadalajara",
       "slug": "guadalajara-19",
-      "stationCount": 94
+      "stationCount": 93
     },
     {
       "id": "21",
@@ -220,7 +220,7 @@
       "id": "31",
       "name": "Navarra",
       "slug": "navarra-31",
-      "stationCount": 255
+      "stationCount": 256
     },
     {
       "id": "32",
@@ -15922,7 +15922,7 @@
       "name": "Puebla de Don Fadrique",
       "slug": "puebla-de-don-fadrique-2808",
       "provinceId": "18",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "2010",
@@ -22603,6 +22603,13 @@
       "stationCount": 1
     },
     {
+      "id": "4863",
+      "name": "Villatuerta",
+      "slug": "villatuerta-4863",
+      "provinceId": "31",
+      "stationCount": 1
+    },
+    {
       "id": "3800",
       "name": "Villaturiel",
       "slug": "villaturiel-3800",
@@ -22733,13 +22740,6 @@
       "name": "Viñuela",
       "slug": "vinuela-4553",
       "provinceId": "29",
-      "stationCount": 1
-    },
-    {
-      "id": "3117",
-      "name": "Viñuelas",
-      "slug": "vinuelas-3117",
-      "provinceId": "19",
       "stationCount": 1
     },
     {
