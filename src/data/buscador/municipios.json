@@ -2320,9 +2320,9 @@
     "provinceId": "43",
     "provinceName": "Tarragona",
     "provinceSlug": "tarragona-43",
-    "stationCount": 1,
-    "lat": 41.192278,
-    "lon": 1.000139,
+    "stationCount": 2,
+    "lat": 41.202569,
+    "lon": 0.988403,
     "postalCodes": [
       "43365"
     ]
@@ -2717,9 +2717,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 47,
-    "lat": 38.358141,
-    "lon": -0.500513,
+    "stationCount": 48,
+    "lat": 38.359253,
+    "lon": -0.501866,
     "postalCodes": [
       "03005",
       "03006",
@@ -2737,7 +2737,8 @@
       "03113",
       "03114",
       "03540",
-      "03559"
+      "03559",
+      "03699"
     ]
   },
   {
@@ -35647,9 +35648,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 8,
-    "lat": 37.836837,
-    "lon": -0.789694,
+    "stationCount": 9,
+    "lat": 37.835398,
+    "lon": -0.79179,
     "postalCodes": [
       "30740"
     ]
