@@ -1,16 +1,16 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-11-29T12:50:22.989Z",
+  "generatedAt": "2026-11-29T21:32:18.588Z",
   "sources": [
     {
       "id": "MINETUR",
       "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-11-29T12:50:46.973Z",
+      "fetchedAt": "2026-11-29T21:32:39.983Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-11-29T13:50:23",
-      "sourceUpdatedAtRaw": "29/11/2026 13:50:23",
-      "recordsReceived": 11545,
-      "recordsProcessed": 11543,
+      "sourceUpdatedAt": "2026-11-29T22:32:18",
+      "sourceUpdatedAtRaw": "29/11/2026 22:32:18",
+      "recordsReceived": 11544,
+      "recordsProcessed": 11542,
       "recordsDiscarded": 2,
       "recordsWithoutCoordinates": 2,
       "duplicateRecords": 0
@@ -43,18 +43,18 @@
   ],
   "validation": {
     "ok": true,
-    "checkedAt": "2026-11-29T12:50:22.989Z",
+    "checkedAt": "2026-11-29T21:32:18.588Z",
     "checks": [
       {
         "name": "registros-mínimos",
         "ok": true,
-        "detail": "11543 estaciones válidas",
+        "detail": "11542 estaciones válidas",
         "severity": "error"
       },
       {
         "name": "identificadores-únicos",
         "ok": true,
-        "detail": "11543 IDs únicos para 11543 estaciones",
+        "detail": "11542 IDs únicos para 11542 estaciones",
         "severity": "error"
       },
       {
@@ -96,19 +96,19 @@
       {
         "name": "variación-vs-anterior",
         "ok": true,
-        "detail": "0.03% de variación respecto a 11540 estaciones",
+        "detail": "0.01% de variación respecto a 11543 estaciones",
         "severity": "error"
       },
       {
         "name": "fecha-fuente-no-regresiva",
         "ok": true,
-        "detail": "fuente anterior 2026-11-28T22:29:47, actual 2026-11-29T13:50:23",
+        "detail": "fuente anterior 2026-11-29T13:50:23, actual 2026-11-29T22:32:18",
         "severity": "warning"
       },
       {
         "name": "fichero-maestro",
         "ok": true,
-        "detail": "estaciones.json con 11543 registros",
+        "detail": "estaciones.json con 11542 registros",
         "severity": "error"
       },
       {
@@ -120,7 +120,7 @@
       {
         "name": "índices-coherentes",
         "ok": true,
-        "detail": "11543 estaciones indexadas",
+        "detail": "11542 estaciones indexadas",
         "severity": "error"
       },
       {
@@ -234,7 +234,7 @@
       {
         "name": "rutas-indice-coherente",
         "ok": true,
-        "detail": "11543 gasolineras y 12150 cargadores en 928 celdas",
+        "detail": "11542 gasolineras y 12150 cargadores en 928 celdas",
         "severity": "error"
       },
       {
@@ -246,7 +246,7 @@
     ]
   },
   "totals": {
-    "stations": 11543,
+    "stations": 11542,
     "provinces": 52,
     "municipalities": 3261,
     "discarded": 2,

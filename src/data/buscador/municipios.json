@@ -25071,9 +25071,9 @@
     "provinceId": "35",
     "provinceName": "Las Palmas",
     "provinceSlug": "las-palmas-35",
-    "stationCount": 5,
-    "lat": 27.786844,
-    "lon": -15.706,
+    "stationCount": 4,
+    "lat": 27.788445,
+    "lon": -15.704653,
     "postalCodes": [
       "35120",
       "35130",

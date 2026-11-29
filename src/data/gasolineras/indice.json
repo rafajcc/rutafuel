@@ -172,7 +172,7 @@
       "id": "35",
       "name": "Las Palmas",
       "slug": "las-palmas-35",
-      "stationCount": 256
+      "stationCount": 255
     },
     {
       "id": "24",
@@ -12513,7 +12513,7 @@
       "name": "Mogán",
       "slug": "mogan-5245",
       "provinceId": "35",
-      "stationCount": 5
+      "stationCount": 4
     },
     {
       "id": "7129",
