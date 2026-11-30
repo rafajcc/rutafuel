@@ -2,7 +2,10 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import {
   RIPREE_HEADERS,
+  RIPREE_REQUEST_BODY,
+  RIPREE_URL,
   decodeRipree,
+  fetchRipree,
   normalizeConnectorType,
   normalizeRipree,
   parseRipreeCsv,
@@ -159,5 +162,39 @@ describe('RIPREE: normalización', () => {
     const unusual = [row({ 22: 'NUEVO_TIPO' }), row({ 14: 'INST-2', 22: 'NUEVO_TIPO' })];
     const result = normalizeRipree(parseRipreeCsv(csv(unusual)));
     assert.equal(result.warnings.filter((warning) => warning.includes('NUEVO_TIPO')).length, 1);
+  });
+});
+
+describe('RIPREE: descarga', () => {
+  it('declara el POST como JSON para que el exportador no responda 500', async () => {
+    const originalFetch = globalThis.fetch;
+    let captured: { url: string; init?: RequestInit } | undefined;
+    const text = csv([row()]);
+
+    globalThis.fetch = (async (...args: Parameters<typeof fetch>) => {
+      const [input, init] = args;
+      captured = { url: String(input), init };
+      return new Response(Buffer.from(text, 'utf8'), {
+        status: 200,
+        headers: {
+          'content-type': 'text/csv',
+          'content-disposition': 'attachment; filename="RIPREE_20261120_131100.csv"',
+        },
+      });
+    }) as typeof fetch;
+
+    try {
+      const fetched = await fetchRipree();
+      assert.equal(captured?.url, RIPREE_URL);
+      assert.equal(captured?.init?.method, 'POST');
+      assert.equal(captured?.init?.body, RIPREE_REQUEST_BODY);
+      const headers = captured?.init?.headers as Record<string, string>;
+      assert.equal(headers['content-type'], 'application/json');
+      assert.equal(fetched.text, text);
+      assert.equal(fetched.sourceUpdatedAt, '2026-11-20T13:11:00');
+      assert.equal(fetched.sourceUpdatedAtRaw, '20261120_131100');
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
   });
 });

@@ -248,10 +248,10 @@ export function normalizeStations(records: RawRecord[]): NormalizeResult {
   return { stations, discarded, duplicateIds, warnings, withoutCoordinates, invalidPrices };
 }
 
-/** Fecha de actualización declarada por la fuente: "dd/MM/yyyy HH:mm:ss". */
+/** Fecha de actualización declarada por la fuente: "dd/MM/yyyy HH:mm:ss" (MINETUR omite el cero inicial de la hora). */
 export function parseSourceDate(raw: unknown): { iso: string; raw: string } | null {
   if (typeof raw !== 'string') return null;
-  const match = raw.trim().match(/^(\d{2})\/(\d{2})\/(\d{4})\s+(\d{2}):(\d{2}):(\d{2})$/);
+  const match = raw.trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{1,2}):(\d{1,2})$/);
   if (!match) return null;
   const [, day, month, year, hour, minute, second] = match.map(Number);
   if (month! < 1 || month! > 12 || day! < 1 || day! > 31) return null;

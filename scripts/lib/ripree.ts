@@ -555,6 +555,8 @@ export async function fetchRipree(options: RipreeFetchOptions = {}): Promise<Rip
     ...httpOptions,
     method: 'POST',
     body: RIPREE_REQUEST_BODY,
+    // El exportador responde 500 si el POST no se declara como JSON.
+    headers: { ...httpOptions.headers, 'content-type': 'application/json' },
     maxBytes: httpOptions.maxBytes ?? 80 * 1024 * 1024,
     timeoutMs: httpOptions.timeoutMs ?? 300_000,
   });

@@ -64,6 +64,20 @@ describe('normalización de la API del Ministerio', () => {
       iso: '2026-11-26T14:24:06',
       raw: '26/11/2026 14:24:06',
     });
+    // MINETUR publica la hora sin cero inicial durante la madrugada (fallo real del 29-30/11/2026).
+    assert.deepEqual(parseSourceDate('29/11/2026 3:45:36'), {
+      iso: '2026-11-29T03:45:36',
+      raw: '29/11/2026 3:45:36',
+    });
+    assert.deepEqual(parseSourceDate('30/11/2026 4:04:20'), {
+      iso: '2026-11-30T04:04:20',
+      raw: '30/11/2026 4:04:20',
+    });
     assert.equal(parseSourceDate('no-fecha'), null);
+  });
+
+  it('acepta la hora de un dígito al validar la respuesta completa', () => {
+    const result = validateResponse({ ...fixture, Fecha: '30/11/2026 4:04:20' });
+    assert.equal(result.sourceDate.iso, '2026-11-30T04:04:20');
   });
 });
