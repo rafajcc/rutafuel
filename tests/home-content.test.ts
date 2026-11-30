@@ -45,6 +45,27 @@ describe('contenido de la portada y las fichas de carburantes', () => {
     }
   });
 
+  it('cambia el resumen al modo de recarga eléctrica', async () => {
+    const home = await source('src/pages/index.astro');
+    for (const token of [
+      'data-mode-panel="fuel"',
+      'data-mode-panel="electric"',
+      'Resumen de recarga',
+      'cargadores.totals.points',
+      'chargingConnectors.map',
+      'connectorLabel(connector.type)',
+    ]) {
+      assert.ok(home.includes(token), `falta en el resumen de recarga: ${token}`);
+    }
+  });
+
+  it('no deja un hueco vacío entre la cabecera y el contenido', async () => {
+    const layout = await source('src/layouts/BaseLayout.astro');
+    assert.ok(!layout.includes('ad-slot hidden sm:block'));
+    assert.ok(layout.includes('data-ad-slot="cabecera"'));
+    assert.match(layout, /<main class="[^"]*\bpt-4\b/);
+  });
+
   it('muestra el ranking de provincias en las fichas de provincia y municipio', async () => {
     const component = await source('src/components/CheapestProvinces.astro');
     assert.ok(component.includes('provincePages'));

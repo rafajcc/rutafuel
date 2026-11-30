@@ -8,7 +8,15 @@ import {
   mineturSource,
   resumen,
 } from '../lib/page-data.js';
+import { connectorLabel } from '../lib/charging.js';
 import { formatPrice, FUEL_KEYS, FUEL_LABELS } from '../lib/fuels.js';
+
+const number = (value: number) => value.toLocaleString('es-ES');
+const power = (value: number) =>
+  `${value.toLocaleString('es-ES', { maximumFractionDigits: 2 })} kW`;
+const chargingConnectors = [...cargadores.connectors]
+  .sort((a, b) => b.stationCount - a.stationCount)
+  .slice(0, 3);
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -45,34 +53,91 @@ const structuredData = {
     />
   </div>
 
-  <section aria-labelledby="resumen" class="mt-8">
-    <h2 id="resumen" class="text-xl font-semibold">Resumen de precios</h2>
-    <div class="mt-4 overflow-hidden rounded-xl bg-white dark:bg-slate-900">
-      <table class="w-full text-sm">
-        <caption class="sr-only">Precios mínimos y medios por tipo de combustible, en euros por litro</caption>
-        <thead class="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-800">
-          <tr>
-            <th scope="col" class="px-4 py-2 text-left font-medium">Combustible</th>
-            <th scope="col" class="px-4 py-2 text-right font-medium">Mínimo</th>
-            <th scope="col" class="px-4 py-2 text-right font-medium">Medio</th>
-          </tr>
-        </thead>
-        <tbody>
-          {
-            FUEL_KEYS.map((key) => (
-              <tr class="border-b border-slate-100 last:border-0 dark:border-slate-800">
-                <th scope="row" class="px-4 py-2 text-left font-medium">{FUEL_LABELS[key]}</th>
-                <td class="px-4 py-2 text-right font-semibold tabular-nums">
-                  {formatPrice(resumen.prices[key].min)} €/l
-                </td>
-                <td class="px-4 py-2 text-right font-semibold tabular-nums">
-                  {formatPrice(resumen.prices[key].avg)} €/l
-                </td>
-              </tr>
-            ))
-          }
-        </tbody>
-      </table>
+  <section class="mt-8">
+    <div data-mode-panel="fuel">
+      <h2 id="resumen" class="text-xl font-semibold">Resumen de precios</h2>
+      <div class="mt-4 overflow-hidden rounded-xl bg-white dark:bg-slate-900">
+        <table class="w-full text-sm">
+          <caption class="sr-only">Precios mínimos y medios por tipo de combustible, en euros por litro</caption>
+          <thead class="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-800">
+            <tr>
+              <th scope="col" class="px-4 py-2 text-left font-medium">Combustible</th>
+              <th scope="col" class="px-4 py-2 text-right font-medium">Mínimo</th>
+              <th scope="col" class="px-4 py-2 text-right font-medium">Medio</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              FUEL_KEYS.map((key) => (
+                <tr class="border-b border-slate-100 last:border-0 dark:border-slate-800">
+                  <th scope="row" class="px-4 py-2 text-left font-medium">{FUEL_LABELS[key]}</th>
+                  <td class="px-4 py-2 text-right font-semibold tabular-nums">
+                    {formatPrice(resumen.prices[key].min)} €/l
+                  </td>
+                  <td class="px-4 py-2 text-right font-semibold tabular-nums">
+                    {formatPrice(resumen.prices[key].avg)} €/l
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-mode-panel="electric" hidden>
+      <h2 id="resumen-recarga" class="text-xl font-semibold">Resumen de recarga</h2>
+      <div class="mt-4 overflow-hidden rounded-xl bg-white dark:bg-slate-900">
+        <dl class="grid grid-cols-2 gap-px bg-slate-100 dark:bg-slate-800 sm:grid-cols-4">
+          <div class="bg-white px-4 py-3 dark:bg-slate-900">
+            <dt class="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">Instalaciones</dt>
+            <dd class="mt-1 text-lg font-semibold tabular-nums">{number(cargadores.totals.stations)}</dd>
+          </div>
+          <div class="bg-white px-4 py-3 dark:bg-slate-900">
+            <dt class="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">Puntos de recarga</dt>
+            <dd class="mt-1 text-lg font-semibold tabular-nums">{number(cargadores.totals.points)}</dd>
+          </div>
+          <div class="bg-white px-4 py-3 dark:bg-slate-900">
+            <dt class="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">Potencia media</dt>
+            <dd class="mt-1 text-lg font-semibold tabular-nums">{power(cargadores.power.avg)}</dd>
+          </div>
+          <div class="bg-white px-4 py-3 dark:bg-slate-900">
+            <dt class="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">Potencia máxima</dt>
+            <dd class="mt-1 text-lg font-semibold tabular-nums">{power(cargadores.power.max)}</dd>
+          </div>
+        </dl>
+        <table class="w-full text-sm">
+          <caption class="sr-only">Instalaciones por tipo de conector y potencia máxima declarada</caption>
+          <thead class="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-800">
+            <tr>
+              <th scope="col" class="px-4 py-2 text-left font-medium">Conector</th>
+              <th scope="col" class="px-4 py-2 text-right font-medium">Instalaciones</th>
+              <th scope="col" class="px-4 py-2 text-right font-medium">Potencia máx.</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              chargingConnectors.map((connector) => (
+                <tr class="border-b border-slate-100 last:border-0 dark:border-slate-800">
+                  <th scope="row" class="px-4 py-2 text-left font-medium">
+                    {connectorLabel(connector.type)}
+                  </th>
+                  <td class="px-4 py-2 text-right font-semibold tabular-nums">
+                    {number(connector.stationCount)}
+                  </td>
+                  <td class="px-4 py-2 text-right font-semibold tabular-nums">
+                    {power(connector.maxPowerKw)}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+        Instalaciones y puntos publicados por RIPREE. La potencia es la declarada por la fuente y no
+        implica disponibilidad en tiempo real.
+      </p>
     </div>
   </section>
 
