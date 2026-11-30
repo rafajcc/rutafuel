@@ -1,14 +1,14 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-11-29T21:32:18.588Z",
-  "sourceUpdatedAt": "2026-11-29T22:32:18",
+  "generatedAt": "2026-11-30T14:46:12.320Z",
+  "sourceUpdatedAt": "2026-11-30T15:46:12",
   "totals": {
-    "stations": 11542,
+    "stations": 11548,
     "provinces": 52,
-    "municipalities": 3261,
-    "discarded": 2,
+    "municipalities": 3262,
+    "discarded": 1,
     "duplicates": 0,
-    "withoutCoordinates": 2,
+    "withoutCoordinates": 1,
     "chargingStations": 12150,
     "chargingPoints": 36052,
     "chargingDuplicates": 0,
@@ -16,41 +16,41 @@
   },
   "prices": {
     "g95": {
-      "count": 10974,
+      "count": 10978,
       "min": 1.15,
       "max": 2.099,
-      "avg": 1.492
+      "avg": 1.486
     },
     "g98": {
-      "count": 5516,
+      "count": 5519,
       "min": 1.238,
       "max": 2.5,
-      "avg": 1.688
+      "avg": 1.683
     },
     "goa": {
-      "count": 11322,
-      "min": 1.299,
+      "count": 11328,
+      "min": 1.149,
       "max": 2.119,
-      "avg": 1.723
+      "avg": 1.718
     },
     "gop": {
-      "count": 5915,
+      "count": 5884,
       "min": 1.459,
       "max": 2.179,
-      "avg": 1.821
+      "avg": 1.816
     },
     "glp": {
       "count": 1007,
       "min": 0.85,
       "max": 1.339,
-      "avg": 1.135
+      "avg": 1.136
     }
   },
   "quality": {
     "recordsWithoutPrices": 156,
     "invalidPrices": 0,
-    "discarded": 2,
+    "discarded": 1,
     "duplicates": 0,
-    "withoutCoordinates": 2
+    "withoutCoordinates": 1
   }
 }

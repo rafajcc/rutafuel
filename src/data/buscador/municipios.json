@@ -4802,10 +4802,11 @@
     "provinceId": "01",
     "provinceName": "Araba / Álava",
     "provinceSlug": "araba-alava-01",
-    "stationCount": 1,
-    "lat": 42.876861,
-    "lon": -2.616361,
+    "stationCount": 2,
+    "lat": 42.909139,
+    "lon": -2.627944,
     "postalCodes": [
+      "01510",
       "01520"
     ]
   },
@@ -13415,9 +13416,9 @@
     "provinceId": "12",
     "provinceName": "Castellón / Castelló",
     "provinceSlug": "castellon-castello-12",
-    "stationCount": 1,
-    "lat": 39.795694,
-    "lon": -0.181361,
+    "stationCount": 2,
+    "lat": 39.787139,
+    "lon": -0.181041,
     "postalCodes": [
       "12592"
     ]
@@ -29361,9 +29362,9 @@
     "provinceId": "35",
     "provinceName": "Las Palmas",
     "provinceSlug": "las-palmas-35",
-    "stationCount": 56,
-    "lat": 28.105059,
-    "lon": -15.440918,
+    "stationCount": 57,
+    "lat": 28.104934,
+    "lon": -15.44095,
     "postalCodes": [
       "35001",
       "35002",
@@ -29571,6 +29572,20 @@
     "lon": -6.524778,
     "postalCodes": [
       "24470"
+    ]
+  },
+  {
+    "id": "4531",
+    "name": "Parauta",
+    "slug": "parauta-4531",
+    "provinceId": "29",
+    "provinceName": "Málaga",
+    "provinceSlug": "malaga-29",
+    "stationCount": 1,
+    "lat": 36.670389,
+    "lon": -5.118194,
+    "postalCodes": [
+      "29451"
     ]
   },
   {
@@ -35305,9 +35320,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 13,
-    "lat": 37.803801,
-    "lon": -0.827771,
+    "stationCount": 14,
+    "lat": 37.80391,
+    "lon": -0.828526,
     "postalCodes": [
       "30370",
       "30720",
@@ -42075,9 +42090,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 18,
-    "lat": 40.183929,
-    "lon": -3.675089,
+    "stationCount": 19,
+    "lat": 40.183319,
+    "lon": -3.674577,
     "postalCodes": [
       "28340"
     ]
