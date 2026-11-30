@@ -1,7 +1,7 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-11-30T14:46:12.320Z",
-  "sourceUpdatedAt": "2026-11-30T15:46:12",
+  "generatedAt": "2026-11-30T17:39:54.460Z",
+  "sourceUpdatedAt": "2026-11-30T18:39:54",
   "totals": {
     "stations": 11548,
     "provinces": 52,
@@ -9,8 +9,8 @@
     "discarded": 1,
     "duplicates": 0,
     "withoutCoordinates": 1,
-    "chargingStations": 12150,
-    "chargingPoints": 36052,
+    "chargingStations": 12177,
+    "chargingPoints": 36196,
     "chargingDuplicates": 0,
     "malformedRipreeRows": 0
   },
@@ -19,7 +19,7 @@
       "count": 10978,
       "min": 1.15,
       "max": 2.099,
-      "avg": 1.486
+      "avg": 1.485
     },
     "g98": {
       "count": 5519,
@@ -31,13 +31,13 @@
       "count": 11328,
       "min": 1.149,
       "max": 2.119,
-      "avg": 1.718
+      "avg": 1.717
     },
     "gop": {
-      "count": 5884,
+      "count": 5893,
       "min": 1.459,
       "max": 2.179,
-      "avg": 1.816
+      "avg": 1.815
     },
     "glp": {
       "count": 1007,

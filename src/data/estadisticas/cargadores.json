@@ -1,52 +1,52 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-11-30T14:46:12.320Z",
-  "sourceUpdatedAt": "2026-11-20T13:11:00",
+  "generatedAt": "2026-11-30T17:39:54.460Z",
+  "sourceUpdatedAt": "2026-11-30T18:41:08",
   "totals": {
-    "stations": 12150,
-    "points": 36052,
+    "stations": 12177,
+    "points": 36196,
     "maxPowerKw": 1000,
     "duplicatesRemoved": 0,
     "malformedRipreeRows": 0
   },
   "bySource": {
     "MINETUR": 0,
-    "RIPREE": 12150,
+    "RIPREE": 12177,
     "OCM": 0
   },
   "power": {
-    "count": 12150,
+    "count": 12177,
     "min": 0.06,
     "max": 1000,
-    "avg": 50.05
+    "avg": 50.19
   },
   "status": {
     "unknown": 12114,
-    "operational": 36,
+    "operational": 63,
     "out-of-service": 0
   },
   "accessibility": {
     "yes": 1117,
     "no": 185,
-    "unknown": 10848
+    "unknown": 10875
   },
   "connectors": [
     {
       "type": "TYPE2",
-      "stationCount": 9961,
-      "connectorCount": 10440,
+      "stationCount": 9973,
+      "connectorCount": 10453,
       "maxPowerKw": 200
     },
     {
       "type": "CCS2",
-      "stationCount": 5358,
-      "connectorCount": 5654,
+      "stationCount": 5374,
+      "connectorCount": 5674,
       "maxPowerKw": 1000
     },
     {
       "type": "CHADEMO",
-      "stationCount": 3278,
-      "connectorCount": 3308,
+      "stationCount": 3281,
+      "connectorCount": 3311,
       "maxPowerKw": 300
     },
     {
@@ -126,6 +126,6 @@
     "withoutCoordinates": 0,
     "withoutPower": 0,
     "unknownStatus": 12114,
-    "unknownAccess": 10848
+    "unknownAccess": 10875
   }
 }

@@ -4,24 +4,24 @@
       "id": "albacete",
       "name": "Albacete",
       "slug": "albacete-albacete",
-      "stationCount": 90,
-      "pointCount": 313,
+      "stationCount": 91,
+      "pointCount": 321,
       "maxPowerKw": 360,
       "center": {
-        "lat": 38.97781,
-        "lon": -1.862531
+        "lat": 38.978656,
+        "lon": -1.862196
       }
     },
     {
       "id": "alicante-alacant",
       "name": "Alicante/Alacant",
       "slug": "alicante-alacant-alicante-alacant",
-      "stationCount": 670,
-      "pointCount": 1887,
+      "stationCount": 671,
+      "pointCount": 1889,
       "maxPowerKw": 1000,
       "center": {
-        "lat": 38.426158,
-        "lon": -0.463858
+        "lat": 38.4254,
+        "lon": -0.464291
       }
     },
     {
@@ -88,24 +88,24 @@
       "id": "balears-illes",
       "name": "Balears, Illes",
       "slug": "balears-illes-balears-illes",
-      "stationCount": 536,
-      "pointCount": 1029,
+      "stationCount": 537,
+      "pointCount": 1035,
       "maxPowerKw": 350,
       "center": {
-        "lat": 39.613152,
-        "lon": 2.926924
+        "lat": 39.612999,
+        "lon": 2.926262
       }
     },
     {
       "id": "barcelona",
       "name": "Barcelona",
       "slug": "barcelona-barcelona",
-      "stationCount": 1534,
-      "pointCount": 5180,
+      "stationCount": 1538,
+      "pointCount": 5208,
       "maxPowerKw": 400,
       "center": {
-        "lat": 41.483165,
-        "lon": 2.105623
+        "lat": 41.483079,
+        "lon": 2.105587
       }
     },
     {
@@ -136,24 +136,24 @@
       "id": "caceres",
       "name": "Cáceres",
       "slug": "caceres-caceres",
-      "stationCount": 154,
-      "pointCount": 377,
+      "stationCount": 155,
+      "pointCount": 379,
       "maxPowerKw": 360,
       "center": {
-        "lat": 39.753376,
-        "lon": -6.172469
+        "lat": 39.75167,
+        "lon": -6.173789
       }
     },
     {
       "id": "cadiz",
       "name": "Cádiz",
       "slug": "cadiz-cadiz",
-      "stationCount": 252,
-      "pointCount": 781,
+      "stationCount": 253,
+      "pointCount": 799,
       "maxPowerKw": 360,
       "center": {
-        "lat": 36.51912,
-        "lon": -6.006211
+        "lat": 36.518921,
+        "lon": -6.006858
       }
     },
     {
@@ -256,24 +256,24 @@
       "id": "girona",
       "name": "Girona",
       "slug": "girona-girona",
-      "stationCount": 359,
-      "pointCount": 942,
+      "stationCount": 360,
+      "pointCount": 945,
       "maxPowerKw": 350,
       "center": {
-        "lat": 42.04944,
-        "lon": 2.806119
+        "lat": 42.049211,
+        "lon": 2.806132
       }
     },
     {
       "id": "granada",
       "name": "Granada",
       "slug": "granada-granada",
-      "stationCount": 207,
-      "pointCount": 715,
+      "stationCount": 210,
+      "pointCount": 721,
       "maxPowerKw": 400,
       "center": {
-        "lat": 37.16583,
-        "lon": -3.545525
+        "lat": 37.165527,
+        "lon": -3.546616
       }
     },
     {
@@ -352,48 +352,48 @@
       "id": "lugo",
       "name": "Lugo",
       "slug": "lugo-lugo",
-      "stationCount": 81,
-      "pointCount": 220,
+      "stationCount": 82,
+      "pointCount": 222,
       "maxPowerKw": 360,
       "center": {
-        "lat": 43.070045,
-        "lon": -7.49441
+        "lat": 43.066635,
+        "lon": -7.493182
       }
     },
     {
       "id": "madrid",
       "name": "Madrid",
       "slug": "madrid-madrid",
-      "stationCount": 1390,
-      "pointCount": 4777,
+      "stationCount": 1394,
+      "pointCount": 4788,
       "maxPowerKw": 750,
       "center": {
-        "lat": 40.428432,
-        "lon": -3.709398
+        "lat": 40.428421,
+        "lon": -3.709332
       }
     },
     {
       "id": "malaga",
       "name": "Málaga",
       "slug": "malaga-malaga",
-      "stationCount": 352,
-      "pointCount": 983,
+      "stationCount": 353,
+      "pointCount": 987,
       "maxPowerKw": 360,
       "center": {
-        "lat": 36.672099,
-        "lon": -4.567282
+        "lat": 36.67164,
+        "lon": -4.568207
       }
     },
     {
       "id": "murcia",
       "name": "Murcia",
       "slug": "murcia-murcia",
-      "stationCount": 323,
-      "pointCount": 894,
+      "stationCount": 324,
+      "pointCount": 896,
       "maxPowerKw": 1000,
       "center": {
-        "lat": 37.897691,
-        "lon": -1.191623
+        "lat": 37.897815,
+        "lon": -1.191497
       }
     },
     {
@@ -412,12 +412,12 @@
       "id": "ourense",
       "name": "Ourense",
       "slug": "ourense-ourense",
-      "stationCount": 62,
-      "pointCount": 154,
-      "maxPowerKw": 400,
+      "stationCount": 63,
+      "pointCount": 164,
+      "maxPowerKw": 600,
       "center": {
-        "lat": 42.243953,
-        "lon": -7.695352
+        "lat": 42.244557,
+        "lon": -7.697352
       }
     },
     {
@@ -496,24 +496,24 @@
       "id": "segovia",
       "name": "Segovia",
       "slug": "segovia-segovia",
-      "stationCount": 64,
-      "pointCount": 148,
-      "maxPowerKw": 300,
+      "stationCount": 65,
+      "pointCount": 158,
+      "maxPowerKw": 360,
       "center": {
-        "lat": 41.058513,
-        "lon": -4.061314
+        "lat": 41.056346,
+        "lon": -4.062049
       }
     },
     {
       "id": "sevilla",
       "name": "Sevilla",
       "slug": "sevilla-sevilla",
-      "stationCount": 377,
-      "pointCount": 1051,
+      "stationCount": 379,
+      "pointCount": 1065,
       "maxPowerKw": 400,
       "center": {
-        "lat": 37.370434,
-        "lon": -5.897786
+        "lat": 37.370529,
+        "lon": -5.898246
       }
     },
     {
@@ -568,23 +568,23 @@
       "id": "valencia-valencia",
       "name": "Valencia/València",
       "slug": "valencia-valencia-valencia-valencia",
-      "stationCount": 704,
-      "pointCount": 2038,
+      "stationCount": 706,
+      "pointCount": 2052,
       "maxPowerKw": 360,
       "center": {
-        "lat": 39.373353,
-        "lon": -0.431673
+        "lat": 39.37296,
+        "lon": -0.431324
       }
     },
     {
       "id": "valladolid",
       "name": "Valladolid",
       "slug": "valladolid-valladolid",
-      "stationCount": 151,
-      "pointCount": 435,
+      "stationCount": 152,
+      "pointCount": 439,
       "maxPowerKw": 400,
       "center": {
-        "lat": 41.608144,
+        "lat": 41.608531,
         "lon": -4.735662
       }
     },
@@ -619,12 +619,12 @@
       "name": "Albacete",
       "slug": "albacete-albacete-albacete",
       "provinceId": "albacete",
-      "stationCount": 41,
-      "pointCount": 191,
+      "stationCount": 42,
+      "pointCount": 199,
       "maxPowerKw": 350,
       "center": {
-        "lat": 38.998109,
-        "lon": -1.866757
+        "lat": 38.999459,
+        "lon": -1.865932
       }
     },
     {
@@ -1633,12 +1633,12 @@
       "name": "Orihuela",
       "slug": "orihuela-alicante-alacant-orihuela",
       "provinceId": "alicante-alacant",
-      "stationCount": 38,
-      "pointCount": 86,
+      "stationCount": 39,
+      "pointCount": 88,
       "maxPowerKw": 350,
       "center": {
-        "lat": 38.017686,
-        "lon": -0.854737
+        "lat": 38.015134,
+        "lon": -0.852168
       }
     },
     {
@@ -1923,8 +1923,8 @@
       "pointCount": 105,
       "maxPowerKw": 150,
       "center": {
-        "lat": 37.986608,
-        "lon": -0.689911
+        "lat": 37.986592,
+        "lon": -0.689888
       }
     },
     {
@@ -3817,12 +3817,12 @@
       "name": "Calvià",
       "slug": "calvia-balears-illes-calvia",
       "provinceId": "balears-illes",
-      "stationCount": 50,
-      "pointCount": 98,
+      "stationCount": 51,
+      "pointCount": 104,
       "maxPowerKw": 150,
       "center": {
-        "lat": 39.520631,
-        "lon": 2.520341
+        "lat": 39.520841,
+        "lon": 2.521341
       }
     },
     {
@@ -4467,12 +4467,12 @@
       "name": "Barcelona",
       "slug": "barcelona-barcelona-barcelona",
       "provinceId": "barcelona",
-      "stationCount": 582,
-      "pointCount": 2459,
+      "stationCount": 585,
+      "pointCount": 2487,
       "maxPowerKw": 175,
       "center": {
-        "lat": 41.394495,
-        "lon": 2.160565
+        "lat": 41.39453,
+        "lon": 2.160582
       }
     },
     {
@@ -4688,12 +4688,12 @@
       "name": "Cànoves i Samalús",
       "slug": "canoves-i-samalus-barcelona-canoves-i-samalus",
       "provinceId": "barcelona",
-      "stationCount": 7,
-      "pointCount": 22,
+      "stationCount": 6,
+      "pointCount": 19,
       "maxPowerKw": 55,
       "center": {
-        "lat": 41.649159,
-        "lon": 2.339788
+        "lat": 41.641637,
+        "lon": 2.349428
       }
     },
     {
@@ -5403,12 +5403,12 @@
       "name": "Moià",
       "slug": "moia-barcelona-moia",
       "provinceId": "barcelona",
-      "stationCount": 2,
-      "pointCount": 6,
-      "maxPowerKw": 50,
+      "stationCount": 3,
+      "pointCount": 7,
+      "maxPowerKw": 150,
       "center": {
-        "lat": 41.810488,
-        "lon": 2.096104
+        "lat": 41.809952,
+        "lon": 2.09969
       }
     },
     {
@@ -5936,12 +5936,12 @@
       "name": "Sant Cugat del Vallès",
       "slug": "sant-cugat-del-valles-barcelona-sant-cugat-del-valles",
       "provinceId": "barcelona",
-      "stationCount": 27,
-      "pointCount": 109,
+      "stationCount": 28,
+      "pointCount": 111,
       "maxPowerKw": 200,
       "center": {
-        "lat": 41.476644,
-        "lon": 2.067628
+        "lat": 41.476819,
+        "lon": 2.066992
       }
     },
     {
@@ -8042,12 +8042,12 @@
       "name": "Cáceres",
       "slug": "caceres-caceres-caceres",
       "provinceId": "caceres",
-      "stationCount": 21,
-      "pointCount": 64,
+      "stationCount": 22,
+      "pointCount": 66,
       "maxPowerKw": 190,
       "center": {
-        "lat": 39.48109,
-        "lon": -6.368389
+        "lat": 39.481452,
+        "lon": -6.368787
       }
     },
     {
@@ -9173,12 +9173,12 @@
       "name": "San Fernando",
       "slug": "san-fernando-cadiz-san-fernando",
       "provinceId": "cadiz",
-      "stationCount": 9,
-      "pointCount": 23,
-      "maxPowerKw": 60,
+      "stationCount": 10,
+      "pointCount": 41,
+      "maxPowerKw": 180,
       "center": {
-        "lat": 36.466509,
-        "lon": -6.204465
+        "lat": 36.466728,
+        "lon": -6.201008
       }
     },
     {
@@ -12787,12 +12787,12 @@
       "name": "Girona",
       "slug": "girona-girona-girona",
       "provinceId": "girona",
-      "stationCount": 32,
-      "pointCount": 88,
+      "stationCount": 33,
+      "pointCount": 91,
       "maxPowerKw": 180,
       "center": {
-        "lat": 41.973685,
-        "lon": 2.814148
+        "lat": 41.973486,
+        "lon": 2.814038
       }
     },
     {
@@ -13450,12 +13450,12 @@
       "name": "Armilla",
       "slug": "armilla-granada-armilla",
       "provinceId": "granada",
-      "stationCount": 7,
-      "pointCount": 87,
+      "stationCount": 9,
+      "pointCount": 91,
       "maxPowerKw": 150,
       "center": {
-        "lat": 37.151527,
-        "lon": -3.609624
+        "lat": 37.151668,
+        "lon": -3.612416
       }
     },
     {
@@ -13807,6 +13807,19 @@
       "center": {
         "lat": 36.740815,
         "lon": -3.515718
+      }
+    },
+    {
+      "id": "granada-ogijares",
+      "name": "Ogíjares",
+      "slug": "ogijares-granada-ogijares",
+      "provinceId": "granada",
+      "stationCount": 1,
+      "pointCount": 2,
+      "maxPowerKw": 100,
+      "center": {
+        "lat": 37.129587,
+        "lon": -3.621355
       }
     },
     {
@@ -17073,6 +17086,19 @@
       }
     },
     {
+      "id": "lugo-samos",
+      "name": "Samos",
+      "slug": "samos-lugo-samos",
+      "provinceId": "lugo",
+      "stationCount": 1,
+      "pointCount": 2,
+      "maxPowerKw": 100,
+      "center": {
+        "lat": 42.7904,
+        "lon": -7.39371
+      }
+    },
+    {
       "id": "lugo-sarria",
       "name": "Sarria",
       "slug": "sarria-lugo-sarria",
@@ -17662,12 +17688,12 @@
       "name": "Madrid",
       "slug": "madrid-madrid-madrid",
       "provinceId": "madrid",
-      "stationCount": 602,
-      "pointCount": 2264,
+      "stationCount": 606,
+      "pointCount": 2275,
       "maxPowerKw": 750,
       "center": {
-        "lat": 40.429058,
-        "lon": -3.679057
+        "lat": 40.42903,
+        "lon": -3.679106
       }
     },
     {
@@ -18429,12 +18455,12 @@
       "name": "Marbella",
       "slug": "marbella-malaga-marbella",
       "provinceId": "malaga",
-      "stationCount": 42,
-      "pointCount": 109,
+      "stationCount": 43,
+      "pointCount": 113,
       "maxPowerKw": 320,
       "center": {
-        "lat": 36.501484,
-        "lon": -4.918226
+        "lat": 36.501678,
+        "lon": -4.91766
       }
     },
     {
@@ -18819,12 +18845,12 @@
       "name": "Murcia",
       "slug": "murcia-murcia-murcia",
       "provinceId": "murcia",
-      "stationCount": 127,
-      "pointCount": 327,
+      "stationCount": 128,
+      "pointCount": 329,
       "maxPowerKw": 360,
       "center": {
-        "lat": 37.985293,
-        "lon": -1.147011
+        "lat": 37.984923,
+        "lon": -1.147041
       }
     },
     {
@@ -20119,12 +20145,12 @@
       "name": "San Cibrao das Viñas",
       "slug": "san-cibrao-das-vinas-ourense-san-cibrao-das-vinas",
       "provinceId": "ourense",
-      "stationCount": 8,
-      "pointCount": 17,
-      "maxPowerKw": 300,
+      "stationCount": 9,
+      "pointCount": 27,
+      "maxPowerKw": 600,
       "center": {
-        "lat": 42.293917,
-        "lon": -7.847393
+        "lat": 42.292596,
+        "lon": -7.844495
       }
     },
     {
@@ -22641,12 +22667,12 @@
       "name": "Segovia",
       "slug": "segovia-segovia-segovia",
       "provinceId": "segovia",
-      "stationCount": 24,
-      "pointCount": 53,
-      "maxPowerKw": 180,
+      "stationCount": 25,
+      "pointCount": 63,
+      "maxPowerKw": 360,
       "center": {
-        "lat": 40.940202,
-        "lon": -4.115177
+        "lat": 40.939302,
+        "lon": -4.114935
       }
     },
     {
@@ -23239,12 +23265,12 @@
       "name": "Sevilla",
       "slug": "sevilla-sevilla-sevilla",
       "provinceId": "sevilla",
-      "stationCount": 207,
-      "pointCount": 536,
+      "stationCount": 209,
+      "pointCount": 550,
       "maxPowerKw": 360,
       "center": {
-        "lat": 37.388075,
-        "lon": -5.977482
+        "lat": 37.388079,
+        "lon": -5.977554
       }
     },
     {
@@ -26073,12 +26099,12 @@
       "name": "Gandia",
       "slug": "gandia-valencia-valencia-gandia",
       "provinceId": "valencia-valencia",
-      "stationCount": 19,
-      "pointCount": 49,
+      "stationCount": 20,
+      "pointCount": 51,
       "maxPowerKw": 150,
       "center": {
-        "lat": 38.976254,
-        "lon": -0.177024
+        "lat": 38.976662,
+        "lon": -0.176393
       }
     },
     {
@@ -26190,12 +26216,12 @@
       "name": "Manises",
       "slug": "manises-valencia-valencia-manises",
       "provinceId": "valencia-valencia",
-      "stationCount": 6,
-      "pointCount": 34,
+      "stationCount": 7,
+      "pointCount": 46,
       "maxPowerKw": 300,
       "center": {
-        "lat": 39.49173,
-        "lon": -0.46874
+        "lat": 39.490754,
+        "lon": -0.466406
       }
     },
     {
@@ -27269,12 +27295,12 @@
       "name": "Valladolid",
       "slug": "valladolid-valladolid-valladolid",
       "provinceId": "valladolid",
-      "stationCount": 80,
-      "pointCount": 192,
+      "stationCount": 81,
+      "pointCount": 196,
       "maxPowerKw": 400,
       "center": {
-        "lat": 41.642748,
-        "lon": -4.733404
+        "lat": 41.643047,
+        "lon": -4.733433
       }
     },
     {
