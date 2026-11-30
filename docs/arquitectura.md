@@ -58,7 +58,8 @@ Rangos y reglas:
 ## Ingesta de RIPREE
 
 - Endpoint real: `POST https://energia.serviciosmin.gob.es/Ripree/ExportarInstalaciones/GenerarExcel`
-  con cuerpo `{"model":null,"soloConsolidado":true}`. Devuelve `text/csv` en UTF-16LE con 29
+  con cuerpo `{"model":null,"soloConsolidado":true}` y cabecera `Content-Type: application/json`
+  (sin ella el exportador responde `HTTP 500`). Devuelve `text/csv` en UTF-16LE con 29
   columnas. El fichero bajado el 26/11/2026 tenía 43.262 filas, 12.150 instalaciones y 36.052
   puntos; las cifras antiguas (18.456/5.307) procedían de un parser que partía mal las comillas.
 - El parser (en `scripts/lib/ripree.ts`) usa `;`, comillas dobles dobladas (`""`), comillas escapadas
@@ -181,7 +182,13 @@ centroide es aritmético sobre las estaciones reales, no una ubicación oficial.
   ahora). Cambiar de proveedor no obliga a reescribir marcadores ni filtros. La atribución de
   OpenStreetMap se muestra en el mapa.
 - La portada usa el mismo índice ligero para sugerir localidades y, con geolocalización, elegir la
-  más cercana. El ancla `#recarga` abre directamente el modo eléctrico.
+  más cercana. El ancla `#recarga` abre directamente el modo eléctrico. Las pestañas «Carburantes» y
+  «Recarga eléctrica» derivan su color de `aria-selected` (reglas en `global.css`), y ambos botones
+  de geolocalización se llaman «Usar mi ubicación».
+- El resumen de la portada es una única tabla con el precio mínimo y medio de los cinco combustibles
+  (`FUEL_KEYS`/`FUEL_LABELS`). El ranking nacional de provincias más baratas se muestra en las fichas
+  de provincia y municipio de gasolineras (`CheapestProvinces.astro`), no en la portada; tampoco hay
+  enlaces a la localidad más barata ni a una provincia de recarga.
 
 ## Páginas, comparador y mapa de recarga (HITO 4)
 
@@ -277,7 +284,8 @@ centroide es aritmético sobre las estaciones reales, no una ubicación oficial.
 
 ## Validación y escritura atómica
 
-Antes de publicar se comprueban: esquema de la respuesta, `ResultadoConsulta`, fecha, registros
+Antes de publicar se comprueban: esquema de la respuesta, `ResultadoConsulta`, fecha (MINETUR puede
+enviar la hora sin cero inicial, p. ej. `4:04:20`), registros
 mínimos, IDs únicos y presentes, localización, coordenadas, rango de precios, proporción de
 descartes/duplicados, variación frente al dataset anterior y coherencia de los ficheros generados.
 Para recarga se añaden: registros mínimos, IDs únicos, coordenadas válidas, procedencia presente,
@@ -317,7 +325,7 @@ parciales en `src/data`.
 
 ## Estado actual y límites
 
-- `npm test`: 85 pruebas (22 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
+- `npm test`: 92 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
   `npm run build`: 2.053 rutas con los datos actuales (variable con cada ingesta; portada, `/ruta/`,
   52 provincias y 1.080 municipios de carburantes, 51 provincias y 867 municipios de recarga,
   sitemap y robots). `npm run verify:dist`: 30/30 comprobaciones correctas sobre `dist/` (SEO,

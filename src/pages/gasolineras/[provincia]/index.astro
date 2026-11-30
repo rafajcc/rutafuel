@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CheapestProvinces from '../../../components/CheapestProvinces.astro';
 import Comparador from '../../../components/Comparador.astro';
 import StationTable from '../../../components/StationTable.astro';
 import { formatPrice } from '../../../lib/fuels.js';
@@ -60,7 +61,6 @@ const structuredData = [
   description={`Compara los precios de gasolina y gasóleo en ${page.name}. ${page.stationCount} estaciones con precios mínimos de ${formatPrice(page.prices.g95.min)} €/l para la gasolina 95.`}
   breadcrumbs={[
     { name: 'Inicio', url: '/' },
-    { name: 'Gasolineras', url: '/#provincias' },
     { name: page.name },
   ]}
   structuredData={structuredData}
@@ -130,4 +130,6 @@ const structuredData = [
       Datos actualizados de la fuente oficial el {resumen.sourceUpdatedAt?.slice(0, 10)}.
     </p>
   </section>
+
+  <CheapestProvinces />
 </BaseLayout>

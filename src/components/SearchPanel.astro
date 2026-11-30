@@ -1,18 +1,10 @@
 ---
 interface Props {
-  cheapestMunicipality?: {
-    name: string;
-    provinceName: string;
-    url: string;
-    price: number;
-  };
   chargingStations: number;
   chargingMunicipalities: number;
-  chargingProvinceUrl?: string;
 }
 
-const { cheapestMunicipality, chargingStations, chargingMunicipalities, chargingProvinceUrl } =
-  Astro.props;
+const { chargingStations, chargingMunicipalities } = Astro.props;
 ---
 
 <section
@@ -28,7 +20,7 @@ const { cheapestMunicipality, chargingStations, chargingMunicipalities, charging
       role="tab"
       data-mode-tab="fuel"
       aria-selected="true"
-      class="rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white dark:bg-slate-100 dark:text-slate-900"
+      class="rounded-full px-4 py-2 text-sm font-medium"
     >
       Carburantes
     </button>
@@ -37,7 +29,7 @@ const { cheapestMunicipality, chargingStations, chargingMunicipalities, charging
       role="tab"
       data-mode-tab="electric"
       aria-selected="false"
-      class="rounded-full border border-slate-300 px-4 py-2 text-sm font-medium dark:border-slate-700"
+      class="rounded-full px-4 py-2 text-sm font-medium"
     >
       Recarga eléctrica
     </button>
@@ -86,27 +78,7 @@ const { cheapestMunicipality, chargingStations, chargingMunicipalities, charging
       >
         Usar mi ubicación
       </button>
-      {
-        cheapestMunicipality && (
-          <a
-            href={cheapestMunicipality.url}
-            class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium dark:border-slate-700"
-          >
-            Ver la localidad más barata
-          </a>
-        )
-      }
     </div>
-    {
-      cheapestMunicipality && (
-        <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">
-          Precio mínimo de gasolina 95 más bajo: {cheapestMunicipality.price.toLocaleString('es-ES', {
-            minimumFractionDigits: 3,
-            maximumFractionDigits: 3,
-          })} €/l en {cheapestMunicipality.name} ({cheapestMunicipality.provinceName}).
-        </p>
-      )
-    }
   </div>
 
   <div data-mode-panel="electric" hidden class="mt-5">
@@ -149,18 +121,8 @@ const { cheapestMunicipality, chargingStations, chargingMunicipalities, charging
         data-charging-geolocate
         class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium dark:border-slate-700"
       >
-        Usar mi ubicación para recargar
+        Usar mi ubicación
       </button>
-      {
-        chargingProvinceUrl && (
-          <a
-            href={chargingProvinceUrl}
-            class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium dark:border-slate-700"
-          >
-            Explorar una provincia con cargadores
-          </a>
-        )
-      }
     </div>
     <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">
       {chargingStations.toLocaleString('es-ES')} instalaciones registradas en {chargingMunicipalities.toLocaleString('es-ES')} municipios con datos suficientes. La potencia es la declarada por la fuente; no es información de disponibilidad en tiempo real.

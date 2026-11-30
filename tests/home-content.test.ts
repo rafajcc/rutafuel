@@ -1,0 +1,63 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { describe, it } from 'node:test';
+
+async function source(file: string): Promise<string> {
+  return readFile(path.resolve(file), 'utf8');
+}
+
+describe('contenido de la portada y las fichas de carburantes', () => {
+  it('resume mínimo y medio de los cinco combustibles en un solo recuadro', async () => {
+    const home = await source('src/pages/index.astro');
+    for (const token of [
+      'FUEL_KEYS.map',
+      'FUEL_LABELS[key]',
+      'resumen.prices[key].min',
+      'resumen.prices[key].avg',
+      '>Mínimo<',
+      '>Medio<',
+      '<table',
+    ]) {
+      assert.ok(home.includes(token), `falta en el resumen: ${token}`);
+    }
+    for (const token of ['Gasolina 95 mínima', 'Gasóleo A medio', 'GLP mínimo']) {
+      assert.ok(!home.includes(token), `no debe quedar la tarjeta antigua: ${token}`);
+    }
+  });
+
+  it('no muestra atajos a la localidad ni a la provincia más barata', async () => {
+    const home = await source('src/pages/index.astro');
+    const panel = await source('src/components/SearchPanel.astro');
+    for (const token of [
+      'cheapestMunicipality',
+      'Ver la localidad más barata',
+      'Precio mínimo de gasolina 95 más bajo',
+      'chargingProvinceUrl',
+      'Explorar una provincia con cargadores',
+      'cheapestProvinces',
+      'id="provincias"',
+      '/#provincias',
+      'las provincias con mejores precios',
+    ]) {
+      assert.ok(!home.includes(token), `no debe quedar en la portada: ${token}`);
+      assert.ok(!panel.includes(token), `no debe quedar en el buscador: ${token}`);
+    }
+  });
+
+  it('muestra el ranking de provincias en las fichas de provincia y municipio', async () => {
+    const component = await source('src/components/CheapestProvinces.astro');
+    assert.ok(component.includes('provincePages'));
+    assert.ok(component.includes('item.prices.g95.min'));
+
+    for (const file of [
+      'src/pages/gasolineras/[provincia]/index.astro',
+      'src/pages/gasolineras/[provincia]/[municipio]/index.astro',
+    ]) {
+      const page = await source(file);
+      assert.ok(page.includes('CheapestProvinces'), `falta el ranking en ${file}`);
+      assert.ok(page.includes('<CheapestProvinces />'), `falta renderizar el ranking en ${file}`);
+      assert.ok(!page.includes('/#provincias'), `queda un enlace roto en ${file}`);
+    }
+  });
+});

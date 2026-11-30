@@ -1,0 +1,26 @@
+---
+import { formatPrice } from '../lib/fuels.js';
+import { provincePages } from '../lib/page-data.js';
+
+const cheapestProvinces = [...provincePages]
+  .filter((item) => item.prices.g95.min !== null)
+  .sort((a, b) => a.prices.g95.min! - b.prices.g95.min!)
+  .slice(0, 8);
+---
+
+<section aria-labelledby="provincias-baratas" class="mt-8">
+  <h2 id="provincias-baratas" class="text-xl font-semibold">Provincias con la gasolina 95 más barata</h2>
+  <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+    Ranking nacional por precio mínimo de gasolina 95 E5.
+  </p>
+  <ol class="mt-4 grid gap-2 sm:grid-cols-2">
+    {
+      cheapestProvinces.map((item) => (
+        <li class="flex items-center justify-between rounded-lg bg-white px-4 py-3 dark:bg-slate-900">
+          <a href={item.url}>{item.name}</a>
+          <span class="font-semibold tabular-nums">{formatPrice(item.prices.g95.min)} €/l</span>
+        </li>
+      ))
+    }
+  </ol>
+</section>

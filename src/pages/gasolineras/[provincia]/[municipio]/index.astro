@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import CheapestProvinces from '../../../../components/CheapestProvinces.astro';
 import Comparador from '../../../../components/Comparador.astro';
 import StationTable from '../../../../components/StationTable.astro';
 import { formatPrice } from '../../../../lib/fuels.js';
@@ -43,7 +44,6 @@ const related = municipalityPages
 const siteUrl = Astro.site?.toString() ?? 'https://rutafuel.es/';
 const crumbs = [
   { name: 'Inicio', url: '/' },
-  { name: 'Gasolineras', url: '/#provincias' },
   { name: index.provinceName ?? page.provinceName, url: `/gasolineras/${page.provinceSlug}/` },
   { name: page.name },
 ];
@@ -129,4 +129,6 @@ const structuredData = [
       <a href={`/gasolineras/${page.provinceSlug}/`}>Ver todas las gasolineras de {page.provinceName}</a>
     </p>
   </section>
+
+  <CheapestProvinces />
 </BaseLayout>
