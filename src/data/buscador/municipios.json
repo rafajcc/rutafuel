@@ -1020,9 +1020,9 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 1,
-    "lat": 41.576111,
-    "lon": 0.610333,
+    "stationCount": 2,
+    "lat": 41.571097,
+    "lon": 0.611264,
     "postalCodes": [
       "25171"
     ]
@@ -4354,9 +4354,9 @@
     "provinceId": "31",
     "provinceName": "Navarra",
     "provinceSlug": "navarra-31",
-    "stationCount": 3,
-    "lat": 42.568935,
-    "lon": -2.191176,
+    "stationCount": 4,
+    "lat": 42.568785,
+    "lon": -2.191312,
     "postalCodes": [
       "31210"
     ]
@@ -5678,9 +5678,9 @@
     "provinceId": "14",
     "provinceName": "Córdoba",
     "provinceSlug": "cordoba-14",
-    "stationCount": 3,
-    "lat": 37.622908,
-    "lon": -4.315352,
+    "stationCount": 4,
+    "lat": 37.620271,
+    "lon": -4.316861,
     "postalCodes": [
       "14850"
     ]
@@ -8928,6 +8928,20 @@
     ]
   },
   {
+    "id": "6073",
+    "name": "Burguillos",
+    "slug": "burguillos-6073",
+    "provinceId": "41",
+    "provinceName": "Sevilla",
+    "provinceSlug": "sevilla-41",
+    "stationCount": 1,
+    "lat": 37.592278,
+    "lon": -5.974444,
+    "postalCodes": [
+      "41220"
+    ]
+  },
+  {
     "id": "6784",
     "name": "Burguillos de Toledo",
     "slug": "burguillos-de-toledo-6784",
@@ -12092,9 +12106,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 8,
-    "lat": 41.600649,
-    "lon": 2.086906,
+    "stationCount": 9,
+    "lat": 41.601358,
+    "lon": 2.086691,
     "postalCodes": [
       "08211"
     ]
@@ -17580,9 +17594,9 @@
     "provinceId": "13",
     "provinceName": "Ciudad Real",
     "provinceSlug": "ciudad-real-13",
-    "stationCount": 1,
-    "lat": 39.221083,
-    "lon": -3.781472,
+    "stationCount": 2,
+    "lat": 39.222236,
+    "lon": -3.780069,
     "postalCodes": [
       "13680"
     ]
@@ -20178,9 +20192,9 @@
     "provinceId": "04",
     "provinceName": "Almería",
     "provinceSlug": "almeria-04",
-    "stationCount": 9,
-    "lat": 37.397667,
-    "lon": -1.938025,
+    "stationCount": 10,
+    "lat": 37.401358,
+    "lon": -1.935289,
     "postalCodes": [
       "04600",
       "04662"
@@ -20712,6 +20726,20 @@
     "postalCodes": [
       "21410",
       "21430"
+    ]
+  },
+  {
+    "id": "6108",
+    "name": "Isla Mayor",
+    "slug": "isla-mayor-6108",
+    "provinceId": "41",
+    "provinceName": "Sevilla",
+    "provinceSlug": "sevilla-41",
+    "stationCount": 1,
+    "lat": 37.137222,
+    "lon": -6.159667,
+    "postalCodes": [
+      "41140"
     ]
   },
   {
@@ -22798,6 +22826,20 @@
     ]
   },
   {
+    "id": "335",
+    "name": "Lubrín",
+    "slug": "lubrin-335",
+    "provinceId": "04",
+    "provinceName": "Almería",
+    "provinceSlug": "almeria-04",
+    "stationCount": 1,
+    "lat": 37.219444,
+    "lon": -2.064417,
+    "postalCodes": [
+      "04271"
+    ]
+  },
+  {
     "id": "2080",
     "name": "Lucena",
     "slug": "lucena-2080",
@@ -23013,9 +23055,9 @@
     "provinceId": "32",
     "provinceName": "Ourense",
     "provinceSlug": "ourense-32",
-    "stationCount": 1,
-    "lat": 42.27225,
-    "lon": -7.646778,
+    "stationCount": 2,
+    "lat": 42.291959,
+    "lon": -7.661444,
     "postalCodes": [
       "32700"
     ]
@@ -25203,9 +25245,9 @@
     "provinceId": "41",
     "provinceName": "Sevilla",
     "provinceSlug": "sevilla-41",
-    "stationCount": 1,
-    "lat": 37.149806,
-    "lon": -5.738889,
+    "stationCount": 2,
+    "lat": 37.151695,
+    "lon": -5.734791,
     "postalCodes": [
       "41750"
     ]
@@ -28594,6 +28636,20 @@
     ]
   },
   {
+    "id": "6884",
+    "name": "Orgaz",
+    "slug": "orgaz-6884",
+    "provinceId": "45",
+    "provinceName": "Toledo",
+    "provinceSlug": "toledo-45",
+    "stationCount": 1,
+    "lat": 39.650833,
+    "lon": -3.886389,
+    "postalCodes": [
+      "45450"
+    ]
+  },
+  {
     "id": "2793",
     "name": "Órgiva",
     "slug": "orgiva-2793",
@@ -29362,9 +29418,9 @@
     "provinceId": "35",
     "provinceName": "Las Palmas",
     "provinceSlug": "las-palmas-35",
-    "stationCount": 57,
-    "lat": 28.104934,
-    "lon": -15.44095,
+    "stationCount": 56,
+    "lat": 28.105059,
+    "lon": -15.440918,
     "postalCodes": [
       "35001",
       "35002",
@@ -32009,9 +32065,9 @@
     "provinceId": "41",
     "provinceName": "Sevilla",
     "provinceSlug": "sevilla-41",
-    "stationCount": 1,
-    "lat": 36.975361,
-    "lon": -5.223,
+    "stationCount": 2,
+    "lat": 36.969486,
+    "lon": -5.226403,
     "postalCodes": [
       "41670"
     ]
@@ -32093,9 +32149,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 1,
-    "lat": 37.983278,
-    "lon": -2.333306,
+    "stationCount": 2,
+    "lat": 37.97025,
+    "lon": -2.383875,
     "postalCodes": [
       "18820"
     ]
@@ -36285,9 +36341,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 9,
-    "lat": 38.405407,
-    "lon": -0.428821,
+    "stationCount": 7,
+    "lat": 38.403401,
+    "lon": -0.430945,
     "postalCodes": [
       "03550"
     ]
@@ -45171,6 +45227,20 @@
     "lon": -4.849111,
     "postalCodes": [
       "05212"
+    ]
+  },
+  {
+    "id": "6156",
+    "name": "Villanueva del Ariscal",
+    "slug": "villanueva-del-ariscal-6156",
+    "provinceId": "41",
+    "provinceName": "Sevilla",
+    "provinceSlug": "sevilla-41",
+    "stationCount": 1,
+    "lat": 37.392861,
+    "lon": -6.139417,
+    "postalCodes": [
+      "41808"
     ]
   },
   {

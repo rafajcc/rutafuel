@@ -1,16 +1,16 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-11-30T17:39:54.460Z",
+  "generatedAt": "2026-12-01T06:22:14.266Z",
   "sources": [
     {
       "id": "MINETUR",
       "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-11-30T17:40:20.852Z",
+      "fetchedAt": "2026-12-01T06:22:38.798Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-11-30T18:39:54",
-      "sourceUpdatedAtRaw": "30/11/2026 18:39:54",
-      "recordsReceived": 11549,
-      "recordsProcessed": 11548,
+      "sourceUpdatedAt": "2026-12-01T07:22:14",
+      "sourceUpdatedAtRaw": "01/12/2026 7:22:14",
+      "recordsReceived": 11561,
+      "recordsProcessed": 11560,
       "recordsDiscarded": 1,
       "recordsWithoutCoordinates": 1,
       "duplicateRecords": 0
@@ -33,7 +33,7 @@
       "url": "https://api.openchargemap.io/v3/poi/",
       "fetchedAt": "2026-11-30T17:39:54.460Z",
       "status": "skipped",
-      "note": "OCM_API_KEY no configurada; fuente opcional omitida",
+      "note": "OCM no refrescada en esta ejecución",
       "recordsReceived": 0,
       "recordsProcessed": 0,
       "recordsDiscarded": 0,
@@ -43,18 +43,18 @@
   ],
   "validation": {
     "ok": true,
-    "checkedAt": "2026-11-30T17:39:54.460Z",
+    "checkedAt": "2026-12-01T06:22:14.266Z",
     "checks": [
       {
         "name": "registros-mínimos",
         "ok": true,
-        "detail": "11548 estaciones válidas",
+        "detail": "11560 estaciones válidas",
         "severity": "error"
       },
       {
         "name": "identificadores-únicos",
         "ok": true,
-        "detail": "11548 IDs únicos para 11548 estaciones",
+        "detail": "11560 IDs únicos para 11560 estaciones",
         "severity": "error"
       },
       {
@@ -96,37 +96,37 @@
       {
         "name": "variación-vs-anterior",
         "ok": true,
-        "detail": "0.00% de variación respecto a 11548 estaciones",
+        "detail": "0.10% de variación respecto a 11548 estaciones",
         "severity": "error"
       },
       {
         "name": "fecha-fuente-no-regresiva",
         "ok": true,
-        "detail": "fuente anterior 2026-11-30T15:46:12, actual 2026-11-30T18:39:54",
+        "detail": "fuente anterior 2026-11-30T18:39:54, actual 2026-12-01T07:22:14",
         "severity": "warning"
       },
       {
         "name": "fichero-maestro",
         "ok": true,
-        "detail": "estaciones.json con 11548 registros",
+        "detail": "estaciones.json con 11560 registros",
         "severity": "error"
       },
       {
         "name": "índices-generados",
         "ok": true,
-        "detail": "52 índices de provincia, 3262 de municipio",
+        "detail": "52 índices de provincia, 3267 de municipio",
         "severity": "error"
       },
       {
         "name": "índices-coherentes",
         "ok": true,
-        "detail": "11548 estaciones indexadas",
+        "detail": "11560 estaciones indexadas",
         "severity": "error"
       },
       {
         "name": "buscador-coherente",
         "ok": true,
-        "detail": "3262 entradas de búsqueda, 0 inválidas",
+        "detail": "3267 entradas de búsqueda, 0 inválidas",
         "severity": "error"
       },
       {
@@ -222,7 +222,7 @@
       {
         "name": "cargadores-variación-vs-anterior",
         "ok": true,
-        "detail": "0.22% de variación respecto a 12150 estaciones de recarga",
+        "detail": "0.00% de variación respecto a 12177 estaciones de recarga",
         "severity": "error"
       },
       {
@@ -234,7 +234,7 @@
       {
         "name": "rutas-indice-coherente",
         "ok": true,
-        "detail": "11548 gasolineras y 12177 cargadores en 928 celdas",
+        "detail": "11560 gasolineras y 12177 cargadores en 928 celdas",
         "severity": "error"
       },
       {
@@ -246,9 +246,9 @@
     ]
   },
   "totals": {
-    "stations": 11548,
+    "stations": 11560,
     "provinces": 52,
-    "municipalities": 3262,
+    "municipalities": 3267,
     "discarded": 1,
     "duplicates": 0,
     "withoutCoordinates": 1,
