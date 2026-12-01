@@ -1,16 +1,16 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-01T06:22:14.266Z",
+  "generatedAt": "2026-12-01T21:50:44.793Z",
   "sources": [
     {
       "id": "MINETUR",
       "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-12-01T06:22:38.798Z",
+      "fetchedAt": "2026-12-01T21:51:03.794Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-12-01T07:22:14",
-      "sourceUpdatedAtRaw": "01/12/2026 7:22:14",
-      "recordsReceived": 11561,
-      "recordsProcessed": 11560,
+      "sourceUpdatedAt": "2026-12-01T22:50:45",
+      "sourceUpdatedAtRaw": "01/12/2026 22:50:45",
+      "recordsReceived": 11549,
+      "recordsProcessed": 11548,
       "recordsDiscarded": 1,
       "recordsWithoutCoordinates": 1,
       "duplicateRecords": 0
@@ -18,10 +18,10 @@
     {
       "id": "RIPREE",
       "url": "https://energia.serviciosmin.gob.es/Ripree/ExportarInstalaciones/GenerarExcel",
-      "fetchedAt": "2026-11-30T17:42:38.970Z",
+      "fetchedAt": "2026-12-01T21:52:50.667Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-11-30T18:41:08",
-      "sourceUpdatedAtRaw": "20261130_184108",
+      "sourceUpdatedAt": "2026-12-01T22:51:45",
+      "sourceUpdatedAtRaw": "20261201_225145",
       "recordsReceived": 43410,
       "recordsProcessed": 12177,
       "recordsDiscarded": 0,
@@ -31,9 +31,9 @@
     {
       "id": "OCM",
       "url": "https://api.openchargemap.io/v3/poi/",
-      "fetchedAt": "2026-11-30T17:39:54.460Z",
+      "fetchedAt": "2026-12-01T21:50:44.793Z",
       "status": "skipped",
-      "note": "OCM no refrescada en esta ejecución",
+      "note": "OCM_API_KEY no configurada; fuente opcional omitida",
       "recordsReceived": 0,
       "recordsProcessed": 0,
       "recordsDiscarded": 0,
@@ -43,18 +43,18 @@
   ],
   "validation": {
     "ok": true,
-    "checkedAt": "2026-12-01T06:22:14.266Z",
+    "checkedAt": "2026-12-01T21:50:44.793Z",
     "checks": [
       {
         "name": "registros-mínimos",
         "ok": true,
-        "detail": "11560 estaciones válidas",
+        "detail": "11548 estaciones válidas",
         "severity": "error"
       },
       {
         "name": "identificadores-únicos",
         "ok": true,
-        "detail": "11560 IDs únicos para 11560 estaciones",
+        "detail": "11548 IDs únicos para 11548 estaciones",
         "severity": "error"
       },
       {
@@ -96,19 +96,19 @@
       {
         "name": "variación-vs-anterior",
         "ok": true,
-        "detail": "0.10% de variación respecto a 11548 estaciones",
+        "detail": "0.10% de variación respecto a 11560 estaciones",
         "severity": "error"
       },
       {
         "name": "fecha-fuente-no-regresiva",
         "ok": true,
-        "detail": "fuente anterior 2026-11-30T18:39:54, actual 2026-12-01T07:22:14",
+        "detail": "fuente anterior 2026-12-01T07:22:14, actual 2026-12-01T22:50:45",
         "severity": "warning"
       },
       {
         "name": "fichero-maestro",
         "ok": true,
-        "detail": "estaciones.json con 11560 registros",
+        "detail": "estaciones.json con 11548 registros",
         "severity": "error"
       },
       {
@@ -120,7 +120,7 @@
       {
         "name": "índices-coherentes",
         "ok": true,
-        "detail": "11560 estaciones indexadas",
+        "detail": "11548 estaciones indexadas",
         "severity": "error"
       },
       {
@@ -234,7 +234,7 @@
       {
         "name": "rutas-indice-coherente",
         "ok": true,
-        "detail": "11560 gasolineras y 12177 cargadores en 928 celdas",
+        "detail": "11548 gasolineras y 12177 cargadores en 928 celdas",
         "severity": "error"
       },
       {
@@ -246,7 +246,7 @@
     ]
   },
   "totals": {
-    "stations": 11560,
+    "stations": 11548,
     "provinces": 52,
     "municipalities": 3267,
     "discarded": 1,

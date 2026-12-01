@@ -857,9 +857,9 @@
     "provinceId": "02",
     "provinceName": "Albacete",
     "provinceSlug": "albacete-02",
-    "stationCount": 44,
-    "lat": 38.995158,
-    "lon": -1.88012,
+    "stationCount": 45,
+    "lat": 38.995754,
+    "lon": -1.880109,
     "postalCodes": [
       "02001",
       "02002",
@@ -1576,9 +1576,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 4,
-    "lat": 39.367986,
-    "lon": -0.438396,
+    "stationCount": 3,
+    "lat": 39.368324,
+    "lon": -0.439861,
     "postalCodes": [
       "46220",
       "46290"
@@ -5748,9 +5748,9 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 8,
-    "lat": 41.774521,
-    "lon": 0.800788,
+    "stationCount": 7,
+    "lat": 41.774766,
+    "lon": 0.798583,
     "postalCodes": [
       "25600"
     ]
@@ -7308,9 +7308,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 7,
-    "lat": 39.285782,
-    "lon": -0.434865,
+    "stationCount": 6,
+    "lat": 39.285412,
+    "lon": -0.435342,
     "postalCodes": [
       "46450"
     ]
@@ -9614,20 +9614,6 @@
     ]
   },
   {
-    "id": "3231",
-    "name": "Calañas",
-    "slug": "calanas-3231",
-    "provinceId": "21",
-    "provinceName": "Huelva",
-    "provinceSlug": "huelva-21",
-    "stationCount": 1,
-    "lat": 37.653111,
-    "lon": -6.876611,
-    "postalCodes": [
-      "21300"
-    ]
-  },
-  {
     "id": "4568",
     "name": "Calasparra",
     "slug": "calasparra-4568",
@@ -10756,9 +10742,9 @@
     "provinceId": "41",
     "provinceName": "Sevilla",
     "provinceSlug": "sevilla-41",
-    "stationCount": 5,
-    "lat": 37.606184,
-    "lon": -5.819655,
+    "stationCount": 3,
+    "lat": 37.612287,
+    "lon": -5.819768,
     "postalCodes": [
       "41320"
     ]
@@ -15422,9 +15408,9 @@
     "provinceId": "06",
     "provinceName": "Badajoz",
     "provinceSlug": "badajoz-06",
-    "stationCount": 18,
-    "lat": 38.990239,
-    "lon": -5.85737,
+    "stationCount": 17,
+    "lat": 38.991487,
+    "lon": -5.857154,
     "postalCodes": [
       "06400",
       "06412",
@@ -19103,9 +19089,9 @@
     "provinceId": "10",
     "provinceName": "Cáceres",
     "provinceSlug": "caceres-10",
-    "stationCount": 2,
-    "lat": 39.450014,
-    "lon": -5.324888,
+    "stationCount": 1,
+    "lat": 39.448194,
+    "lon": -5.318583,
     "postalCodes": [
       "10140"
     ]
@@ -20393,9 +20379,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 9,
-    "lat": 40.268333,
-    "lon": -3.818077,
+    "stationCount": 10,
+    "lat": 40.264853,
+    "lon": -3.820328,
     "postalCodes": [
       "28970"
     ]
@@ -21465,6 +21451,20 @@
     ]
   },
   {
+    "id": "2318",
+    "name": "Landete",
+    "slug": "landete-2318",
+    "provinceId": "16",
+    "provinceName": "Cuenca",
+    "provinceSlug": "cuenca-16",
+    "stationCount": 1,
+    "lat": 39.902806,
+    "lon": -1.359611,
+    "postalCodes": [
+      "16330"
+    ]
+  },
+  {
     "id": "4994",
     "name": "Langreo",
     "slug": "langreo-4994",
@@ -22266,17 +22266,15 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 27,
-    "lat": 41.625379,
-    "lon": 0.623208,
+    "stationCount": 25,
+    "lat": 41.622999,
+    "lon": 0.63201,
     "postalCodes": [
       "25001",
       "25002",
       "25005",
-      "25113",
       "25191",
       "25192",
-      "25194",
       "25195",
       "25198"
     ]
@@ -22700,9 +22698,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 36,
-    "lat": 37.646311,
-    "lon": -1.692209,
+    "stationCount": 35,
+    "lat": 37.646489,
+    "lon": -1.694418,
     "postalCodes": [
       "30800",
       "30812",
@@ -23098,8 +23096,8 @@
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
     "stationCount": 244,
-    "lat": 40.415039,
-    "lon": -3.671022,
+    "lat": 40.41504,
+    "lon": -3.671023,
     "postalCodes": [
       "28000",
       "28001",
@@ -26575,9 +26573,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 19,
-    "lat": 36.736968,
-    "lon": -3.511965,
+    "stationCount": 18,
+    "lat": 36.734756,
+    "lon": -3.51002,
     "postalCodes": [
       "18600",
       "18613",
@@ -29879,9 +29877,9 @@
     "provinceId": "16",
     "provinceName": "Cuenca",
     "provinceSlug": "cuenca-16",
-    "stationCount": 2,
-    "lat": 39.484875,
-    "lon": -2.745819,
+    "stationCount": 1,
+    "lat": 39.487167,
+    "lon": -2.742583,
     "postalCodes": [
       "16638"
     ]
@@ -30356,9 +30354,9 @@
     "provinceId": "10",
     "provinceName": "Cáceres",
     "provinceSlug": "caceres-10",
-    "stationCount": 3,
-    "lat": 39.879852,
-    "lon": -5.455315,
+    "stationCount": 2,
+    "lat": 39.890125,
+    "lon": -5.447722,
     "postalCodes": [
       "10335"
     ]
@@ -32149,9 +32147,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 2,
-    "lat": 37.97025,
-    "lon": -2.383875,
+    "stationCount": 1,
+    "lat": 37.983278,
+    "lon": -2.333306,
     "postalCodes": [
       "18820"
     ]
@@ -34865,6 +34863,20 @@
     "lon": -3.584618,
     "postalCodes": [
       "18680"
+    ]
+  },
+  {
+    "id": "1704",
+    "name": "Salorino",
+    "slug": "salorino-1704",
+    "provinceId": "10",
+    "provinceName": "Cáceres",
+    "provinceSlug": "caceres-10",
+    "stationCount": 1,
+    "lat": 39.47875,
+    "lon": -7.000083,
+    "postalCodes": [
+      "10570"
     ]
   },
   {
@@ -40327,9 +40339,9 @@
     "provinceId": "45",
     "provinceName": "Toledo",
     "provinceSlug": "toledo-45",
-    "stationCount": 16,
-    "lat": 39.872194,
-    "lon": -3.99908,
+    "stationCount": 17,
+    "lat": 39.871758,
+    "lon": -3.997431,
     "postalCodes": [
       "45003",
       "45004",
@@ -41184,9 +41196,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 24,
-    "lat": 37.987353,
-    "lon": -0.688483,
+    "stationCount": 23,
+    "lat": 37.985796,
+    "lon": -0.689856,
     "postalCodes": [
       "03180",
       "03181",
@@ -42174,9 +42186,9 @@
     "provinceId": "13",
     "provinceName": "Ciudad Real",
     "provinceSlug": "ciudad-real-13",
-    "stationCount": 20,
-    "lat": 38.787982,
-    "lon": -3.395831,
+    "stationCount": 19,
+    "lat": 38.789414,
+    "lon": -3.396958,
     "postalCodes": [
       "13300",
       "13310"
@@ -42425,9 +42437,9 @@
     "provinceId": "06",
     "provinceName": "Badajoz",
     "provinceSlug": "badajoz-06",
-    "stationCount": 1,
-    "lat": 38.277639,
-    "lon": -6.464833,
+    "stationCount": 2,
+    "lat": 38.275986,
+    "lon": -6.46575,
     "postalCodes": [
       "06330"
     ]
@@ -45311,20 +45323,6 @@
     "lon": -3.957176,
     "postalCodes": [
       "28229"
-    ]
-  },
-  {
-    "id": "2113",
-    "name": "Villanueva del Rey",
-    "slug": "villanueva-del-rey-2113",
-    "provinceId": "14",
-    "provinceName": "Córdoba",
-    "provinceSlug": "cordoba-14",
-    "stationCount": 1,
-    "lat": 38.212778,
-    "lon": -5.141444,
-    "postalCodes": [
-      "14230"
     ]
   },
   {
