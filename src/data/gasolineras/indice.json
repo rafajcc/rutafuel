@@ -70,7 +70,7 @@
       "id": "10",
       "name": "Cáceres",
       "slug": "caceres-10",
-      "stationCount": 156
+      "stationCount": 155
     },
     {
       "id": "11",
@@ -106,7 +106,7 @@
       "id": "14",
       "name": "Córdoba",
       "slug": "cordoba-14",
-      "stationCount": 210
+      "stationCount": 211
     },
     {
       "id": "16",
@@ -130,7 +130,7 @@
       "id": "18",
       "name": "Granada",
       "slug": "granada-18",
-      "stationCount": 287
+      "stationCount": 289
     },
     {
       "id": "19",
@@ -172,7 +172,7 @@
       "id": "35",
       "name": "Las Palmas",
       "slug": "las-palmas-35",
-      "stationCount": 255
+      "stationCount": 256
     },
     {
       "id": "24",
@@ -196,7 +196,7 @@
       "id": "28",
       "name": "Madrid",
       "slug": "madrid-28",
-      "stationCount": 895
+      "stationCount": 897
     },
     {
       "id": "29",
@@ -250,7 +250,7 @@
       "id": "38",
       "name": "Santa Cruz de Tenerife",
       "slug": "santa-cruz-de-tenerife-38",
-      "stationCount": 243
+      "stationCount": 244
     },
     {
       "id": "40",
@@ -292,7 +292,7 @@
       "id": "46",
       "name": "Valencia / València",
       "slug": "valencia-valencia-46",
-      "stationCount": 649
+      "stationCount": 650
     },
     {
       "id": "47",
@@ -310,7 +310,7 @@
       "id": "50",
       "name": "Zaragoza",
       "slug": "zaragoza-50",
-      "stationCount": 238
+      "stationCount": 239
     }
   ],
   "municipalities": [
@@ -1089,7 +1089,7 @@
       "name": "Alcàsser",
       "slug": "alcasser-6982",
       "provinceId": "46",
-      "stationCount": 3
+      "stationCount": 4
     },
     {
       "id": "3498",
@@ -1537,7 +1537,7 @@
       "name": "Algete",
       "slug": "algete-4284",
       "provinceId": "28",
-      "stationCount": 5
+      "stationCount": 6
     },
     {
       "id": "6995",
@@ -5842,7 +5842,7 @@
       "name": "Carlota (La)",
       "slug": "carlota-la-2059",
       "provinceId": "14",
-      "stationCount": 11
+      "stationCount": 12
     },
     {
       "id": "6797",
@@ -7494,7 +7494,7 @@
       "name": "Coslada",
       "slug": "coslada-4326",
       "provinceId": "28",
-      "stationCount": 15
+      "stationCount": 16
     },
     {
       "id": "4226",
@@ -11683,13 +11683,6 @@
       "stationCount": 11
     },
     {
-      "id": "1655",
-      "name": "Majadas",
-      "slug": "majadas-1655",
-      "provinceId": "10",
-      "stationCount": 1
-    },
-    {
       "id": "4521",
       "name": "Málaga",
       "slug": "malaga-4521",
@@ -14620,7 +14613,7 @@
       "name": "Palmas de Gran Canaria (Las)",
       "slug": "palmas-de-gran-canaria-las-5249",
       "provinceId": "35",
-      "stationCount": 56
+      "stationCount": 57
     },
     {
       "id": "2564",
@@ -15957,7 +15950,7 @@
       "name": "Puebla de Don Fadrique",
       "slug": "puebla-de-don-fadrique-2808",
       "provinceId": "18",
-      "stationCount": 1
+      "stationCount": 2
     },
     {
       "id": "2010",
@@ -16475,7 +16468,7 @@
       "name": "Realejos (Los)",
       "slug": "realejos-los-5720",
       "provinceId": "38",
-      "stationCount": 13
+      "stationCount": 14
     },
     {
       "id": "5312",
@@ -22117,7 +22110,7 @@
       "name": "Villamena",
       "slug": "villamena-2831",
       "provinceId": "18",
-      "stationCount": 2
+      "stationCount": 3
     },
     {
       "id": "6949",
@@ -23048,7 +23041,7 @@
       "name": "Zaragoza",
       "slug": "zaragoza-8108",
       "provinceId": "50",
-      "stationCount": 74
+      "stationCount": 75
     },
     {
       "id": "7455",

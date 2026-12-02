@@ -1576,9 +1576,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 3,
-    "lat": 39.368324,
-    "lon": -0.439861,
+    "stationCount": 4,
+    "lat": 39.367986,
+    "lon": -0.438396,
     "postalCodes": [
       "46220",
       "46290"
@@ -2492,9 +2492,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 5,
-    "lat": 40.591672,
-    "lon": -3.530489,
+    "stationCount": 6,
+    "lat": 40.591097,
+    "lon": -3.533097,
     "postalCodes": [
       "28110"
     ]
@@ -11294,9 +11294,9 @@
     "provinceId": "14",
     "provinceName": "Córdoba",
     "provinceSlug": "cordoba-14",
-    "stationCount": 11,
-    "lat": 37.672346,
-    "lon": -4.933111,
+    "stationCount": 12,
+    "lat": 37.674498,
+    "lon": -4.931949,
     "postalCodes": [
       "14100",
       "14191"
@@ -14690,9 +14690,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 15,
-    "lat": 40.430257,
-    "lon": -3.547835,
+    "stationCount": 16,
+    "lat": 40.431089,
+    "lon": -3.546963,
     "postalCodes": [
       "28820",
       "28821"
@@ -23368,20 +23368,6 @@
     ]
   },
   {
-    "id": "1655",
-    "name": "Majadas",
-    "slug": "majadas-1655",
-    "provinceId": "10",
-    "provinceName": "Cáceres",
-    "provinceSlug": "caceres-10",
-    "stationCount": 1,
-    "lat": 39.917278,
-    "lon": -5.761944,
-    "postalCodes": [
-      "10529"
-    ]
-  },
-  {
     "id": "4521",
     "name": "Málaga",
     "slug": "malaga-4521",
@@ -29416,9 +29402,9 @@
     "provinceId": "35",
     "provinceName": "Las Palmas",
     "provinceSlug": "las-palmas-35",
-    "stationCount": 56,
-    "lat": 28.105059,
-    "lon": -15.440918,
+    "stationCount": 57,
+    "lat": 28.104934,
+    "lon": -15.44095,
     "postalCodes": [
       "35001",
       "35002",
@@ -32147,9 +32133,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 1,
-    "lat": 37.983278,
-    "lon": -2.333306,
+    "stationCount": 2,
+    "lat": 37.97025,
+    "lon": -2.383875,
     "postalCodes": [
       "18820"
     ]
@@ -33190,9 +33176,9 @@
     "provinceId": "38",
     "provinceName": "Santa Cruz de Tenerife",
     "provinceSlug": "santa-cruz-de-tenerife-38",
-    "stationCount": 13,
-    "lat": 28.383252,
-    "lon": -16.583293,
+    "stationCount": 14,
+    "lat": 28.383127,
+    "lon": -16.582716,
     "postalCodes": [
       "38410",
       "38413",
@@ -44811,9 +44797,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 2,
-    "lat": 36.988,
-    "lon": -3.604875,
+    "stationCount": 3,
+    "lat": 36.994463,
+    "lon": -3.605593,
     "postalCodes": [
       "18659"
     ]
@@ -46703,9 +46689,9 @@
     "provinceId": "50",
     "provinceName": "Zaragoza",
     "provinceSlug": "zaragoza-50",
-    "stationCount": 74,
-    "lat": 41.65189,
-    "lon": -0.904613,
+    "stationCount": 75,
+    "lat": 41.651491,
+    "lon": -0.904734,
     "postalCodes": [
       "50001",
       "50002",
