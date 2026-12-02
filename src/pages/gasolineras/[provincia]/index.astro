@@ -2,7 +2,6 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CheapestProvinces from '../../../components/CheapestProvinces.astro';
 import Comparador from '../../../components/Comparador.astro';
-import StationTable from '../../../components/StationTable.astro';
 import { formatPrice } from '../../../lib/fuels.js';
 import { municipalityPages, provincePages, resumen } from '../../../lib/page-data.js';
 import type { ProvincePageDescriptor } from '../../../lib/pages.js';
@@ -96,14 +95,6 @@ const structuredData = [
         <dd class="text-xl font-bold">{formatPrice(page.prices.goa.avg)} €/l</dd>
       </div>
     </dl>
-  </section>
-
-  <section aria-labelledby="ranking" class="mt-8">
-    <h2 id="ranking" class="text-xl font-semibold">Estaciones más baratas de {page.name}</h2>
-    <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
-      Ranking por precio de gasolina 95 E5 sobre {page.prices.g95.count} estaciones con ese precio publicado.
-    </p>
-    <StationTable stations={ranked} fuel="g95" />
   </section>
 
   <div data-ad-slot="contenido" class="ad-slot mt-8" aria-hidden="true"></div>

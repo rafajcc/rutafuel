@@ -2,7 +2,6 @@
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import CheapestProvinces from '../../../../components/CheapestProvinces.astro';
 import Comparador from '../../../../components/Comparador.astro';
-import StationTable from '../../../../components/StationTable.astro';
 import { formatPrice } from '../../../../lib/fuels.js';
 import { haversineKm } from '../../../../lib/geo.js';
 import { municipalityPages, provincePages } from '../../../../lib/page-data.js';
@@ -74,7 +73,7 @@ const structuredData = [
           ? `, ${difference >= 0 ? 'por encima' : 'por debajo'} de la media de ${page.provinceName} (${formatPrice(Math.abs(difference))} €/l).`
           : '.'
       }
-      Consulta el ranking completo, ordena por distancia y abre las estaciones en el mapa.
+      Consulta todas las estaciones en el comparador, ordena por distancia y ábrelas en el mapa.
     </p>
     <dl class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
       <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
@@ -94,11 +93,6 @@ const structuredData = [
         <dd class="text-xl font-bold">{index.stationCount}</dd>
       </div>
     </dl>
-  </section>
-
-  <section aria-labelledby="ranking" class="mt-8">
-    <h2 id="ranking" class="text-xl font-semibold">Las estaciones más baratas en {page.name}</h2>
-    <StationTable stations={ranked} fuel="g95" />
   </section>
 
   <div data-ad-slot="contenido" class="ad-slot mt-8" aria-hidden="true"></div>

@@ -66,6 +66,18 @@ describe('contenido de la portada y las fichas de carburantes', () => {
     assert.match(layout, /<main class="[^"]*\bpt-4\b/);
   });
 
+  it('no duplica el listado de estaciones en las fichas de carburantes', async () => {
+    for (const file of [
+      'src/pages/gasolineras/[provincia]/index.astro',
+      'src/pages/gasolineras/[provincia]/[municipio]/index.astro',
+    ]) {
+      const page = await source(file);
+      assert.ok(!page.includes('Las estaciones más baratas'), `queda el listado en ${file}`);
+      assert.ok(!page.includes('StationTable'), `queda la tabla en ${file}`);
+      assert.ok(page.includes('<Comparador'), `falta el comparador en ${file}`);
+    }
+  });
+
   it('muestra el ranking de provincias en las fichas de provincia y municipio', async () => {
     const component = await source('src/components/CheapestProvinces.astro');
     assert.ok(component.includes('provincePages'));

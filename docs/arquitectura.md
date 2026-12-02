@@ -165,15 +165,16 @@ centroide es aritmético sobre las estaciones reales, no una ubicación oficial.
 
 - `getStaticPaths()` genera 52 páginas de provincia y 1.080 de municipio. El umbral de municipio es
   `stationCount >= 3` y `prices.g95.count >= 2`; evita páginas indexables con información insuficiente.
-  El HTML contiene ranking (top 10 por G95), estadísticas, comparación con la media provincial o
-  nacional, enlaces a localidades cercanas (Haversine sobre centroides), breadcrumbs y JSON-LD.
+  El HTML contiene el comparador de estaciones como único listado (sin tabla de ranking duplicada),
+  estadísticas, comparación con la media provincial o nacional, enlaces a localidades cercanas
+  (Haversine sobre centroides), breadcrumbs y JSON-LD.
 - `src/lib/pages.ts` centraliza los umbrales y construye los descriptores usados tanto por las Rutas
   como por `sitemap.xml`, de modo que no se anuncie una URL que no se genera.
 - `src/lib/read-data.ts` lee los índices desde `process.cwd()/src/data`: durante el prerenderizado
   `import.meta.url` apunta a `dist/.prerender`, por lo que usarlo provocaría `ENOENT`.
-- El ranking es HTML estático (SEO y resiliencia sin JS). El JS de `src/scripts/comparador.ts` solo
-  ordena por precio, distancia o precio en radio, y colorea con cuartiles calculados sobre los
-  establecimientos visibles (`src/lib/colors.ts`). Sin permiso de geolocalización se usa el centro
+- El comparador se renderiza como HTML estático (SEO y resiliencia sin JS). El JS de
+  `src/scripts/comparador.ts` solo ordena por precio, distancia o precio en radio, y colorea con
+  cuartiles calculados sobre los establecimientos visibles (`src/lib/colors.ts`). Sin permiso de geolocalización se usa el centro
   calculado y se admite `?lat=&lon=` para fijar el origen. Preferencias en `localStorage`
   (`rf-mode`, `rf-fuel`, `rf-charge`, `rf-sort`).
 - Leaflet y su CSS se importan dinámicamente al pulsar «Ver en el mapa» (`src/scripts/mapa.ts`). Los
@@ -312,8 +313,8 @@ parciales en `src/data`.
   nombre + ID para garantizar unicidad. El ID es el oficial de MINETUR para gasolineras.
 - `sitemap.xml` y `robots.txt` son endpoints de Astro que reutilizan los descriptores de páginas y
   la fecha de actualización de la fuente. Canonical y Open Graph se generan en `BaseLayout.astro`.
-- JSON-LD: `BreadcrumbList` en cada página jerárquica, `GasStation` para el ranking de carburantes y
-  `ElectricVehicleChargingStation` para el de recarga, ambos dentro de `ItemList`. Solo se publican
+- JSON-LD: `BreadcrumbList` en cada página jerárquica, `GasStation` para la lista de carburantes y
+  `ElectricVehicleChargingStation` para la de recarga, ambas dentro de `ItemList`. Solo se publican
   campos presentes en el dataset: nunca horarios inferidos, valoraciones, disponibilidad ni precios
   inventados.
 - El texto de cada página se calcula desde `estadisticas/`: mínimo y media de G95, media de gasóleo
@@ -326,7 +327,7 @@ parciales en `src/data`.
 
 ## Estado actual y límites
 
-- `npm test`: 94 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
+- `npm test`: 95 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
   `npm run build`: 2.053 rutas con los datos actuales (variable con cada ingesta; portada, `/ruta/`,
   52 provincias y 1.080 municipios de carburantes, 51 provincias y 867 municipios de recarga,
   sitemap y robots). `npm run verify:dist`: 30/30 comprobaciones correctas sobre `dist/` (SEO,
