@@ -15,8 +15,10 @@ describe('contenido de la portada y las fichas de carburantes', () => {
       'FUEL_LABELS[key]',
       'resumen.prices[key].min',
       'resumen.prices[key].avg',
+      'resumen.prices[key].max',
       '>Mínimo<',
       '>Medio<',
+      '>Máximo<',
       '<table',
     ]) {
       assert.ok(home.includes(token), `falta en el resumen: ${token}`);
@@ -74,7 +76,21 @@ describe('contenido de la portada y las fichas de carburantes', () => {
       const page = await source(file);
       assert.ok(!page.includes('Las estaciones más baratas'), `queda el listado en ${file}`);
       assert.ok(!page.includes('StationTable'), `queda la tabla en ${file}`);
+      assert.ok(!page.includes('data-ad-slot="contenido"'), `queda el hueco entre bloques en ${file}`);
       assert.ok(page.includes('<Comparador'), `falta el comparador en ${file}`);
+    }
+  });
+
+  it('no duplica el listado de cargadores en las fichas de recarga', async () => {
+    for (const file of [
+      'src/pages/recarga-electrica/[provincia]/index.astro',
+      'src/pages/recarga-electrica/[provincia]/[municipio]/index.astro',
+    ]) {
+      const page = await source(file);
+      assert.ok(!page.includes('Cargadores de mayor potencia'), `queda el listado en ${file}`);
+      assert.ok(!page.includes('ChargingTable'), `queda la tabla en ${file}`);
+      assert.ok(!page.includes('data-ad-slot="contenido"'), `queda el hueco entre bloques en ${file}`);
+      assert.ok(page.includes('<ChargingComparador'), `falta el comparador en ${file}`);
     }
   });
 

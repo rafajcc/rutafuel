@@ -177,5 +177,5 @@ ejecución local interrumpida no haya dejado datos parciales en `src/data`.
   proveedores propios (o cachear agresivamente) antes de un uso comercial de `/ruta/`.
 - Las teselas de OpenStreetMap tienen política de uso; `TILE_PROVIDERS` en `src/scripts/mapa.ts`
   permite cambiar de proveedor sin reescribir marcadores ni filtros.
-- La monetización sigue preparada pero inactiva: los huecos `data-ad-slot` tienen altura fija para
-  evitar CLS y no influyen en el orden de los resultados.
+- La monetización sigue preparada pero inactiva: el marcador `data-ad-slot` de la cabecera no reserva
+  altura y los listados de resultados no incluyen huecos entre bloques.

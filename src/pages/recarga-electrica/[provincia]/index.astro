@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ChargingComparador from '../../../components/ChargingComparador.astro';
-import ChargingTable from '../../../components/ChargingTable.astro';
 import { connectorLabel, hasRecentKnownStatus } from '../../../lib/charging.js';
 import type { ChargingProvincePage } from '../../../lib/charging-pages.js';
 import {
@@ -105,16 +104,6 @@ const structuredData = [
         : 'La fuente no publica un estado reciente: no se ofrece filtro de disponibilidad.'}
     </p>
   </section>
-
-  <section aria-labelledby="ranking-recarga" class="mt-8">
-    <h2 id="ranking-recarga" class="text-xl font-semibold">Cargadores de mayor potencia en {page.name}</h2>
-    <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
-      Ranking por potencia máxima registrada, no por disponibilidad.
-    </p>
-    <ChargingTable stations={ranked} />
-  </section>
-
-  <div data-ad-slot="contenido" class="ad-slot mt-8" aria-hidden="true"></div>
 
   <ChargingComparador
     source={`/data/cargadores/provincias/${page.id}.json`}

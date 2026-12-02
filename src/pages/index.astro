@@ -58,12 +58,13 @@ const structuredData = {
       <h2 id="resumen" class="text-xl font-semibold">Resumen de precios</h2>
       <div class="mt-4 overflow-hidden rounded-xl bg-white dark:bg-slate-900">
         <table class="w-full text-sm">
-          <caption class="sr-only">Precios mínimos y medios por tipo de combustible, en euros por litro</caption>
+          <caption class="sr-only">Precios mínimos, medios y máximos por tipo de combustible, en euros por litro</caption>
           <thead class="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500 dark:border-slate-800">
             <tr>
               <th scope="col" class="px-4 py-2 text-left font-medium">Combustible</th>
               <th scope="col" class="px-4 py-2 text-right font-medium">Mínimo</th>
               <th scope="col" class="px-4 py-2 text-right font-medium">Medio</th>
+              <th scope="col" class="px-4 py-2 text-right font-medium">Máximo</th>
             </tr>
           </thead>
           <tbody>
@@ -76,6 +77,9 @@ const structuredData = {
                   </td>
                   <td class="px-4 py-2 text-right font-semibold tabular-nums">
                     {formatPrice(resumen.prices[key].avg)} €/l
+                  </td>
+                  <td class="px-4 py-2 text-right font-semibold tabular-nums">
+                    {formatPrice(resumen.prices[key].max)} €/l
                   </td>
                 </tr>
               ))

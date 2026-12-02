@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import ChargingComparador from '../../../../components/ChargingComparador.astro';
-import ChargingTable from '../../../../components/ChargingTable.astro';
 import { connectorLabel, hasRecentKnownStatus } from '../../../../lib/charging.js';
 import type { ChargingMunicipalityPage } from '../../../../lib/charging-pages.js';
 import { haversineKm } from '../../../../lib/geo.js';
@@ -110,13 +109,6 @@ const structuredData = [breadcrumbSchema(crumbs, siteUrl), chargingStationListSc
         : 'La fuente no publica un estado reciente: no se ofrece filtro de disponibilidad.'}
     </p>
   </section>
-
-  <section aria-labelledby="ranking-recarga" class="mt-8">
-    <h2 id="ranking-recarga" class="text-xl font-semibold">Cargadores de mayor potencia en {page.name}</h2>
-    <ChargingTable stations={ranked} />
-  </section>
-
-  <div data-ad-slot="contenido" class="ad-slot mt-8" aria-hidden="true"></div>
 
   <ChargingComparador
     source={`/data/cargadores/municipios/${page.provinceId}/${page.id}.json`}

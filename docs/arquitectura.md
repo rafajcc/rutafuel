@@ -187,8 +187,8 @@ centroide es aritmético sobre las estaciones reales, no una ubicación oficial.
   «Recarga eléctrica» derivan su color de `aria-selected` (reglas en `global.css`), y ambos botones
   de geolocalización se llaman «Usar mi ubicación». El resumen inferior cambia con la pestaña: precios
   de carburantes o instalaciones, puntos, potencia y conectores de recarga.
-- El resumen de carburantes de la portada es una única tabla con el precio mínimo y medio de los cinco
-  combustibles (`FUEL_KEYS`/`FUEL_LABELS`). El ranking nacional de provincias más baratas se muestra en
+- El resumen de carburantes de la portada es una única tabla con el precio mínimo, medio y máximo de
+  los cinco combustibles (`FUEL_KEYS`/`FUEL_LABELS`). El ranking nacional de provincias más baratas se muestra en
   las fichas de provincia y municipio de gasolineras (`CheapestProvinces.astro`), no en la portada;
   tampoco hay enlaces a la localidad más barata ni a una provincia de recarga.
 
@@ -327,7 +327,7 @@ parciales en `src/data`.
 
 ## Estado actual y límites
 
-- `npm test`: 95 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
+- `npm test`: 96 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
   `npm run build`: 2.053 rutas con los datos actuales (variable con cada ingesta; portada, `/ruta/`,
   52 provincias y 1.080 municipios de carburantes, 51 provincias y 867 municipios de recarga,
   sitemap y robots). `npm run verify:dist`: 30/30 comprobaciones correctas sobre `dist/` (SEO,
@@ -342,9 +342,9 @@ parciales en `src/data`.
   contra endpoints reales y decidir el proveedor de producción antes de publicar `/ruta/`.
 - Los precios no son tiempo real: son los declarados en la última publicación oficial. La web muestra
   la fecha de actualización de la fuente y una advertencia explícita.
-- Modo claro/oscuro y huecos `data-ad-slot` de contenido con altura fija preparan la monetización
-  futura sin introducir anuncios ni afiliados en el MVP. La cabecera conserva solo el marcador, sin
-  altura reservada, para no separar el contenido del encabezado.
+- Modo claro/oscuro y el marcador `data-ad-slot` de la cabecera, sin altura reservada, preparan la
+  monetización futura sin introducir anuncios ni afiliados en el MVP. Los listados de resultados no
+  reservan huecos para no separar el primer bloque del comparador.
 
 ## Despliegue
 
