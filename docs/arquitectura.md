@@ -30,6 +30,10 @@ de desarrollo para que los scripts funcionen también en entornos con Node del s
 
 ## Modelo de datos de carburantes
 
+Endpoint actual: `GET https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/`
+(mismo servicio y esquema que en `sedeaplicaciones.minetur.gob.es`, que devuelve 503 desde el 03/12/2026).
+Se mantiene el identificador de fuente `MINETUR` por compatibilidad con la procedencia y los metadatos.
+
 Campos mapeados desde la respuesta real (verificada contra la API el 26/11/2026):
 
 | Modelo | Campo de la API | Notas |

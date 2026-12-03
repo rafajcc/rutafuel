@@ -3,13 +3,35 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, it } from 'node:test';
-import { normalizeStation, normalizeStations, parseSourceDate, validateResponse } from '../scripts/lib/gasolineras.js';
+import {
+  MINETUR_URL,
+  normalizeStation,
+  normalizeStations,
+  parseSourceDate,
+  validateResponse,
+} from '../scripts/lib/gasolineras.js';
 import type { MineturResponse } from '../scripts/lib/types.js';
 
 const fixturePath = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'fixtures/api-response.json');
 const fixture = JSON.parse(readFileSync(fixturePath, 'utf8')) as MineturResponse;
 
 describe('normalización de la API del Ministerio', () => {
+  it('usa el dominio actual del servicio de precios', () => {
+    const expected =
+      'https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/';
+    assert.equal(MINETUR_URL, expected);
+    assert.ok(!MINETUR_URL.includes('sedeaplicaciones.minetur.gob.es'));
+
+    const metadataPath = path.resolve(
+      path.dirname(fileURLToPath(import.meta.url)),
+      '../src/data/metadata.json',
+    );
+    const metadata = JSON.parse(readFileSync(metadataPath, 'utf8')) as {
+      sources: Array<{ id: string; url: string }>;
+    };
+    assert.equal(metadata.sources.find((source) => source.id === 'MINETUR')?.url, expected);
+  });
+
   it('valida la forma de una respuesta real', () => {
     const result = validateResponse(fixture);
     assert.equal(result.records.length, 6);

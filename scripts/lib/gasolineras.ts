@@ -9,8 +9,9 @@ import type {
 } from './types.js';
 import { slugify, titleCaseProvince, uniqueSlug } from './slug.js';
 
+/** Dominio actual del servicio (el antiguo `sedeaplicaciones.minetur.gob.es` devuelve 503 desde 2026-12-03). */
 export const MINETUR_URL =
-  'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/';
+  'https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/';
 
 /** Campos de la respuesta real que consumedor el pipeline (verificado 2026-11-26). */
 export const EXPECTED_RESPONSE_KEYS = ['Fecha', 'ListaEESSPrecio', 'ResultadoConsulta'] as const;
