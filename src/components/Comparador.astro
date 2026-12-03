@@ -1,11 +1,16 @@
 ---
+import { formatPrice, FUEL_LABELS, type FuelKey } from '../lib/fuels.js';
+import type { PriceStatsLike } from '../lib/pages.js';
+
 interface Props {
   source: string;
   center: { lat: number; lon: number };
   context: string;
+  prices: Record<FuelKey, PriceStatsLike>;
 }
 
-const { source, center, context } = Astro.props;
+const { source, center, context, prices } = Astro.props;
+const initial = prices.g95;
 ---
 
 <section
@@ -21,6 +26,27 @@ const { source, center, context } = Astro.props;
   <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
     Ordena por precio o distancia. Los precios son los declarados por la fuente oficial.
   </p>
+
+  <h3 class="mt-5 text-sm font-semibold" data-stats-title>{FUEL_LABELS.g95}</h3>
+  <dl data-fuel-stats class="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-4">
+    <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
+      <dt class="text-xs uppercase text-slate-500">Mínimo</dt>
+      <dd data-stat="min" class="text-xl font-bold">{formatPrice(initial.min)} €/l</dd>
+    </div>
+    <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
+      <dt class="text-xs uppercase text-slate-500">Medio</dt>
+      <dd data-stat="avg" class="text-xl font-bold">{formatPrice(initial.avg)} €/l</dd>
+    </div>
+    <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
+      <dt class="text-xs uppercase text-slate-500">Máximo</dt>
+      <dd data-stat="max" class="text-xl font-bold">{formatPrice(initial.max)} €/l</dd>
+    </div>
+    <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
+      <dt class="text-xs uppercase text-slate-500">Estaciones</dt>
+      <dd data-stat="count" class="text-xl font-bold">{initial.count.toLocaleString('es-ES')}</dd>
+    </div>
+  </dl>
+  <script type="application/json" data-fuel-stats-json is:inline set:html={JSON.stringify(prices)} />
 
   <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
     <label class="block text-sm">
@@ -74,7 +100,7 @@ const { source, center, context } = Astro.props;
     Cargando estaciones…
   </p>
 
-  <div class="mt-3 overflow-x-auto">
+  <div data-results-table class="mt-3 overflow-x-auto">
     <table class="w-full min-w-[36rem] text-left text-sm">
       <thead class="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">
         <tr>

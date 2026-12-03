@@ -161,7 +161,8 @@ async function initSearch(): Promise<void> {
   submit.addEventListener('click', () => {
     const entry = resolve();
     if (!entry) {
-      status.textContent = 'No encontramos esa localidad. Prueba con otro nombre o código postal.';
+      status.textContent =
+        'No encontramos esa localidad. Prueba con otro nombre o código postal, o usa tu ubicación.';
       return;
     }
     window.location.assign(pageUrl(entry));
@@ -268,7 +269,8 @@ async function initChargingSearch(): Promise<void> {
   submit.addEventListener('click', () => {
     const entry = resolve();
     if (!entry) {
-      status.textContent = 'No encontramos esa localidad con cargadores. Prueba con otro nombre.';
+      status.textContent =
+        'No encontramos esa localidad con cargadores. Prueba con otro nombre o usa tu ubicación.';
       return;
     }
     window.location.assign(chargingPageUrl(entry));

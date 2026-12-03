@@ -26,6 +26,13 @@ interface WebIndex {
 
 type SortMode = 'price' | 'distance' | 'price-radius';
 
+interface FuelStats {
+  min: number | null;
+  avg: number | null;
+  max: number | null;
+  count: number;
+}
+
 function read(key: string): string | null {
   try {
     return localStorage.getItem(key);
@@ -85,7 +92,46 @@ async function init(root: HTMLElement): Promise<void> {
   const geolocate = root.querySelector<HTMLButtonElement>('[data-geolocate]');
   const mapToggle = root.querySelector<HTMLButtonElement>('[data-map-toggle]');
   const mapContainer = root.querySelector<HTMLElement>('[data-map-container]');
-  if (!fuelSelect || !sortSelect || !radiusSelect || !radiusField || !status || !tbody || !mapToggle || !mapContainer) return;
+  const statsTitle = root.querySelector<HTMLElement>('[data-stats-title]');
+  const statsJson = root.querySelector<HTMLScriptElement>('[data-fuel-stats-json]');
+  const statMin = root.querySelector<HTMLElement>('[data-stat="min"]');
+  const statAvg = root.querySelector<HTMLElement>('[data-stat="avg"]');
+  const statMax = root.querySelector<HTMLElement>('[data-stat="max"]');
+  const statCount = root.querySelector<HTMLElement>('[data-stat="count"]');
+  if (
+    !fuelSelect ||
+    !sortSelect ||
+    !radiusSelect ||
+    !radiusField ||
+    !status ||
+    !tbody ||
+    !mapToggle ||
+    !mapContainer ||
+    !statsTitle ||
+    !statsJson ||
+    !statMin ||
+    !statAvg ||
+    !statMax ||
+    !statCount
+  )
+    return;
+
+  let fuelStats: Partial<Record<FuelKey, FuelStats>> = {};
+  try {
+    fuelStats = JSON.parse(statsJson.textContent || '{}') as Partial<Record<FuelKey, FuelStats>>;
+  } catch {
+    // Sin datos de resumen se mantienen los valores renderizados en el HTML.
+  }
+
+  const renderStats = (fuel: FuelKey): void => {
+    const data = fuelStats[fuel];
+    if (!data) return;
+    statsTitle.textContent = FUEL_LABELS[fuel];
+    statMin.textContent = `${formatPrice(data.min)} €/l`;
+    statAvg.textContent = `${formatPrice(data.avg)} €/l`;
+    statMax.textContent = `${formatPrice(data.max)} €/l`;
+    statCount.textContent = data.count.toLocaleString('es-ES');
+  };
 
   const savedFuel = read('rf-fuel');
   if (isFuelKey(savedFuel)) fuelSelect.value = savedFuel;
@@ -142,6 +188,7 @@ async function init(root: HTMLElement): Promise<void> {
 
   const render = () => {
     const fuel = isFuelKey(fuelSelect.value) ? fuelSelect.value : 'g95';
+    renderStats(fuel);
     radiusField.hidden = sortSelect.value !== 'price-radius';
     const items = filtered();
     const scale = priceScale(items.map((station) => station.prices[fuel]).filter((price): price is number => price !== null));
@@ -153,6 +200,7 @@ async function init(root: HTMLElement): Promise<void> {
 
       const nameCell = document.createElement('td');
       nameCell.className = 'py-2 pr-3';
+      nameCell.dataset.label = 'Estación';
       const name = document.createElement('span');
       name.className = 'font-medium';
       name.textContent = station.name || `Estación ${station.id}`;
@@ -164,23 +212,30 @@ async function init(root: HTMLElement): Promise<void> {
 
       const priceCell = document.createElement('td');
       priceCell.className = 'py-2 pr-3 font-semibold tabular-nums';
+      priceCell.dataset.label = 'Precio';
       priceCell.textContent = `${formatPrice(price)} €/l`;
       const color = priceColor(priceLevel(price, scale));
       if (color) priceCell.style.color = color;
 
       const distanceCell = document.createElement('td');
       distanceCell.className = 'py-2 pr-3 tabular-nums';
+      distanceCell.dataset.label = 'Distancia';
       distanceCell.textContent = formatDistance(distanceOf(origin, station));
 
       const linksCell = document.createElement('td');
       linksCell.className = 'py-2 text-sm';
+      linksCell.dataset.label = 'Enlaces';
       linksCell.append(externalLinks(station));
 
       row.append(nameCell, priceCell, distanceCell, linksCell);
       tbody.append(row);
     }
 
-    status.textContent = `${items.length.toLocaleString('es-ES')} estaciones con precio para ${FUEL_LABELS[fuel]}.`;
+    const pricedCount = items.filter((station) => station.prices[fuel] !== null).length;
+    status.textContent =
+      pricedCount === items.length
+        ? `${items.length.toLocaleString('es-ES')} estaciones con precio para ${FUEL_LABELS[fuel]}.`
+        : `${items.length.toLocaleString('es-ES')} estaciones; ${pricedCount.toLocaleString('es-ES')} con precio para ${FUEL_LABELS[fuel]}.`;
     map?.update(mapStations(items, fuel), FUEL_LABELS[fuel]);
   };
 

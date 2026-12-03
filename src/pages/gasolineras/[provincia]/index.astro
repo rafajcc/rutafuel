@@ -77,30 +77,13 @@ const structuredData = [
       }
       Puedes ordenar las estaciones por precio o distancia y verlas en el mapa.
     </p>
-    <dl class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-      <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
-        <dt class="text-xs uppercase text-slate-500">Estaciones</dt>
-        <dd class="text-xl font-bold">{index.stationCount}</dd>
-      </div>
-      <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
-        <dt class="text-xs uppercase text-slate-500">G95 mínima</dt>
-        <dd class="text-xl font-bold">{formatPrice(page.prices.g95.min)} €/l</dd>
-      </div>
-      <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
-        <dt class="text-xs uppercase text-slate-500">G95 media</dt>
-        <dd class="text-xl font-bold">{formatPrice(page.prices.g95.avg)} €/l</dd>
-      </div>
-      <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
-        <dt class="text-xs uppercase text-slate-500">Gasóleo A medio</dt>
-        <dd class="text-xl font-bold">{formatPrice(page.prices.goa.avg)} €/l</dd>
-      </div>
-    </dl>
   </section>
 
   <Comparador
     source={`/data/gasolineras/provincias/${page.id}.json`}
     center={center}
     context={page.name}
+    prices={page.prices}
   />
 
   <section aria-labelledby="municipios" class="mt-8">

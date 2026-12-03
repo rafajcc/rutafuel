@@ -166,27 +166,32 @@ centroide es aritmético sobre las estaciones reales, no una ubicación oficial.
 - `getStaticPaths()` genera 52 páginas de provincia y 1.080 de municipio. El umbral de municipio es
   `stationCount >= 3` y `prices.g95.count >= 2`; evita páginas indexables con información insuficiente.
   El HTML contiene el comparador de estaciones como único listado (sin tabla de ranking duplicada),
-  estadísticas, comparación con la media provincial o nacional, enlaces a localidades cercanas
-  (Haversine sobre centroides), breadcrumbs y JSON-LD.
+  con el resumen de mínimo, medio, máximo y estaciones del combustible seleccionado, comparación con
+  la media provincial o nacional, enlaces a localidades cercanas (Haversine sobre centroides),
+  breadcrumbs y JSON-LD.
 - `src/lib/pages.ts` centraliza los umbrales y construye los descriptores usados tanto por las Rutas
   como por `sitemap.xml`, de modo que no se anuncie una URL que no se genera.
 - `src/lib/read-data.ts` lee los índices desde `process.cwd()/src/data`: durante el prerenderizado
   `import.meta.url` apunta a `dist/.prerender`, por lo que usarlo provocaría `ENOENT`.
-- El comparador se renderiza como HTML estático (SEO y resiliencia sin JS). El JS de
-  `src/scripts/comparador.ts` solo ordena por precio, distancia o precio en radio, y colorea con
-  cuartiles calculados sobre los establecimientos visibles (`src/lib/colors.ts`). Sin permiso de geolocalización se usa el centro
-  calculado y se admite `?lat=&lon=` para fijar el origen. Preferencias en `localStorage`
-  (`rf-mode`, `rf-fuel`, `rf-charge`, `rf-sort`).
+- El comparador carga el índice JSON y renderiza la tabla en cliente. El resumen de precios parte de
+  los datos del build y se actualiza con el selector de combustible (mínimo, medio, máximo y número
+  de estaciones). El JS de `src/scripts/comparador.ts` ordena por precio, distancia o precio en radio,
+  y colorea con cuartiles calculados sobre los establecimientos visibles (`src/lib/colors.ts`). Sin
+  permiso de geolocalización se usa el centro calculado y se admite `?lat=&lon=` para fijar el origen.
+  Preferencias en `localStorage` (`rf-mode`, `rf-fuel`, `rf-charge`, `rf-sort`). En móvil vertical la
+  tabla se convierte en tarjetas con precio, distancia y enlaces bajo el nombre de la estación; en
+  pantallas anchas o apaisadas se mantiene la tabla.
 - Leaflet y su CSS se importan dinámicamente al pulsar «Ver en el mapa» (`src/scripts/mapa.ts`). Los
   marcadores son `divIcon` (sin imágenes externas), se agrupan en celdas de 0,02° con más de 120
   estaciones y zoom bajo, y el proveedor de teselas se elige en `TILE_PROVIDERS` (solo `osm` por
   ahora). Cambiar de proveedor no obliga a reescribir marcadores ni filtros. La atribución de
   OpenStreetMap se muestra en el mapa.
 - La portada usa el mismo índice ligero para sugerir localidades y, con geolocalización, elegir la
-  más cercana. El ancla `#recarga` abre directamente el modo eléctrico. Las pestañas «Carburantes» y
-  «Recarga eléctrica» derivan su color de `aria-selected` (reglas en `global.css`), y ambos botones
-  de geolocalización se llaman «Usar mi ubicación». El resumen inferior cambia con la pestaña: precios
-  de carburantes o instalaciones, puntos, potencia y conectores de recarga.
+  más cercana. El buscador pregunta «¿Qué quieres repostar?» y, si no encuentra la localidad,
+  recomienda también usar la ubicación. El ancla `#recarga` abre directamente el modo eléctrico. Las
+  pestañas «Carburantes» y «Recarga eléctrica» derivan su color de `aria-selected` (reglas en
+  `global.css`), y ambos botones de geolocalización se llaman «Usar mi ubicación». El resumen inferior
+  cambia con la pestaña: precios de carburantes o instalaciones, puntos, potencia y conectores.
 - El resumen de carburantes de la portada es una única tabla con el precio mínimo, medio y máximo de
   los cinco combustibles (`FUEL_KEYS`/`FUEL_LABELS`). El ranking nacional de provincias más baratas se muestra en
   las fichas de provincia y municipio de gasolineras (`CheapestProvinces.astro`), no en la portada;
@@ -327,7 +332,7 @@ parciales en `src/data`.
 
 ## Estado actual y límites
 
-- `npm test`: 96 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
+- `npm test`: 98 pruebas (25 suites); `npm run check`: 0 errores, 0 avisos, 0 hints;
   `npm run build`: 2.053 rutas con los datos actuales (variable con cada ingesta; portada, `/ruta/`,
   52 provincias y 1.080 municipios de carburantes, 51 provincias y 867 municipios de recarga,
   sitemap y robots). `npm run verify:dist`: 30/30 comprobaciones correctas sobre `dist/` (SEO,
