@@ -35,9 +35,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 2,
-    "lat": 38.189667,
-    "lon": -1.046028,
+    "stationCount": 3,
+    "lat": 38.216519,
+    "lon": -1.055917,
     "postalCodes": [
       "30640"
     ]
@@ -857,9 +857,9 @@
     "provinceId": "02",
     "provinceName": "Albacete",
     "provinceSlug": "albacete-02",
-    "stationCount": 45,
-    "lat": 38.995754,
-    "lon": -1.880109,
+    "stationCount": 46,
+    "lat": 38.995542,
+    "lon": -1.880295,
     "postalCodes": [
       "02001",
       "02002",
@@ -9961,9 +9961,9 @@
     "provinceId": "45",
     "provinceName": "Toledo",
     "provinceSlug": "toledo-45",
-    "stationCount": 2,
-    "lat": 39.895306,
-    "lon": -5.318209,
+    "stationCount": 1,
+    "lat": 39.895111,
+    "lon": -5.303639,
     "postalCodes": [
       "45580"
     ]
@@ -15435,9 +15435,9 @@
     "provinceId": "06",
     "provinceName": "Badajoz",
     "provinceSlug": "badajoz-06",
-    "stationCount": 17,
-    "lat": 38.991487,
-    "lon": -5.857154,
+    "stationCount": 18,
+    "lat": 38.990239,
+    "lon": -5.85737,
     "postalCodes": [
       "06400",
       "06412",
@@ -23627,9 +23627,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 16,
-    "lat": 41.726889,
-    "lon": 1.833703,
+    "stationCount": 17,
+    "lat": 41.724966,
+    "lon": 1.834052,
     "postalCodes": [
       "08240",
       "08241"
@@ -29806,9 +29806,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 22,
-    "lat": 39.522184,
-    "lon": -0.457759,
+    "stationCount": 23,
+    "lat": 39.522562,
+    "lon": -0.457216,
     "postalCodes": [
       "46182",
       "46980",
@@ -30369,9 +30369,9 @@
     "provinceId": "10",
     "provinceName": "Cáceres",
     "provinceSlug": "caceres-10",
-    "stationCount": 2,
-    "lat": 39.890125,
-    "lon": -5.447722,
+    "stationCount": 3,
+    "lat": 39.879852,
+    "lon": -5.455315,
     "postalCodes": [
       "10335"
     ]
@@ -32564,6 +32564,20 @@
     "postalCodes": [
       "11510",
       "11519"
+    ]
+  },
+  {
+    "id": "1791",
+    "name": "Puerto Serrano",
+    "slug": "puerto-serrano-1791",
+    "provinceId": "11",
+    "provinceName": "Cádiz",
+    "provinceSlug": "cadiz-11",
+    "stationCount": 1,
+    "lat": 36.913861,
+    "lon": -5.554528,
+    "postalCodes": [
+      "11659"
     ]
   },
   {
@@ -40565,20 +40579,6 @@
     "lon": -3.041014,
     "postalCodes": [
       "19190"
-    ]
-  },
-  {
-    "id": "1726",
-    "name": "Torno (El)",
-    "slug": "torno-el-1726",
-    "provinceId": "10",
-    "provinceName": "Cáceres",
-    "provinceSlug": "caceres-10",
-    "stationCount": 1,
-    "lat": 40.134556,
-    "lon": -5.948556,
-    "postalCodes": [
-      "10617"
     ]
   },
   {

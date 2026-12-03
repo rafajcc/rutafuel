@@ -1,10 +1,10 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-03T09:01:58.221Z",
-  "sourceUpdatedAt": "2026-12-01T22:51:45",
+  "generatedAt": "2026-12-03T10:41:18.993Z",
+  "sourceUpdatedAt": "2026-12-03T11:42:44",
   "totals": {
     "stations": 12177,
-    "points": 36196,
+    "points": 36198,
     "maxPowerKw": 1000,
     "duplicatesRemoved": 0,
     "malformedRipreeRows": 0
@@ -21,8 +21,8 @@
     "avg": 50.19
   },
   "status": {
-    "unknown": 12114,
-    "operational": 63,
+    "unknown": 12112,
+    "operational": 65,
     "out-of-service": 0
   },
   "accessibility": {
@@ -125,7 +125,7 @@
   "quality": {
     "withoutCoordinates": 0,
     "withoutPower": 0,
-    "unknownStatus": 12114,
+    "unknownStatus": 12112,
     "unknownAccess": 10875
   }
 }

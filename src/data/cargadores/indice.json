@@ -125,7 +125,7 @@
       "name": "Burgos",
       "slug": "burgos-burgos",
       "stationCount": 156,
-      "pointCount": 465,
+      "pointCount": 467,
       "maxPowerKw": 400,
       "center": {
         "lat": 42.339743,
@@ -7458,7 +7458,7 @@
       "slug": "espinosa-de-los-monteros-burgos-espinosa-de-los-monteros",
       "provinceId": "burgos",
       "stationCount": 2,
-      "pointCount": 5,
+      "pointCount": 7,
       "maxPowerKw": 180,
       "center": {
         "lat": 43.06817,
