@@ -4,8 +4,8 @@
   "sources": [
     {
       "id": "MINETUR",
-      "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-12-02T05:17:01.882Z",
+      "url": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
+      "fetchedAt": "2026-12-03T09:02:04.236Z",
       "status": "active",
       "sourceUpdatedAt": "2026-12-02T06:16:40",
       "sourceUpdatedAtRaw": "02/12/2026 6:16:40",
