@@ -1,16 +1,16 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-03T10:41:18.993Z",
+  "generatedAt": "2026-12-04T04:42:41.591Z",
   "sources": [
     {
       "id": "MINETUR",
       "url": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-12-03T10:41:50.912Z",
+      "fetchedAt": "2026-12-04T04:43:07.950Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-12-03T11:41:19",
-      "sourceUpdatedAtRaw": "03/12/2026 11:41:19",
-      "recordsReceived": 11576,
-      "recordsProcessed": 11575,
+      "sourceUpdatedAt": "2026-12-04T05:42:42",
+      "sourceUpdatedAtRaw": "04/12/2026 5:42:42",
+      "recordsReceived": 11579,
+      "recordsProcessed": 11578,
       "recordsDiscarded": 1,
       "recordsWithoutCoordinates": 1,
       "duplicateRecords": 0
@@ -18,10 +18,10 @@
     {
       "id": "RIPREE",
       "url": "https://energia.serviciosmin.gob.es/Ripree/ExportarInstalaciones/GenerarExcel",
-      "fetchedAt": "2026-12-03T10:44:35.779Z",
+      "fetchedAt": "2026-12-04T04:45:21.291Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-12-03T11:42:44",
-      "sourceUpdatedAtRaw": "20261203_114244",
+      "sourceUpdatedAt": "2026-12-04T05:43:51",
+      "sourceUpdatedAtRaw": "20261204_054351",
       "recordsReceived": 43410,
       "recordsProcessed": 12177,
       "recordsDiscarded": 0,
@@ -31,7 +31,7 @@
     {
       "id": "OCM",
       "url": "https://api.openchargemap.io/v3/poi/",
-      "fetchedAt": "2026-12-03T10:41:18.993Z",
+      "fetchedAt": "2026-12-04T04:42:41.591Z",
       "status": "skipped",
       "note": "OCM_API_KEY no configurada; fuente opcional omitida",
       "recordsReceived": 0,
@@ -43,18 +43,18 @@
   ],
   "validation": {
     "ok": true,
-    "checkedAt": "2026-12-03T10:41:18.993Z",
+    "checkedAt": "2026-12-04T04:42:41.591Z",
     "checks": [
       {
         "name": "registros-mínimos",
         "ok": true,
-        "detail": "11575 estaciones válidas",
+        "detail": "11578 estaciones válidas",
         "severity": "error"
       },
       {
         "name": "identificadores-únicos",
         "ok": true,
-        "detail": "11575 IDs únicos para 11575 estaciones",
+        "detail": "11578 IDs únicos para 11578 estaciones",
         "severity": "error"
       },
       {
@@ -96,37 +96,37 @@
       {
         "name": "variación-vs-anterior",
         "ok": true,
-        "detail": "0.04% de variación respecto a 11570 estaciones",
+        "detail": "0.03% de variación respecto a 11575 estaciones",
         "severity": "error"
       },
       {
         "name": "fecha-fuente-no-regresiva",
         "ok": true,
-        "detail": "fuente anterior 2026-12-03T10:01:59, actual 2026-12-03T11:41:19",
+        "detail": "fuente anterior 2026-12-03T11:41:19, actual 2026-12-04T05:42:42",
         "severity": "warning"
       },
       {
         "name": "fichero-maestro",
         "ok": true,
-        "detail": "estaciones.json con 11575 registros",
+        "detail": "estaciones.json con 11578 registros",
         "severity": "error"
       },
       {
         "name": "índices-generados",
         "ok": true,
-        "detail": "52 índices de provincia, 3270 de municipio",
+        "detail": "52 índices de provincia, 3272 de municipio",
         "severity": "error"
       },
       {
         "name": "índices-coherentes",
         "ok": true,
-        "detail": "11575 estaciones indexadas",
+        "detail": "11578 estaciones indexadas",
         "severity": "error"
       },
       {
         "name": "buscador-coherente",
         "ok": true,
-        "detail": "3270 entradas de búsqueda, 0 inválidas",
+        "detail": "3272 entradas de búsqueda, 0 inválidas",
         "severity": "error"
       },
       {
@@ -234,7 +234,7 @@
       {
         "name": "rutas-indice-coherente",
         "ok": true,
-        "detail": "11575 gasolineras y 12177 cargadores en 928 celdas",
+        "detail": "11578 gasolineras y 12177 cargadores en 928 celdas",
         "severity": "error"
       },
       {
@@ -246,9 +246,9 @@
     ]
   },
   "totals": {
-    "stations": 11575,
+    "stations": 11578,
     "provinces": 52,
-    "municipalities": 3270,
+    "municipalities": 3272,
     "discarded": 1,
     "duplicates": 0,
     "withoutCoordinates": 1,

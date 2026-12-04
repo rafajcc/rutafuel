@@ -440,20 +440,6 @@
     ]
   },
   {
-    "id": "1942",
-    "name": "Agudo",
-    "slug": "agudo-1942",
-    "provinceId": "13",
-    "provinceName": "Ciudad Real",
-    "provinceSlug": "ciudad-real-13",
-    "stationCount": 1,
-    "lat": 38.980472,
-    "lon": -4.864444,
-    "postalCodes": [
-      "13410"
-    ]
-  },
-  {
     "id": "5044",
     "name": "Aguilar de Campoo",
     "slug": "aguilar-de-campoo-5044",
@@ -2731,9 +2717,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 48,
-    "lat": 38.359253,
-    "lon": -0.501866,
+    "stationCount": 49,
+    "lat": 38.360309,
+    "lon": -0.503174,
     "postalCodes": [
       "03005",
       "03006",
@@ -2969,6 +2955,20 @@
     ]
   },
   {
+    "id": "4464",
+    "name": "Almargen",
+    "slug": "almargen-4464",
+    "provinceId": "29",
+    "provinceName": "Málaga",
+    "provinceSlug": "malaga-29",
+    "stationCount": 1,
+    "lat": 37.005806,
+    "lon": -5.001444,
+    "postalCodes": [
+      "29330"
+    ]
+  },
+  {
     "id": "6176",
     "name": "Almarza",
     "slug": "almarza-6176",
@@ -3143,9 +3143,9 @@
     "provinceId": "04",
     "provinceName": "Almería",
     "provinceSlug": "almeria-04",
-    "stationCount": 34,
-    "lat": 36.847258,
-    "lon": -2.42141,
+    "stationCount": 35,
+    "lat": 36.847084,
+    "lon": -2.421926,
     "postalCodes": [
       "04001",
       "04002",
@@ -6142,9 +6142,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 7,
-    "lat": 41.518369,
-    "lon": 2.136476,
+    "stationCount": 8,
+    "lat": 41.518969,
+    "lon": 2.134597,
     "postalCodes": [
       "08210"
     ]
@@ -10700,9 +10700,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 3,
-    "lat": 41.625435,
-    "lon": 2.282695,
+    "stationCount": 2,
+    "lat": 41.624764,
+    "lon": 2.280889,
     "postalCodes": [
       "08420"
     ]
@@ -18412,9 +18412,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 26,
-    "lat": 40.2997,
-    "lon": -3.711225,
+    "stationCount": 27,
+    "lat": 40.299863,
+    "lon": -3.711778,
     "postalCodes": [
       "28901",
       "28903",
@@ -20031,6 +20031,20 @@
     ]
   },
   {
+    "id": "6415",
+    "name": "Horta de Sant Joan",
+    "slug": "horta-de-sant-joan-6415",
+    "provinceId": "43",
+    "provinceName": "Tarragona",
+    "provinceSlug": "tarragona-43",
+    "stationCount": 1,
+    "lat": 40.934639,
+    "lon": 0.309417,
+    "postalCodes": [
+      "43596"
+    ]
+  },
+  {
     "id": "3668",
     "name": "Hospital de Órbigo",
     "slug": "hospital-de-orbigo-3668",
@@ -21519,6 +21533,20 @@
     "lon": -3.04575,
     "postalCodes": [
       "01423"
+    ]
+  },
+  {
+    "id": "6109",
+    "name": "Lantejuela (La)",
+    "slug": "lantejuela-la-6109",
+    "provinceId": "41",
+    "provinceName": "Sevilla",
+    "provinceSlug": "sevilla-41",
+    "stationCount": 1,
+    "lat": 37.355361,
+    "lon": -5.224639,
+    "postalCodes": [
+      "41630"
     ]
   },
   {
@@ -23173,9 +23201,9 @@
     "provinceId": "45",
     "provinceName": "Toledo",
     "provinceSlug": "toledo-45",
-    "stationCount": 8,
-    "lat": 39.508226,
-    "lon": -3.52392,
+    "stationCount": 9,
+    "lat": 39.503376,
+    "lon": -3.527534,
     "postalCodes": [
       "45710"
     ]
@@ -26831,9 +26859,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 111,
-    "lat": 37.974967,
-    "lon": -1.143998,
+    "stationCount": 109,
+    "lat": 37.976401,
+    "lon": -1.144049,
     "postalCodes": [
       "30001",
       "30002",
@@ -27687,20 +27715,6 @@
     ]
   },
   {
-    "id": "4920",
-    "name": "Nogueira de Ramuín",
-    "slug": "nogueira-de-ramuin-4920",
-    "provinceId": "32",
-    "provinceName": "Ourense",
-    "provinceSlug": "ourense-32",
-    "stationCount": 1,
-    "lat": 42.397361,
-    "lon": -7.735417,
-    "postalCodes": [
-      "32160"
-    ]
-  },
-  {
     "id": "2175",
     "name": "Noia",
     "slug": "noia-2175",
@@ -27826,20 +27840,6 @@
     "lon": -4.474389,
     "postalCodes": [
       "14857"
-    ]
-  },
-  {
-    "id": "8003",
-    "name": "Nuévalos",
-    "slug": "nuevalos-8003",
-    "provinceId": "50",
-    "provinceName": "Zaragoza",
-    "provinceSlug": "zaragoza-50",
-    "stationCount": 1,
-    "lat": 41.212833,
-    "lon": -1.788167,
-    "postalCodes": [
-      "50210"
     ]
   },
   {
@@ -36382,9 +36382,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 7,
-    "lat": 38.403401,
-    "lon": -0.430945,
+    "stationCount": 8,
+    "lat": 38.404597,
+    "lon": -0.42974,
     "postalCodes": [
       "03550"
     ]
@@ -40099,9 +40099,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 36,
-    "lat": 41.560044,
-    "lon": 2.025955,
+    "stationCount": 33,
+    "lat": 41.558827,
+    "lon": 2.025722,
     "postalCodes": [
       "08220",
       "08221",
@@ -40579,6 +40579,20 @@
     "lon": -3.041014,
     "postalCodes": [
       "19190"
+    ]
+  },
+  {
+    "id": "1726",
+    "name": "Torno (El)",
+    "slug": "torno-el-1726",
+    "provinceId": "10",
+    "provinceName": "Cáceres",
+    "provinceSlug": "caceres-10",
+    "stationCount": 1,
+    "lat": 40.134556,
+    "lon": -5.948556,
+    "postalCodes": [
+      "10617"
     ]
   },
   {
@@ -41225,9 +41239,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 23,
-    "lat": 37.985796,
-    "lon": -0.689856,
+    "stationCount": 24,
+    "lat": 37.987353,
+    "lon": -0.688483,
     "postalCodes": [
       "03180",
       "03181",
@@ -42215,9 +42229,9 @@
     "provinceId": "13",
     "provinceName": "Ciudad Real",
     "provinceSlug": "ciudad-real-13",
-    "stationCount": 19,
-    "lat": 38.789414,
-    "lon": -3.396958,
+    "stationCount": 20,
+    "lat": 38.787982,
+    "lon": -3.395831,
     "postalCodes": [
       "13300",
       "13310"
@@ -42466,9 +42480,9 @@
     "provinceId": "06",
     "provinceName": "Badajoz",
     "provinceSlug": "badajoz-06",
-    "stationCount": 2,
-    "lat": 38.275986,
-    "lon": -6.46575,
+    "stationCount": 1,
+    "lat": 38.277639,
+    "lon": -6.464833,
     "postalCodes": [
       "06330"
     ]
@@ -46186,6 +46200,20 @@
     "lon": -4.197889,
     "postalCodes": [
       "29713"
+    ]
+  },
+  {
+    "id": "3117",
+    "name": "Viñuelas",
+    "slug": "vinuelas-3117",
+    "provinceId": "19",
+    "provinceName": "Guadalajara",
+    "provinceSlug": "guadalajara-19",
+    "stationCount": 1,
+    "lat": 40.798111,
+    "lon": -3.345389,
+    "postalCodes": [
+      "19183"
     ]
   },
   {
