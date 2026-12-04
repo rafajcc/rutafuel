@@ -440,6 +440,20 @@
     ]
   },
   {
+    "id": "1942",
+    "name": "Agudo",
+    "slug": "agudo-1942",
+    "provinceId": "13",
+    "provinceName": "Ciudad Real",
+    "provinceSlug": "ciudad-real-13",
+    "stationCount": 1,
+    "lat": 38.980472,
+    "lon": -4.864444,
+    "postalCodes": [
+      "13410"
+    ]
+  },
+  {
     "id": "5044",
     "name": "Aguilar de Campoo",
     "slug": "aguilar-de-campoo-5044",
@@ -5762,9 +5776,9 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 7,
-    "lat": 41.774766,
-    "lon": 0.798583,
+    "stationCount": 8,
+    "lat": 41.774521,
+    "lon": 0.800788,
     "postalCodes": [
       "25600"
     ]
@@ -12058,20 +12072,6 @@
     ]
   },
   {
-    "id": "3520",
-    "name": "Castellar",
-    "slug": "castellar-3520",
-    "provinceId": "23",
-    "provinceName": "Jaén",
-    "provinceSlug": "jaen-23",
-    "stationCount": 1,
-    "lat": 38.260472,
-    "lon": -3.136917,
-    "postalCodes": [
-      "23260"
-    ]
-  },
-  {
     "id": "1775",
     "name": "Castellar de la Frontera",
     "slug": "castellar-de-la-frontera-1775",
@@ -14614,20 +14614,6 @@
     ]
   },
   {
-    "id": "4500",
-    "name": "Cortes de la Frontera",
-    "slug": "cortes-de-la-frontera-4500",
-    "provinceId": "29",
-    "provinceName": "Málaga",
-    "provinceSlug": "malaga-29",
-    "stationCount": 1,
-    "lat": 36.618806,
-    "lon": -5.336333,
-    "postalCodes": [
-      "29380"
-    ]
-  },
-  {
     "id": "7071",
     "name": "Cortes de Pallás",
     "slug": "cortes-de-pallas-7071",
@@ -15690,9 +15676,9 @@
     "provinceId": "04",
     "provinceName": "Almería",
     "provinceSlug": "almeria-04",
-    "stationCount": 37,
-    "lat": 36.761668,
-    "lon": -2.789011,
+    "stationCount": 35,
+    "lat": 36.760864,
+    "lon": -2.787953,
     "postalCodes": [
       "04700",
       "04710",
@@ -18460,9 +18446,9 @@
     "provinceId": "33",
     "provinceName": "Asturias",
     "provinceSlug": "asturias-33",
-    "stationCount": 37,
-    "lat": 43.526629,
-    "lon": -5.682935,
+    "stationCount": 38,
+    "lat": 43.525819,
+    "lon": -5.683662,
     "postalCodes": [
       "33202",
       "33203",
@@ -19488,11 +19474,12 @@
     "provinceId": "38",
     "provinceName": "Santa Cruz de Tenerife",
     "provinceSlug": "santa-cruz-de-tenerife-38",
-    "stationCount": 5,
-    "lat": 28.315333,
-    "lon": -16.398355,
+    "stationCount": 6,
+    "lat": 28.30682,
+    "lon": -16.403032,
     "postalCodes": [
-      "38500"
+      "38500",
+      "38591"
     ]
   },
   {
@@ -22412,9 +22399,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 9,
-    "lat": 39.637759,
-    "lon": -0.608228,
+    "stationCount": 10,
+    "lat": 39.635958,
+    "lon": -0.605942,
     "postalCodes": [
       "46160"
     ]
@@ -23137,9 +23124,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 245,
-    "lat": 40.415126,
-    "lon": -3.671154,
+    "stationCount": 244,
+    "lat": 40.415466,
+    "lon": -3.670978,
     "postalCodes": [
       "28000",
       "28001",
@@ -28345,9 +28332,9 @@
     "provinceId": "11",
     "provinceName": "Cádiz",
     "provinceSlug": "cadiz-11",
-    "stationCount": 2,
-    "lat": 36.933903,
-    "lon": -5.250402,
+    "stationCount": 1,
+    "lat": 36.934167,
+    "lon": -5.254694,
     "postalCodes": [
       "11690"
     ]
@@ -32148,9 +32135,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 2,
-    "lat": 37.97025,
-    "lon": -2.383875,
+    "stationCount": 1,
+    "lat": 37.983278,
+    "lon": -2.333306,
     "postalCodes": [
       "18820"
     ]
@@ -33267,9 +33254,9 @@
     "provinceId": "39",
     "provinceName": "Cantabria",
     "provinceSlug": "cantabria-39",
-    "stationCount": 3,
-    "lat": 43.002065,
-    "lon": -4.130583,
+    "stationCount": 2,
+    "lat": 43.0055,
+    "lon": -4.130208,
     "postalCodes": [
       "39200"
     ]
@@ -40071,9 +40058,9 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 2,
-    "lat": 41.711903,
-    "lon": 0.757,
+    "stationCount": 3,
+    "lat": 41.713121,
+    "lon": 0.758824,
     "postalCodes": [
       "25670"
     ]
@@ -40458,9 +40445,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 2,
-    "lat": 41.849125,
-    "lon": 2.23407,
+    "stationCount": 3,
+    "lat": 41.847778,
+    "lon": 2.233463,
     "postalCodes": [
       "08551"
     ]
@@ -40579,6 +40566,20 @@
     "lon": -3.041014,
     "postalCodes": [
       "19190"
+    ]
+  },
+  {
+    "id": "4005",
+    "name": "Tornabous",
+    "slug": "tornabous-4005",
+    "provinceId": "25",
+    "provinceName": "Lleida",
+    "provinceSlug": "lleida-25",
+    "stationCount": 1,
+    "lat": 41.697778,
+    "lon": 1.054889,
+    "postalCodes": [
+      "25331"
     ]
   },
   {
@@ -43445,20 +43446,6 @@
     "lon": 0.000723,
     "postalCodes": [
       "03770"
-    ]
-  },
-  {
-    "id": "2651",
-    "name": "Verges",
-    "slug": "verges-2651",
-    "provinceId": "17",
-    "provinceName": "Girona",
-    "provinceSlug": "girona-17",
-    "stationCount": 1,
-    "lat": 42.064694,
-    "lon": 3.049528,
-    "postalCodes": [
-      "17142"
     ]
   },
   {
