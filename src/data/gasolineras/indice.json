@@ -16,7 +16,7 @@
       "id": "03",
       "name": "Alicante",
       "slug": "alicante-03",
-      "stationCount": 483
+      "stationCount": 482
     },
     {
       "id": "04",
@@ -28,7 +28,7 @@
       "id": "01",
       "name": "Araba / Álava",
       "slug": "araba-alava-01",
-      "stationCount": 75
+      "stationCount": 74
     },
     {
       "id": "33",
@@ -88,7 +88,7 @@
       "id": "12",
       "name": "Castellón / Castelló",
       "slug": "castellon-castello-12",
-      "stationCount": 200
+      "stationCount": 198
     },
     {
       "id": "51",
@@ -136,7 +136,7 @@
       "id": "19",
       "name": "Guadalajara",
       "slug": "guadalajara-19",
-      "stationCount": 94
+      "stationCount": 93
     },
     {
       "id": "21",
@@ -292,7 +292,7 @@
       "id": "46",
       "name": "Valencia / València",
       "slug": "valencia-valencia-46",
-      "stationCount": 653
+      "stationCount": 652
     },
     {
       "id": "47",
@@ -886,7 +886,7 @@
       "name": "Albocàsser",
       "slug": "albocasser-1807",
       "provinceId": "12",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "2673",
@@ -2657,13 +2657,6 @@
       "name": "Arquillos",
       "slug": "arquillos-3503",
       "provinceId": "23",
-      "stationCount": 1
-    },
-    {
-      "id": "6",
-      "name": "Arraia-Maeztu",
-      "slug": "arraia-maeztu-6",
-      "provinceId": "01",
       "stationCount": 1
     },
     {
@@ -12079,7 +12072,7 @@
       "name": "Massanassa",
       "slug": "massanassa-7124",
       "provinceId": "46",
-      "stationCount": 9
+      "stationCount": 8
     },
     {
       "id": "5498",
@@ -13402,7 +13395,7 @@
       "name": "Muro de Alcoy",
       "slug": "muro-de-alcoy-228",
       "provinceId": "03",
-      "stationCount": 6
+      "stationCount": 5
     },
     {
       "id": "2170",
@@ -14109,7 +14102,7 @@
       "name": "Onda",
       "slug": "onda-1882",
       "provinceId": "12",
-      "stationCount": 15
+      "stationCount": 14
     },
     {
       "id": "232",
@@ -20122,13 +20115,6 @@
       "name": "Torre de Santa María",
       "slug": "torre-de-santa-maria-1728",
       "provinceId": "10",
-      "stationCount": 1
-    },
-    {
-      "id": "3076",
-      "name": "Torre del Burgo",
-      "slug": "torre-del-burgo-3076",
-      "provinceId": "19",
       "stationCount": 1
     },
     {

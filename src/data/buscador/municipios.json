@@ -1160,9 +1160,9 @@
     "provinceId": "12",
     "provinceName": "Castellón / Castelló",
     "provinceSlug": "castellon-castello-12",
-    "stationCount": 2,
-    "lat": 40.350139,
-    "lon": 0.006598,
+    "stationCount": 1,
+    "lat": 40.357667,
+    "lon": 0.019528,
     "postalCodes": [
       "12140"
     ]
@@ -4793,20 +4793,6 @@
     "lon": -3.37575,
     "postalCodes": [
       "23230"
-    ]
-  },
-  {
-    "id": "6",
-    "name": "Arraia-Maeztu",
-    "slug": "arraia-maeztu-6",
-    "provinceId": "01",
-    "provinceName": "Araba / Álava",
-    "provinceSlug": "araba-alava-01",
-    "stationCount": 1,
-    "lat": 42.753194,
-    "lon": -2.477917,
-    "postalCodes": [
-      "01120"
     ]
   },
   {
@@ -24181,9 +24167,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 9,
-    "lat": 39.410775,
-    "lon": -0.385911,
+    "stationCount": 8,
+    "lat": 39.410514,
+    "lon": -0.38576,
     "postalCodes": [
       "46470"
     ]
@@ -26912,9 +26898,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 6,
-    "lat": 38.783593,
-    "lon": -0.441217,
+    "stationCount": 5,
+    "lat": 38.784411,
+    "lon": -0.439978,
     "postalCodes": [
       "03830"
     ]
@@ -28345,9 +28331,9 @@
     "provinceId": "12",
     "provinceName": "Castellón / Castelló",
     "provinceSlug": "castellon-castello-12",
-    "stationCount": 15,
-    "lat": 39.965102,
-    "lon": -0.210483,
+    "stationCount": 14,
+    "lat": 39.9647,
+    "lon": -0.208131,
     "postalCodes": [
       "12200"
     ]
@@ -40719,20 +40705,6 @@
     "lon": -6.104111,
     "postalCodes": [
       "10186"
-    ]
-  },
-  {
-    "id": "3076",
-    "name": "Torre del Burgo",
-    "slug": "torre-del-burgo-3076",
-    "provinceId": "19",
-    "provinceName": "Guadalajara",
-    "provinceSlug": "guadalajara-19",
-    "stationCount": 1,
-    "lat": 40.7975,
-    "lon": -3.077778,
-    "postalCodes": [
-      "19228"
     ]
   },
   {
