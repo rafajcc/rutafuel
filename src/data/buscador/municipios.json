@@ -8382,9 +8382,9 @@
     "provinceId": "11",
     "provinceName": "Cádiz",
     "provinceSlug": "cadiz-11",
-    "stationCount": 2,
-    "lat": 36.834737,
-    "lon": -5.71393,
+    "stationCount": 3,
+    "lat": 36.831297,
+    "lon": -5.723167,
     "postalCodes": [
       "11640"
     ]
@@ -9975,9 +9975,9 @@
     "provinceId": "45",
     "provinceName": "Toledo",
     "provinceSlug": "toledo-45",
-    "stationCount": 1,
-    "lat": 39.895111,
-    "lon": -5.303639,
+    "stationCount": 2,
+    "lat": 39.895306,
+    "lon": -5.318209,
     "postalCodes": [
       "45580"
     ]
@@ -17234,9 +17234,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 6,
-    "lat": 41.633032,
-    "lon": 2.296556,
+    "stationCount": 5,
+    "lat": 41.632489,
+    "lon": 2.297194,
     "postalCodes": [
       "08520"
     ]
@@ -20421,9 +20421,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 4,
-    "lat": 38.613521,
-    "lon": -0.58609,
+    "stationCount": 5,
+    "lat": 38.616128,
+    "lon": -0.582455,
     "postalCodes": [
       "03440"
     ]
@@ -27650,9 +27650,9 @@
     "provinceId": "31",
     "provinceName": "Navarra",
     "provinceSlug": "navarra-31",
-    "stationCount": 9,
-    "lat": 42.746543,
-    "lon": -1.622948,
+    "stationCount": 8,
+    "lat": 42.749212,
+    "lon": -1.624427,
     "postalCodes": [
       "31110",
       "31119",
@@ -31539,6 +31539,20 @@
     ]
   },
   {
+    "id": "2577",
+    "name": "Port de la Selva (El)",
+    "slug": "port-de-la-selva-el-2577",
+    "provinceId": "17",
+    "provinceName": "Girona",
+    "provinceSlug": "girona-17",
+    "stationCount": 1,
+    "lat": 42.3345,
+    "lon": 3.1995,
+    "postalCodes": [
+      "17489"
+    ]
+  },
+  {
     "id": "5311",
     "name": "Portas",
     "slug": "portas-5311",
@@ -32135,9 +32149,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 1,
-    "lat": 37.983278,
-    "lon": -2.333306,
+    "stationCount": 2,
+    "lat": 37.97025,
+    "lon": -2.383875,
     "postalCodes": [
       "18820"
     ]
@@ -36369,9 +36383,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 8,
-    "lat": 38.404597,
-    "lon": -0.42974,
+    "stationCount": 9,
+    "lat": 38.405407,
+    "lon": -0.428821,
     "postalCodes": [
       "03550"
     ]
