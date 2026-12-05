@@ -70,7 +70,7 @@
       "id": "10",
       "name": "Cáceres",
       "slug": "caceres-10",
-      "stationCount": 161
+      "stationCount": 162
     },
     {
       "id": "11",
@@ -124,7 +124,7 @@
       "id": "17",
       "name": "Girona",
       "slug": "girona-17",
-      "stationCount": 276
+      "stationCount": 275
     },
     {
       "id": "18",
@@ -154,7 +154,7 @@
       "id": "07",
       "name": "Illes Balears",
       "slug": "illes-balears-07",
-      "stationCount": 222
+      "stationCount": 221
     },
     {
       "id": "23",
@@ -172,7 +172,7 @@
       "id": "35",
       "name": "Las Palmas",
       "slug": "las-palmas-35",
-      "stationCount": 256
+      "stationCount": 257
     },
     {
       "id": "24",
@@ -4624,7 +4624,7 @@
       "name": "Bunyola",
       "slug": "bunyola-804",
       "provinceId": "07",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "7043",
@@ -9636,7 +9636,7 @@
       "name": "Guadalupe",
       "slug": "guadalupe-1628",
       "provinceId": "10",
-      "stationCount": 1
+      "stationCount": 2
     },
     {
       "id": "6830",
@@ -14620,7 +14620,7 @@
       "name": "Palmas de Gran Canaria (Las)",
       "slug": "palmas-de-gran-canaria-las-5249",
       "provinceId": "35",
-      "stationCount": 56
+      "stationCount": 57
     },
     {
       "id": "2564",
@@ -21584,13 +21584,6 @@
       "id": "2658",
       "name": "Vilademuls",
       "slug": "vilademuls-2658",
-      "provinceId": "17",
-      "stationCount": 1
-    },
-    {
-      "id": "2659",
-      "name": "Viladrau",
-      "slug": "viladrau-2659",
       "provinceId": "17",
       "stationCount": 1
     },

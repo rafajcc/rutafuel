@@ -8817,9 +8817,9 @@
     "provinceId": "07",
     "provinceName": "Illes Balears",
     "provinceSlug": "illes-balears-07",
-    "stationCount": 2,
-    "lat": 39.712792,
-    "lon": 2.69,
+    "stationCount": 1,
+    "lat": 39.712667,
+    "lon": 2.69025,
     "postalCodes": [
       "07110"
     ]
@@ -19102,9 +19102,9 @@
     "provinceId": "10",
     "provinceName": "Cáceres",
     "provinceSlug": "caceres-10",
-    "stationCount": 1,
-    "lat": 39.448194,
-    "lon": -5.318583,
+    "stationCount": 2,
+    "lat": 39.450014,
+    "lon": -5.324888,
     "postalCodes": [
       "10140"
     ]
@@ -29418,9 +29418,9 @@
     "provinceId": "35",
     "provinceName": "Las Palmas",
     "provinceSlug": "las-palmas-35",
-    "stationCount": 56,
-    "lat": 28.105059,
-    "lon": -15.440918,
+    "stationCount": 57,
+    "lat": 28.104934,
+    "lon": -15.44095,
     "postalCodes": [
       "35001",
       "35002",
@@ -43745,20 +43745,6 @@
     "lon": 2.888639,
     "postalCodes": [
       "17468"
-    ]
-  },
-  {
-    "id": "2659",
-    "name": "Viladrau",
-    "slug": "viladrau-2659",
-    "provinceId": "17",
-    "provinceName": "Girona",
-    "provinceSlug": "girona-17",
-    "stationCount": 1,
-    "lat": 41.853611,
-    "lon": 2.360056,
-    "postalCodes": [
-      "17406"
     ]
   },
   {
