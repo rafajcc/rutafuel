@@ -100,12 +100,12 @@
       "id": "barcelona",
       "name": "Barcelona",
       "slug": "barcelona-barcelona",
-      "stationCount": 1538,
-      "pointCount": 5208,
+      "stationCount": 1539,
+      "pointCount": 5214,
       "maxPowerKw": 400,
       "center": {
-        "lat": 41.483079,
-        "lon": 2.105587
+        "lat": 41.483044,
+        "lon": 2.105638
       }
     },
     {
@@ -4467,12 +4467,12 @@
       "name": "Barcelona",
       "slug": "barcelona-barcelona-barcelona",
       "provinceId": "barcelona",
-      "stationCount": 585,
-      "pointCount": 2487,
+      "stationCount": 586,
+      "pointCount": 2493,
       "maxPowerKw": 175,
       "center": {
-        "lat": 41.39453,
-        "lon": 2.160582
+        "lat": 41.394587,
+        "lon": 2.160624
       }
     },
     {

@@ -6512,9 +6512,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 11,
-    "lat": 37.48675,
-    "lon": -2.78834,
+    "stationCount": 10,
+    "lat": 37.485197,
+    "lon": -2.789835,
     "postalCodes": [
       "18500",
       "18800",
@@ -7156,20 +7156,6 @@
     "lon": -0.1395,
     "postalCodes": [
       "12160"
-    ]
-  },
-  {
-    "id": "3340",
-    "name": "Benasque",
-    "slug": "benasque-3340",
-    "provinceId": "22",
-    "provinceName": "Huesca",
-    "provinceSlug": "huesca-22",
-    "stationCount": 1,
-    "lat": 42.614889,
-    "lon": 0.532917,
-    "postalCodes": [
-      "22440"
     ]
   },
   {
@@ -13228,12 +13214,11 @@
     "provinceId": "26",
     "provinceName": "La Rioja",
     "provinceSlug": "la-rioja-26",
-    "stationCount": 3,
-    "lat": 42.016611,
-    "lon": -1.921963,
+    "stationCount": 2,
+    "lat": 41.999959,
+    "lon": -1.904584,
     "postalCodes": [
       "26520",
-      "26527",
       "26528"
     ]
   },
@@ -23068,9 +23053,9 @@
     "provinceId": "17",
     "provinceName": "Girona",
     "provinceSlug": "girona-17",
-    "stationCount": 5,
-    "lat": 41.768633,
-    "lon": 2.746761,
+    "stationCount": 3,
+    "lat": 41.77612,
+    "lon": 2.739926,
     "postalCodes": [
       "17412"
     ]
@@ -32149,9 +32134,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 2,
-    "lat": 37.97025,
-    "lon": -2.383875,
+    "stationCount": 1,
+    "lat": 37.983278,
+    "lon": -2.333306,
     "postalCodes": [
       "18820"
     ]

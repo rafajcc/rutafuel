@@ -1,40 +1,40 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-05T10:00:16.961Z",
-  "sourceUpdatedAt": "2026-12-04T05:43:51",
+  "generatedAt": "2026-12-05T12:28:20.616Z",
+  "sourceUpdatedAt": "2026-12-05T13:29:21",
   "totals": {
-    "stations": 12177,
-    "points": 36198,
+    "stations": 12178,
+    "points": 36204,
     "maxPowerKw": 1000,
     "duplicatesRemoved": 0,
     "malformedRipreeRows": 0
   },
   "bySource": {
     "MINETUR": 0,
-    "RIPREE": 12177,
+    "RIPREE": 12178,
     "OCM": 0
   },
   "power": {
-    "count": 12177,
+    "count": 12178,
     "min": 0.06,
     "max": 1000,
-    "avg": 50.19
+    "avg": 50.18
   },
   "status": {
     "unknown": 12112,
-    "operational": 65,
+    "operational": 66,
     "out-of-service": 0
   },
   "accessibility": {
     "yes": 1117,
     "no": 185,
-    "unknown": 10875
+    "unknown": 10876
   },
   "connectors": [
     {
       "type": "TYPE2",
-      "stationCount": 9973,
-      "connectorCount": 10453,
+      "stationCount": 9974,
+      "connectorCount": 10454,
       "maxPowerKw": 200
     },
     {
@@ -126,6 +126,6 @@
     "withoutCoordinates": 0,
     "withoutPower": 0,
     "unknownStatus": 12112,
-    "unknownAccess": 10875
+    "unknownAccess": 10876
   }
 }
