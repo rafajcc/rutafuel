@@ -2731,9 +2731,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 49,
-    "lat": 38.360309,
-    "lon": -0.503174,
+    "stationCount": 48,
+    "lat": 38.360683,
+    "lon": -0.501009,
     "postalCodes": [
       "03005",
       "03006",
@@ -2748,7 +2748,6 @@
       "03015",
       "03016",
       "03112",
-      "03113",
       "03114",
       "03540",
       "03559",
@@ -7142,6 +7141,20 @@
     "lon": -0.1395,
     "postalCodes": [
       "12160"
+    ]
+  },
+  {
+    "id": "3340",
+    "name": "Benasque",
+    "slug": "benasque-3340",
+    "provinceId": "22",
+    "provinceName": "Huesca",
+    "provinceSlug": "huesca-22",
+    "stationCount": 1,
+    "lat": 42.614889,
+    "lon": 0.532917,
+    "postalCodes": [
+      "22440"
     ]
   },
   {
@@ -16390,6 +16403,20 @@
     "lon": -0.348028,
     "postalCodes": [
       "46590"
+    ]
+  },
+  {
+    "id": "3378",
+    "name": "Estopiñán del Castillo",
+    "slug": "estopinan-del-castillo-3378",
+    "provinceId": "22",
+    "provinceName": "Huesca",
+    "provinceSlug": "huesca-22",
+    "stationCount": 1,
+    "lat": 41.978278,
+    "lon": 0.490083,
+    "postalCodes": [
+      "22589"
     ]
   },
   {
@@ -32317,9 +32344,9 @@
     "provinceId": "06",
     "provinceName": "Badajoz",
     "provinceSlug": "badajoz-06",
-    "stationCount": 2,
-    "lat": 38.92218,
-    "lon": -6.761055,
+    "stationCount": 1,
+    "lat": 38.922528,
+    "lon": -6.76125,
     "postalCodes": [
       "06184"
     ]

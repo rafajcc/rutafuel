@@ -16,7 +16,7 @@
       "id": "03",
       "name": "Alicante",
       "slug": "alicante-03",
-      "stationCount": 481
+      "stationCount": 480
     },
     {
       "id": "04",
@@ -46,7 +46,7 @@
       "id": "06",
       "name": "Badajoz",
       "slug": "badajoz-06",
-      "stationCount": 287
+      "stationCount": 286
     },
     {
       "id": "08",
@@ -148,7 +148,7 @@
       "id": "22",
       "name": "Huesca",
       "slug": "huesca-22",
-      "stationCount": 123
+      "stationCount": 125
     },
     {
       "id": "07",
@@ -1656,7 +1656,7 @@
       "name": "Alicante/Alacant",
       "slug": "alicante-alacant-152",
       "provinceId": "03",
-      "stationCount": 49
+      "stationCount": 48
     },
     {
       "id": "3595",
@@ -3791,6 +3791,13 @@
       "name": "Benasal",
       "slug": "benasal-1829",
       "provinceId": "12",
+      "stationCount": 1
+    },
+    {
+      "id": "3340",
+      "name": "Benasque",
+      "slug": "benasque-3340",
+      "provinceId": "22",
       "stationCount": 1
     },
     {
@@ -8313,6 +8320,13 @@
       "name": "Estivella",
       "slug": "estivella-7081",
       "provinceId": "46",
+      "stationCount": 1
+    },
+    {
+      "id": "3378",
+      "name": "Estopiñán del Castillo",
+      "slug": "estopinan-del-castillo-3378",
+      "provinceId": "22",
       "stationCount": 1
     },
     {
@@ -16041,7 +16055,7 @@
       "name": "Pueblonuevo del Guadiana",
       "slug": "pueblonuevo-del-guadiana-738",
       "provinceId": "06",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "3706",
