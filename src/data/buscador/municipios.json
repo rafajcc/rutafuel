@@ -21979,9 +21979,9 @@
     "provinceId": "31",
     "provinceName": "Navarra",
     "provinceSlug": "navarra-31",
-    "stationCount": 2,
-    "lat": 42.473042,
-    "lon": -1.977236,
+    "stationCount": 1,
+    "lat": 42.459167,
+    "lon": -1.972917,
     "postalCodes": [
       "31260"
     ]
@@ -32133,9 +32133,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 2,
-    "lat": 37.97025,
-    "lon": -2.383875,
+    "stationCount": 1,
+    "lat": 37.983278,
+    "lon": -2.333306,
     "postalCodes": [
       "18820"
     ]
@@ -37760,20 +37760,6 @@
     "lon": -3.195593,
     "postalCodes": [
       "23250"
-    ]
-  },
-  {
-    "id": "5822",
-    "name": "Santiurde de Toranzo",
-    "slug": "santiurde-de-toranzo-5822",
-    "provinceId": "39",
-    "provinceName": "Cantabria",
-    "provinceSlug": "cantabria-39",
-    "stationCount": 1,
-    "lat": 43.272972,
-    "lon": -3.935306,
-    "postalCodes": [
-      "39691"
     ]
   },
   {

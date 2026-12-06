@@ -82,7 +82,7 @@
       "id": "39",
       "name": "Cantabria",
       "slug": "cantabria-39",
-      "stationCount": 166
+      "stationCount": 165
     },
     {
       "id": "12",
@@ -130,7 +130,7 @@
       "id": "18",
       "name": "Granada",
       "slug": "granada-18",
-      "stationCount": 288
+      "stationCount": 287
     },
     {
       "id": "19",
@@ -220,7 +220,7 @@
       "id": "31",
       "name": "Navarra",
       "slug": "navarra-31",
-      "stationCount": 256
+      "stationCount": 255
     },
     {
       "id": "32",
@@ -11036,7 +11036,7 @@
       "name": "Lerín",
       "slug": "lerin-4760",
       "provinceId": "31",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "1322",
@@ -15950,7 +15950,7 @@
       "name": "Puebla de Don Fadrique",
       "slug": "puebla-de-don-fadrique-2808",
       "provinceId": "18",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "2010",
@@ -18695,13 +18695,6 @@
       "slug": "santisteban-del-puerto-3572",
       "provinceId": "23",
       "stationCount": 3
-    },
-    {
-      "id": "5822",
-      "name": "Santiurde de Toranzo",
-      "slug": "santiurde-de-toranzo-5822",
-      "provinceId": "39",
-      "stationCount": 1
     },
     {
       "id": "4168",

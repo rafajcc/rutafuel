@@ -1,11 +1,11 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-06T12:25:24.036Z",
-  "sourceUpdatedAt": "2026-12-06T13:25:24",
+  "generatedAt": "2026-12-06T18:26:28.142Z",
+  "sourceUpdatedAt": "2026-12-06T19:26:28",
   "totals": {
-    "stations": 11568,
+    "stations": 11565,
     "provinces": 52,
-    "municipalities": 3269,
+    "municipalities": 3268,
     "discarded": 1,
     "duplicates": 0,
     "withoutCoordinates": 1,
@@ -16,20 +16,20 @@
   },
   "prices": {
     "g95": {
-      "count": 10990,
+      "count": 10987,
       "min": 1.144,
       "max": 2.099,
       "avg": 1.465
     },
     "g98": {
-      "count": 5529,
+      "count": 5526,
       "min": 1.19,
       "max": 2.5,
       "avg": 1.662
     },
     "goa": {
-      "count": 11340,
-      "min": 1.379,
+      "count": 11337,
+      "min": 1.369,
       "max": 2.1,
       "avg": 1.694
     },
