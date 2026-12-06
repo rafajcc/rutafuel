@@ -16,7 +16,7 @@
       "id": "03",
       "name": "Alicante",
       "slug": "alicante-03",
-      "stationCount": 482
+      "stationCount": 481
     },
     {
       "id": "04",
@@ -130,7 +130,7 @@
       "id": "18",
       "name": "Granada",
       "slug": "granada-18",
-      "stationCount": 287
+      "stationCount": 288
     },
     {
       "id": "19",
@@ -13395,7 +13395,7 @@
       "name": "Muro de Alcoy",
       "slug": "muro-de-alcoy-228",
       "provinceId": "03",
-      "stationCount": 5
+      "stationCount": 4
     },
     {
       "id": "2170",
@@ -15943,7 +15943,7 @@
       "name": "Puebla de Don Fadrique",
       "slug": "puebla-de-don-fadrique-2808",
       "provinceId": "18",
-      "stationCount": 1
+      "stationCount": 2
     },
     {
       "id": "2010",

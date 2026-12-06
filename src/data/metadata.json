@@ -1,14 +1,14 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-05T18:42:32.561Z",
+  "generatedAt": "2026-12-06T01:23:31.834Z",
   "sources": [
     {
       "id": "MINETUR",
       "url": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-12-05T18:42:51.331Z",
+      "fetchedAt": "2026-12-06T01:23:50.834Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-12-05T19:42:32",
-      "sourceUpdatedAtRaw": "05/12/2026 19:42:32",
+      "sourceUpdatedAt": "2026-12-06T02:23:32",
+      "sourceUpdatedAtRaw": "06/12/2026 2:23:32",
       "recordsReceived": 11570,
       "recordsProcessed": 11569,
       "recordsDiscarded": 1,
@@ -43,7 +43,7 @@
   ],
   "validation": {
     "ok": true,
-    "checkedAt": "2026-12-05T18:42:32.561Z",
+    "checkedAt": "2026-12-06T01:23:31.834Z",
     "checks": [
       {
         "name": "registros-mínimos",
@@ -96,13 +96,13 @@
       {
         "name": "variación-vs-anterior",
         "ok": true,
-        "detail": "0.05% de variación respecto a 11575 estaciones",
+        "detail": "0.00% de variación respecto a 11569 estaciones",
         "severity": "error"
       },
       {
         "name": "fecha-fuente-no-regresiva",
         "ok": true,
-        "detail": "fuente anterior 2026-12-05T13:28:21, actual 2026-12-05T19:42:32",
+        "detail": "fuente anterior 2026-12-05T19:42:32, actual 2026-12-06T02:23:32",
         "severity": "warning"
       },
       {

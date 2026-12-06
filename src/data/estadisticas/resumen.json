@@ -1,7 +1,7 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-05T18:42:32.561Z",
-  "sourceUpdatedAt": "2026-12-05T19:42:32",
+  "generatedAt": "2026-12-06T01:23:31.834Z",
+  "sourceUpdatedAt": "2026-12-06T02:23:32",
   "totals": {
     "stations": 11569,
     "provinces": 52,
@@ -19,25 +19,25 @@
       "count": 10991,
       "min": 1.144,
       "max": 2.099,
-      "avg": 1.467
+      "avg": 1.465
     },
     "g98": {
-      "count": 5528,
+      "count": 5529,
       "min": 1.19,
       "max": 2.5,
-      "avg": 1.665
+      "avg": 1.662
     },
     "goa": {
       "count": 11341,
       "min": 1.389,
       "max": 2.1,
-      "avg": 1.697
+      "avg": 1.694
     },
     "gop": {
       "count": 5922,
       "min": 1.439,
       "max": 2.099,
-      "avg": 1.794
+      "avg": 1.791
     },
     "glp": {
       "count": 1004,

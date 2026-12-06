@@ -26898,9 +26898,9 @@
     "provinceId": "03",
     "provinceName": "Alicante",
     "provinceSlug": "alicante-03",
-    "stationCount": 5,
-    "lat": 38.784411,
-    "lon": -0.439978,
+    "stationCount": 4,
+    "lat": 38.785111,
+    "lon": -0.442305,
     "postalCodes": [
       "03830"
     ]
@@ -32120,9 +32120,9 @@
     "provinceId": "18",
     "provinceName": "Granada",
     "provinceSlug": "granada-18",
-    "stationCount": 1,
-    "lat": 37.983278,
-    "lon": -2.333306,
+    "stationCount": 2,
+    "lat": 37.97025,
+    "lon": -2.383875,
     "postalCodes": [
       "18820"
     ]
