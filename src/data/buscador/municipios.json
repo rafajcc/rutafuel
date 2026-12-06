@@ -28635,20 +28635,6 @@
     ]
   },
   {
-    "id": "347",
-    "name": "Oria",
-    "slug": "oria-347",
-    "provinceId": "04",
-    "provinceName": "Almería",
-    "provinceSlug": "almeria-04",
-    "stationCount": 1,
-    "lat": 37.485,
-    "lon": -2.287528,
-    "postalCodes": [
-      "04810"
-    ]
-  },
-  {
     "id": "235",
     "name": "Orihuela",
     "slug": "orihuela-235",

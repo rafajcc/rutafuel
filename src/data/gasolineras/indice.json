@@ -22,7 +22,7 @@
       "id": "04",
       "name": "Almería",
       "slug": "almeria-04",
-      "stationCount": 231
+      "stationCount": 230
     },
     {
       "id": "01",
@@ -14250,13 +14250,6 @@
       "slug": "orgiva-2793",
       "provinceId": "18",
       "stationCount": 2
-    },
-    {
-      "id": "347",
-      "name": "Oria",
-      "slug": "oria-347",
-      "provinceId": "04",
-      "stationCount": 1
     },
     {
       "id": "235",
