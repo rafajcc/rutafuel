@@ -238,7 +238,7 @@
       "id": "36",
       "name": "Pontevedra",
       "slug": "pontevedra-36",
-      "stationCount": 229
+      "stationCount": 230
     },
     {
       "id": "37",
@@ -262,7 +262,7 @@
       "id": "41",
       "name": "Sevilla",
       "slug": "sevilla-41",
-      "stationCount": 445
+      "stationCount": 444
     },
     {
       "id": "42",
@@ -6332,7 +6332,7 @@
       "name": "Castilleja de la Cuesta",
       "slug": "castilleja-de-la-cuesta-6084",
       "provinceId": "41",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "2711",
@@ -14816,6 +14816,13 @@
       "name": "Paymogo",
       "slug": "paymogo-3271",
       "provinceId": "21",
+      "stationCount": 1
+    },
+    {
+      "id": "5304",
+      "name": "Pazos de Borbén",
+      "slug": "pazos-de-borben-5304",
+      "provinceId": "36",
       "stationCount": 1
     },
     {

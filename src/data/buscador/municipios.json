@@ -12306,9 +12306,9 @@
     "provinceId": "41",
     "provinceName": "Sevilla",
     "provinceSlug": "sevilla-41",
-    "stationCount": 2,
-    "lat": 37.384667,
-    "lon": -6.048514,
+    "stationCount": 1,
+    "lat": 37.385722,
+    "lon": -6.046361,
     "postalCodes": [
       "41950"
     ]
@@ -29840,6 +29840,20 @@
     "lon": -7.340583,
     "postalCodes": [
       "21560"
+    ]
+  },
+  {
+    "id": "5304",
+    "name": "Pazos de Borbén",
+    "slug": "pazos-de-borben-5304",
+    "provinceId": "36",
+    "provinceName": "Pontevedra",
+    "provinceSlug": "pontevedra-36",
+    "stationCount": 1,
+    "lat": 42.293556,
+    "lon": -8.551944,
+    "postalCodes": [
+      "36841"
     ]
   },
   {
