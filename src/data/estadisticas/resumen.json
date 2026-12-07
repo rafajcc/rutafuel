@@ -1,11 +1,11 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-07T01:40:15.543Z",
-  "sourceUpdatedAt": "2026-12-07T02:40:16",
+  "generatedAt": "2026-12-07T10:50:19.107Z",
+  "sourceUpdatedAt": "2026-12-07T11:50:19",
   "totals": {
-    "stations": 11565,
+    "stations": 11564,
     "provinces": 52,
-    "municipalities": 3268,
+    "municipalities": 3267,
     "discarded": 1,
     "duplicates": 0,
     "withoutCoordinates": 1,
@@ -16,7 +16,7 @@
   },
   "prices": {
     "g95": {
-      "count": 10987,
+      "count": 10989,
       "min": 1.144,
       "max": 2.099,
       "avg": 1.464
@@ -25,25 +25,25 @@
       "count": 5526,
       "min": 1.19,
       "max": 2.5,
-      "avg": 1.661
+      "avg": 1.66
     },
     "goa": {
-      "count": 11337,
-      "min": 1.369,
+      "count": 11336,
+      "min": 1.359,
       "max": 2.1,
-      "avg": 1.693
+      "avg": 1.692
     },
     "gop": {
-      "count": 5921,
+      "count": 5922,
       "min": 1.439,
       "max": 2.099,
-      "avg": 1.79
+      "avg": 1.788
     },
     "glp": {
       "count": 1004,
       "min": 0.85,
       "max": 1.339,
-      "avg": 1.133
+      "avg": 1.132
     }
   },
   "quality": {

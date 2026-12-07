@@ -4,7 +4,7 @@
       "id": "15",
       "name": "A Coruña",
       "slug": "a-coruna-15",
-      "stationCount": 291
+      "stationCount": 290
     },
     {
       "id": "02",
@@ -46,7 +46,7 @@
       "id": "06",
       "name": "Badajoz",
       "slug": "badajoz-06",
-      "stationCount": 286
+      "stationCount": 287
     },
     {
       "id": "08",
@@ -112,7 +112,7 @@
       "id": "16",
       "name": "Cuenca",
       "slug": "cuenca-16",
-      "stationCount": 124
+      "stationCount": 123
     },
     {
       "id": "20",
@@ -14228,7 +14228,7 @@
       "name": "Ordes",
       "slug": "ordes-2177",
       "provinceId": "15",
-      "stationCount": 6
+      "stationCount": 5
     },
     {
       "id": "3194",
@@ -16055,7 +16055,7 @@
       "name": "Pueblonuevo del Guadiana",
       "slug": "pueblonuevo-del-guadiana-738",
       "provinceId": "06",
-      "stationCount": 1
+      "stationCount": 2
     },
     {
       "id": "3706",
@@ -20235,13 +20235,6 @@
       "slug": "torrejoncillo-1732",
       "provinceId": "10",
       "stationCount": 2
-    },
-    {
-      "id": "2396",
-      "name": "Torrejoncillo del Rey",
-      "slug": "torrejoncillo-del-rey-2396",
-      "provinceId": "16",
-      "stationCount": 1
     },
     {
       "id": "4421",
