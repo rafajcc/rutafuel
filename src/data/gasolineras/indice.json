@@ -28,7 +28,7 @@
       "id": "01",
       "name": "Araba / Álava",
       "slug": "araba-alava-01",
-      "stationCount": 74
+      "stationCount": 73
     },
     {
       "id": "33",
@@ -58,7 +58,7 @@
       "id": "48",
       "name": "Bizkaia",
       "slug": "bizkaia-48",
-      "stationCount": 134
+      "stationCount": 133
     },
     {
       "id": "09",
@@ -112,7 +112,7 @@
       "id": "16",
       "name": "Cuenca",
       "slug": "cuenca-16",
-      "stationCount": 123
+      "stationCount": 122
     },
     {
       "id": "20",
@@ -130,7 +130,7 @@
       "id": "18",
       "name": "Granada",
       "slug": "granada-18",
-      "stationCount": 287
+      "stationCount": 286
     },
     {
       "id": "19",
@@ -172,7 +172,7 @@
       "id": "35",
       "name": "Las Palmas",
       "slug": "las-palmas-35",
-      "stationCount": 257
+      "stationCount": 256
     },
     {
       "id": "24",
@@ -184,7 +184,7 @@
       "id": "25",
       "name": "Lleida",
       "slug": "lleida-25",
-      "stationCount": 187
+      "stationCount": 186
     },
     {
       "id": "27",
@@ -196,7 +196,7 @@
       "id": "28",
       "name": "Madrid",
       "slug": "madrid-28",
-      "stationCount": 897
+      "stationCount": 896
     },
     {
       "id": "29",
@@ -214,7 +214,7 @@
       "id": "30",
       "name": "Murcia",
       "slug": "murcia-30",
-      "stationCount": 471
+      "stationCount": 467
     },
     {
       "id": "31",
@@ -232,7 +232,7 @@
       "id": "34",
       "name": "Palencia",
       "slug": "palencia-34",
-      "stationCount": 73
+      "stationCount": 72
     },
     {
       "id": "36",
@@ -274,13 +274,13 @@
       "id": "43",
       "name": "Tarragona",
       "slug": "tarragona-43",
-      "stationCount": 235
+      "stationCount": 233
     },
     {
       "id": "44",
       "name": "Teruel",
       "slug": "teruel-44",
-      "stationCount": 69
+      "stationCount": 68
     },
     {
       "id": "45",
@@ -2160,7 +2160,7 @@
       "name": "Ampolla (L')",
       "slug": "ampolla-l-6357",
       "provinceId": "43",
-      "stationCount": 4
+      "stationCount": 3
     },
     {
       "id": "6358",
@@ -4211,7 +4211,7 @@
       "name": "Blanca",
       "slug": "blanca-4566",
       "provinceId": "30",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "2470",
@@ -5870,7 +5870,7 @@
       "name": "Carmona",
       "slug": "carmona-6079",
       "provinceId": "41",
-      "stationCount": 15
+      "stationCount": 14
     },
     {
       "id": "2138",
@@ -6339,7 +6339,7 @@
       "name": "Castilleja de la Cuesta",
       "slug": "castilleja-de-la-cuesta-6084",
       "provinceId": "41",
-      "stationCount": 1
+      "stationCount": 2
     },
     {
       "id": "2711",
@@ -10371,7 +10371,7 @@
       "name": "Iniesta",
       "slug": "iniesta-2315",
       "provinceId": "16",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "2157",
@@ -11197,7 +11197,7 @@
       "name": "Lleida",
       "slug": "lleida-3916",
       "provinceId": "25",
-      "stationCount": 26
+      "stationCount": 25
     },
     {
       "id": "702",
@@ -13395,7 +13395,7 @@
       "name": "Murcia",
       "slug": "murcia-4585",
       "provinceId": "30",
-      "stationCount": 109
+      "stationCount": 108
     },
     {
       "id": "4130",
@@ -14280,13 +14280,6 @@
       "stationCount": 31
     },
     {
-      "id": "6678",
-      "name": "Orihuela del Tremedal",
-      "slug": "orihuela-del-tremedal-6678",
-      "provinceId": "44",
-      "stationCount": 1
-    },
-    {
       "id": "4808",
       "name": "Oronz",
       "slug": "oronz-4808",
@@ -14571,7 +14564,7 @@
       "name": "Palencia",
       "slug": "palencia-5134",
       "provinceId": "34",
-      "stationCount": 17
+      "stationCount": 16
     },
     {
       "id": "1022",
@@ -14620,7 +14613,7 @@
       "name": "Palmas de Gran Canaria (Las)",
       "slug": "palmas-de-gran-canaria-las-5249",
       "provinceId": "35",
-      "stationCount": 57
+      "stationCount": 56
     },
     {
       "id": "2564",
@@ -15390,7 +15383,7 @@
       "name": "Pliego",
       "slug": "pliego-4587",
       "provinceId": "30",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "838",
@@ -15424,13 +15417,6 @@
       "id": "6452",
       "name": "Pobla de Mafumet (La)",
       "slug": "pobla-de-mafumet-la-6452",
-      "provinceId": "43",
-      "stationCount": 1
-    },
-    {
-      "id": "6453",
-      "name": "Pobla de Massaluca (La)",
-      "slug": "pobla-de-massaluca-la-6453",
       "provinceId": "43",
       "stationCount": 1
     },
@@ -17364,7 +17350,7 @@
       "name": "Salvatierra/Agurain",
       "slug": "salvatierra-agurain-40",
       "provinceId": "01",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "4263",
@@ -17532,7 +17518,7 @@
       "name": "San Fernando de Henares",
       "slug": "san-fernando-de-henares-4402",
       "provinceId": "28",
-      "stationCount": 14
+      "stationCount": 13
     },
     {
       "id": "256",
@@ -20601,13 +20587,6 @@
       "stationCount": 1
     },
     {
-      "id": "4596",
-      "name": "Ulea",
-      "slug": "ulea-4596",
-      "provinceId": "30",
-      "stationCount": 1
-    },
-    {
       "id": "2641",
       "name": "Ullà",
       "slug": "ulla-2641",
@@ -22267,13 +22246,6 @@
       "stationCount": 3
     },
     {
-      "id": "2832",
-      "name": "Villanueva de las Torres",
-      "slug": "villanueva-de-las-torres-2832",
-      "provinceId": "18",
-      "stationCount": 1
-    },
-    {
       "id": "7443",
       "name": "Villanueva de los Caballeros",
       "slug": "villanueva-de-los-caballeros-7443",
@@ -23111,7 +23083,7 @@
       "name": "Zierbena",
       "slug": "zierbena-7567",
       "provinceId": "48",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "4867",

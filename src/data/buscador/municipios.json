@@ -3773,9 +3773,9 @@
     "provinceId": "43",
     "provinceName": "Tarragona",
     "provinceSlug": "tarragona-43",
-    "stationCount": 4,
-    "lat": 40.802687,
-    "lon": 0.6875,
+    "stationCount": 3,
+    "lat": 40.806796,
+    "lon": 0.692444,
     "postalCodes": [
       "43895"
     ]
@@ -7987,9 +7987,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 3,
-    "lat": 38.18313,
-    "lon": -1.349611,
+    "stationCount": 2,
+    "lat": 38.177723,
+    "lon": -1.357694,
     "postalCodes": [
       "30540"
     ]
@@ -11350,9 +11350,9 @@
     "provinceId": "41",
     "provinceName": "Sevilla",
     "provinceSlug": "sevilla-41",
-    "stationCount": 15,
-    "lat": 37.442556,
-    "lon": -5.674471,
+    "stationCount": 14,
+    "lat": 37.442794,
+    "lon": -5.666964,
     "postalCodes": [
       "41410"
     ]
@@ -12320,9 +12320,9 @@
     "provinceId": "41",
     "provinceName": "Sevilla",
     "provinceSlug": "sevilla-41",
-    "stationCount": 1,
-    "lat": 37.385722,
-    "lon": -6.046361,
+    "stationCount": 2,
+    "lat": 37.384667,
+    "lon": -6.048514,
     "postalCodes": [
       "41950"
     ]
@@ -20604,9 +20604,9 @@
     "provinceId": "16",
     "provinceName": "Cuenca",
     "provinceSlug": "cuenca-16",
-    "stationCount": 3,
-    "lat": 39.441565,
-    "lon": -1.74512,
+    "stationCount": 2,
+    "lat": 39.440584,
+    "lon": -1.741305,
     "postalCodes": [
       "16235"
     ]
@@ -22306,9 +22306,9 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 26,
-    "lat": 41.622418,
-    "lon": 0.631399,
+    "stationCount": 25,
+    "lat": 41.620758,
+    "lon": 0.632379,
     "postalCodes": [
       "25001",
       "25002",
@@ -26858,9 +26858,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 109,
-    "lat": 37.976401,
-    "lon": -1.144049,
+    "stationCount": 108,
+    "lat": 37.980112,
+    "lon": -1.137969,
     "postalCodes": [
       "30001",
       "30002",
@@ -26896,7 +26896,6 @@
       "30580",
       "30589",
       "30590",
-      "30830",
       "30832",
       "30833",
       "30835",
@@ -28695,20 +28694,6 @@
     ]
   },
   {
-    "id": "6678",
-    "name": "Orihuela del Tremedal",
-    "slug": "orihuela-del-tremedal-6678",
-    "provinceId": "44",
-    "provinceName": "Teruel",
-    "provinceSlug": "teruel-44",
-    "stationCount": 1,
-    "lat": 40.547639,
-    "lon": -1.651944,
-    "postalCodes": [
-      "44366"
-    ]
-  },
-  {
     "id": "4808",
     "name": "Oronz",
     "slug": "oronz-4808",
@@ -29299,9 +29284,9 @@
     "provinceId": "34",
     "provinceName": "Palencia",
     "provinceSlug": "palencia-34",
-    "stationCount": 17,
-    "lat": 42.009235,
-    "lon": -4.521608,
+    "stationCount": 16,
+    "lat": 42.008802,
+    "lon": -4.520089,
     "postalCodes": [
       "34001",
       "34003",
@@ -29416,9 +29401,9 @@
     "provinceId": "35",
     "provinceName": "Las Palmas",
     "provinceSlug": "las-palmas-35",
-    "stationCount": 57,
-    "lat": 28.104934,
-    "lon": -15.44095,
+    "stationCount": 56,
+    "lat": 28.105059,
+    "lon": -15.440918,
     "postalCodes": [
       "35001",
       "35002",
@@ -30994,9 +30979,9 @@
     "provinceId": "30",
     "provinceName": "Murcia",
     "provinceSlug": "murcia-30",
-    "stationCount": 2,
-    "lat": 37.990472,
-    "lon": -1.510222,
+    "stationCount": 1,
+    "lat": 37.985472,
+    "lon": -1.513306,
     "postalCodes": [
       "30176"
     ]
@@ -31070,20 +31055,6 @@
     "lon": 1.219806,
     "postalCodes": [
       "43140"
-    ]
-  },
-  {
-    "id": "6453",
-    "name": "Pobla de Massaluca (La)",
-    "slug": "pobla-de-massaluca-la-6453",
-    "provinceId": "43",
-    "provinceName": "Tarragona",
-    "provinceSlug": "tarragona-43",
-    "stationCount": 1,
-    "lat": 41.182944,
-    "lon": 0.353528,
-    "postalCodes": [
-      "43783"
     ]
   },
   {
@@ -35014,12 +34985,11 @@
     "provinceId": "01",
     "provinceName": "Araba / Álava",
     "provinceSlug": "araba-alava-01",
-    "stationCount": 3,
-    "lat": 42.853963,
-    "lon": -2.373583,
+    "stationCount": 2,
+    "lat": 42.849153,
+    "lon": -2.398305,
     "postalCodes": [
-      "01200",
-      "01207"
+      "01200"
     ]
   },
   {
@@ -35374,9 +35344,9 @@
     "provinceId": "28",
     "provinceName": "Madrid",
     "provinceSlug": "madrid-28",
-    "stationCount": 14,
-    "lat": 40.432004,
-    "lon": -3.523113,
+    "stationCount": 13,
+    "lat": 40.44235,
+    "lon": -3.510107,
     "postalCodes": [
       "28830"
     ]
@@ -41697,20 +41667,6 @@
     ]
   },
   {
-    "id": "4596",
-    "name": "Ulea",
-    "slug": "ulea-4596",
-    "provinceId": "30",
-    "provinceName": "Murcia",
-    "provinceSlug": "murcia-30",
-    "stationCount": 1,
-    "lat": 38.173222,
-    "lon": -1.313167,
-    "postalCodes": [
-      "30612"
-    ]
-  },
-  {
     "id": "2641",
     "name": "Ullà",
     "slug": "ulla-2641",
@@ -45116,20 +45072,6 @@
     ]
   },
   {
-    "id": "2832",
-    "name": "Villanueva de las Torres",
-    "slug": "villanueva-de-las-torres-2832",
-    "provinceId": "18",
-    "provinceName": "Granada",
-    "provinceSlug": "granada-18",
-    "stationCount": 1,
-    "lat": 37.555444,
-    "lon": -3.092333,
-    "postalCodes": [
-      "18539"
-    ]
-  },
-  {
     "id": "7443",
     "name": "Villanueva de los Caballeros",
     "slug": "villanueva-de-los-caballeros-7443",
@@ -46856,9 +46798,9 @@
     "provinceId": "48",
     "provinceName": "Bizkaia",
     "provinceSlug": "bizkaia-48",
-    "stationCount": 3,
-    "lat": 43.354278,
-    "lon": -3.082333,
+    "stationCount": 2,
+    "lat": 43.356333,
+    "lon": -3.087194,
     "postalCodes": [
       "48508"
     ]
