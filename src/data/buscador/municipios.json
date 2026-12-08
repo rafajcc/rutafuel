@@ -4651,9 +4651,9 @@
     "provinceId": "38",
     "provinceName": "Santa Cruz de Tenerife",
     "provinceSlug": "santa-cruz-de-tenerife-38",
-    "stationCount": 5,
-    "lat": 28.154094,
-    "lon": -16.470261,
+    "stationCount": 4,
+    "lat": 28.146986,
+    "lon": -16.46782,
     "postalCodes": [
       "38260",
       "38588",
@@ -9993,6 +9993,20 @@
     "lon": -6.302111,
     "postalCodes": [
       "06249"
+    ]
+  },
+  {
+    "id": "3858",
+    "name": "Camarasa",
+    "slug": "camarasa-3858",
+    "provinceId": "25",
+    "provinceName": "Lleida",
+    "provinceSlug": "lleida-25",
+    "stationCount": 1,
+    "lat": 41.880222,
+    "lon": 0.878778,
+    "postalCodes": [
+      "25613"
     ]
   },
   {
@@ -16595,9 +16609,9 @@
     "provinceId": "38",
     "provinceName": "Santa Cruz de Tenerife",
     "provinceSlug": "santa-cruz-de-tenerife-38",
-    "stationCount": 3,
-    "lat": 28.224204,
-    "lon": -16.425676,
+    "stationCount": 2,
+    "lat": 28.218097,
+    "lon": -16.418723,
     "postalCodes": [
       "38570"
     ]
@@ -23415,9 +23429,9 @@
     "provinceId": "29",
     "provinceName": "Málaga",
     "provinceSlug": "malaga-29",
-    "stationCount": 57,
-    "lat": 36.706455,
-    "lon": -4.462766,
+    "stationCount": 56,
+    "lat": 36.706341,
+    "lon": -4.461888,
     "postalCodes": [
       "29002",
       "29003",
@@ -28358,9 +28372,9 @@
     "provinceId": "12",
     "provinceName": "Castellón / Castelló",
     "provinceSlug": "castellon-castello-12",
-    "stationCount": 14,
-    "lat": 39.9647,
-    "lon": -0.208131,
+    "stationCount": 15,
+    "lat": 39.965102,
+    "lon": -0.210483,
     "postalCodes": [
       "12200"
     ]
@@ -40807,20 +40821,6 @@
     "lon": -4.040444,
     "postalCodes": [
       "40160"
-    ]
-  },
-  {
-    "id": "2104",
-    "name": "Torrecampo",
-    "slug": "torrecampo-2104",
-    "provinceId": "14",
-    "provinceName": "Córdoba",
-    "provinceSlug": "cordoba-14",
-    "stationCount": 1,
-    "lat": 38.480778,
-    "lon": -4.671833,
-    "postalCodes": [
-      "14410"
     ]
   },
   {

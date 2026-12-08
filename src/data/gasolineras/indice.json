@@ -88,7 +88,7 @@
       "id": "12",
       "name": "Castellón / Castelló",
       "slug": "castellon-castello-12",
-      "stationCount": 198
+      "stationCount": 199
     },
     {
       "id": "51",
@@ -106,7 +106,7 @@
       "id": "14",
       "name": "Córdoba",
       "slug": "cordoba-14",
-      "stationCount": 212
+      "stationCount": 211
     },
     {
       "id": "16",
@@ -184,7 +184,7 @@
       "id": "25",
       "name": "Lleida",
       "slug": "lleida-25",
-      "stationCount": 186
+      "stationCount": 187
     },
     {
       "id": "27",
@@ -202,7 +202,7 @@
       "id": "29",
       "name": "Málaga",
       "slug": "malaga-29",
-      "stationCount": 313
+      "stationCount": 312
     },
     {
       "id": "52",
@@ -250,7 +250,7 @@
       "id": "38",
       "name": "Santa Cruz de Tenerife",
       "slug": "santa-cruz-de-tenerife-38",
-      "stationCount": 245
+      "stationCount": 243
     },
     {
       "id": "40",
@@ -2594,7 +2594,7 @@
       "name": "Arico",
       "slug": "arico-5695",
       "provinceId": "38",
-      "stationCount": 5
+      "stationCount": 4
     },
     {
       "id": "7850",
@@ -5198,6 +5198,13 @@
       "name": "Calzadilla de los Barros",
       "slug": "calzadilla-de-los-barros-656",
       "provinceId": "06",
+      "stationCount": 1
+    },
+    {
+      "id": "3858",
+      "name": "Camarasa",
+      "slug": "camarasa-3858",
+      "provinceId": "25",
       "stationCount": 1
     },
     {
@@ -8418,7 +8425,7 @@
       "name": "Fasnia",
       "slug": "fasnia-5702",
       "provinceId": "38",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "6400",
@@ -11708,7 +11715,7 @@
       "name": "Málaga",
       "slug": "malaga-4521",
       "provinceId": "29",
-      "stationCount": 57
+      "stationCount": 56
     },
     {
       "id": "1994",
@@ -14116,7 +14123,7 @@
       "name": "Onda",
       "slug": "onda-1882",
       "provinceId": "12",
-      "stationCount": 14
+      "stationCount": 15
     },
     {
       "id": "232",
@@ -20164,13 +20171,6 @@
       "name": "Torrecaballeros",
       "slug": "torrecaballeros-6029",
       "provinceId": "40",
-      "stationCount": 1
-    },
-    {
-      "id": "2104",
-      "name": "Torrecampo",
-      "slug": "torrecampo-2104",
-      "provinceId": "14",
       "stationCount": 1
     },
     {
