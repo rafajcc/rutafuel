@@ -58,7 +58,7 @@
       "id": "48",
       "name": "Bizkaia",
       "slug": "bizkaia-48",
-      "stationCount": 133
+      "stationCount": 132
     },
     {
       "id": "09",
@@ -178,13 +178,13 @@
       "id": "24",
       "name": "León",
       "slug": "leon-24",
-      "stationCount": 167
+      "stationCount": 166
     },
     {
       "id": "25",
       "name": "Lleida",
       "slug": "lleida-25",
-      "stationCount": 186
+      "stationCount": 185
     },
     {
       "id": "27",
@@ -220,7 +220,7 @@
       "id": "31",
       "name": "Navarra",
       "slug": "navarra-31",
-      "stationCount": 255
+      "stationCount": 254
     },
     {
       "id": "32",
@@ -256,7 +256,7 @@
       "id": "40",
       "name": "Segovia",
       "slug": "segovia-40",
-      "stationCount": 77
+      "stationCount": 76
     },
     {
       "id": "41",
@@ -6454,13 +6454,6 @@
       "stationCount": 7
     },
     {
-      "id": "3635",
-      "name": "Castrocalbón",
-      "slug": "castrocalbon-3635",
-      "provinceId": "24",
-      "stationCount": 1
-    },
-    {
       "id": "3636",
       "name": "Castrocontrigo",
       "slug": "castrocontrigo-3636",
@@ -8019,7 +8012,7 @@
       "name": "Elorrio",
       "slug": "elorrio-7491",
       "provinceId": "48",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "3245",
@@ -11064,7 +11057,7 @@
       "name": "Lesaka",
       "slug": "lesaka-4761",
       "provinceId": "31",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "93",
@@ -11197,7 +11190,7 @@
       "name": "Lleida",
       "slug": "lleida-3916",
       "provinceId": "25",
-      "stationCount": 25
+      "stationCount": 24
     },
     {
       "id": "702",
@@ -18989,13 +18982,6 @@
       "slug": "sentmenat-1128",
       "provinceId": "08",
       "stationCount": 3
-    },
-    {
-      "id": "6021",
-      "name": "Sepúlveda",
-      "slug": "sepulveda-6021",
-      "provinceId": "40",
-      "stationCount": 1
     },
     {
       "id": "2627",

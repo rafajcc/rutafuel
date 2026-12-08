@@ -16,12 +16,12 @@
       "id": "alicante-alacant",
       "name": "Alicante/Alacant",
       "slug": "alicante-alacant-alicante-alacant",
-      "stationCount": 671,
-      "pointCount": 1889,
+      "stationCount": 673,
+      "pointCount": 1893,
       "maxPowerKw": 1000,
       "center": {
-        "lat": 38.4254,
-        "lon": -0.464291
+        "lat": 38.425502,
+        "lon": -0.463869
       }
     },
     {
@@ -88,24 +88,24 @@
       "id": "balears-illes",
       "name": "Balears, Illes",
       "slug": "balears-illes-balears-illes",
-      "stationCount": 537,
-      "pointCount": 1035,
+      "stationCount": 538,
+      "pointCount": 1037,
       "maxPowerKw": 350,
       "center": {
-        "lat": 39.612999,
-        "lon": 2.926262
+        "lat": 39.613673,
+        "lon": 2.927958
       }
     },
     {
       "id": "barcelona",
       "name": "Barcelona",
       "slug": "barcelona-barcelona",
-      "stationCount": 1539,
-      "pointCount": 5214,
+      "stationCount": 1540,
+      "pointCount": 5226,
       "maxPowerKw": 400,
       "center": {
-        "lat": 41.483044,
-        "lon": 2.105638
+        "lat": 41.482941,
+        "lon": 2.105656
       }
     },
     {
@@ -853,12 +853,12 @@
       "name": "Alacant/Alicante",
       "slug": "alacant-alicante-alicante-alacant-alacant-alicante",
       "provinceId": "alicante-alacant",
-      "stationCount": 90,
-      "pointCount": 278,
+      "stationCount": 91,
+      "pointCount": 280,
       "maxPowerKw": 350,
       "center": {
-        "lat": 38.366498,
-        "lon": -0.472041
+        "lat": 38.366689,
+        "lon": -0.472234
       }
     },
     {
@@ -1087,12 +1087,12 @@
       "name": "Benidorm",
       "slug": "benidorm-alicante-alacant-benidorm",
       "provinceId": "alicante-alacant",
-      "stationCount": 31,
-      "pointCount": 87,
+      "stationCount": 32,
+      "pointCount": 89,
       "maxPowerKw": 150,
       "center": {
-        "lat": 38.543912,
-        "lon": -0.129256
+        "lat": 38.543645,
+        "lon": -0.130063
       }
     },
     {
@@ -3869,12 +3869,12 @@
       "name": "Ciutadella de Menorca",
       "slug": "ciutadella-de-menorca-balears-illes-ciutadella-de-menorca",
       "provinceId": "balears-illes",
-      "stationCount": 21,
-      "pointCount": 63,
+      "stationCount": 22,
+      "pointCount": 65,
       "maxPowerKw": 150,
       "center": {
-        "lat": 39.981635,
-        "lon": 3.833291
+        "lat": 39.981345,
+        "lon": 3.833551
       }
     },
     {
@@ -4467,12 +4467,12 @@
       "name": "Barcelona",
       "slug": "barcelona-barcelona-barcelona",
       "provinceId": "barcelona",
-      "stationCount": 586,
-      "pointCount": 2493,
+      "stationCount": 587,
+      "pointCount": 2505,
       "maxPowerKw": 175,
       "center": {
-        "lat": 41.394587,
-        "lon": 2.160624
+        "lat": 41.394468,
+        "lon": 2.160577
       }
     },
     {
@@ -7290,7 +7290,7 @@
       "provinceId": "burgos",
       "stationCount": 3,
       "pointCount": 6,
-      "maxPowerKw": 22,
+      "maxPowerKw": 7.4,
       "center": {
         "lat": 42.238707,
         "lon": -3.626668
@@ -14193,7 +14193,7 @@
       "provinceId": "guadalajara",
       "stationCount": 2,
       "pointCount": 4,
-      "maxPowerKw": 22,
+      "maxPowerKw": 14,
       "center": {
         "lat": 40.816982,
         "lon": -3.481538
@@ -22019,7 +22019,7 @@
       "provinceId": "salamanca",
       "stationCount": 1,
       "pointCount": 2,
-      "maxPowerKw": 7,
+      "maxPowerKw": 7.3,
       "center": {
         "lat": 41.26688,
         "lon": -6.46886
@@ -23423,7 +23423,7 @@
       "provinceId": "soria",
       "stationCount": 2,
       "pointCount": 4,
-      "maxPowerKw": 7,
+      "maxPowerKw": 7.3,
       "center": {
         "lat": 41.572175,
         "lon": -3.201125
@@ -27269,12 +27269,12 @@
       "name": "Tordesillas",
       "slug": "tordesillas-valladolid-tordesillas",
       "provinceId": "valladolid",
-      "stationCount": 11,
-      "pointCount": 98,
+      "stationCount": 10,
+      "pointCount": 94,
       "maxPowerKw": 360,
       "center": {
-        "lat": 41.575605,
-        "lon": -4.864987
+        "lat": 41.567883,
+        "lon": -4.878298
       }
     },
     {
@@ -27295,12 +27295,12 @@
       "name": "Valladolid",
       "slug": "valladolid-valladolid-valladolid",
       "provinceId": "valladolid",
-      "stationCount": 81,
-      "pointCount": 196,
+      "stationCount": 82,
+      "pointCount": 200,
       "maxPowerKw": 400,
       "center": {
-        "lat": 41.643047,
-        "lon": -4.733433
+        "lat": 41.643166,
+        "lon": -4.733414
       }
     },
     {

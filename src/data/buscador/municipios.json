@@ -12557,20 +12557,6 @@
     ]
   },
   {
-    "id": "3635",
-    "name": "Castrocalbón",
-    "slug": "castrocalbon-3635",
-    "provinceId": "24",
-    "provinceName": "León",
-    "provinceSlug": "leon-24",
-    "stationCount": 1,
-    "lat": 42.196972,
-    "lon": -5.981278,
-    "postalCodes": [
-      "24760"
-    ]
-  },
-  {
     "id": "3636",
     "name": "Castrocontrigo",
     "slug": "castrocontrigo-3636",
@@ -15790,9 +15776,9 @@
     "provinceId": "48",
     "provinceName": "Bizkaia",
     "provinceSlug": "bizkaia-48",
-    "stationCount": 3,
-    "lat": 43.130352,
-    "lon": -2.55875,
+    "stationCount": 2,
+    "lat": 43.130389,
+    "lon": -2.555764,
     "postalCodes": [
       "48230"
     ]
@@ -22035,9 +22021,9 @@
     "provinceId": "31",
     "provinceName": "Navarra",
     "provinceSlug": "navarra-31",
-    "stationCount": 3,
-    "lat": 43.260907,
-    "lon": -1.690373,
+    "stationCount": 2,
+    "lat": 43.264111,
+    "lon": -1.694958,
     "postalCodes": [
       "31770"
     ]
@@ -22306,9 +22292,9 @@
     "provinceId": "25",
     "provinceName": "Lleida",
     "provinceSlug": "lleida-25",
-    "stationCount": 25,
-    "lat": 41.620758,
-    "lon": 0.632379,
+    "stationCount": 24,
+    "lat": 41.620524,
+    "lon": 0.631198,
     "postalCodes": [
       "25001",
       "25002",
@@ -38358,20 +38344,6 @@
     "lon": 2.137028,
     "postalCodes": [
       "08181"
-    ]
-  },
-  {
-    "id": "6021",
-    "name": "Sepúlveda",
-    "slug": "sepulveda-6021",
-    "provinceId": "40",
-    "provinceName": "Segovia",
-    "provinceSlug": "segovia-40",
-    "stationCount": 1,
-    "lat": 41.298722,
-    "lon": -3.744833,
-    "postalCodes": [
-      "40300"
     ]
   },
   {

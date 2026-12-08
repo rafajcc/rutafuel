@@ -1,16 +1,16 @@
 {
   "dataVersion": 2,
-  "generatedAt": "2026-12-08T12:40:14.169Z",
+  "generatedAt": "2026-12-08T14:48:34.566Z",
   "sources": [
     {
       "id": "MINETUR",
       "url": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-      "fetchedAt": "2026-12-08T12:40:32.941Z",
+      "fetchedAt": "2026-12-08T14:49:05.749Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-12-08T13:40:14",
-      "sourceUpdatedAtRaw": "08/12/2026 13:40:14",
-      "recordsReceived": 11548,
-      "recordsProcessed": 11547,
+      "sourceUpdatedAt": "2026-12-08T15:48:35",
+      "sourceUpdatedAtRaw": "08/12/2026 15:48:35",
+      "recordsReceived": 11543,
+      "recordsProcessed": 11542,
       "recordsDiscarded": 1,
       "recordsWithoutCoordinates": 1,
       "duplicateRecords": 0
@@ -18,12 +18,12 @@
     {
       "id": "RIPREE",
       "url": "https://energia.serviciosmin.gob.es/Ripree/ExportarInstalaciones/GenerarExcel",
-      "fetchedAt": "2026-12-07T14:04:20.865Z",
+      "fetchedAt": "2026-12-08T14:51:40.535Z",
       "status": "active",
-      "sourceUpdatedAt": "2026-12-07T15:02:35",
-      "sourceUpdatedAtRaw": "20261207_150235",
-      "recordsReceived": 43416,
-      "recordsProcessed": 12178,
+      "sourceUpdatedAt": "2026-12-08T15:49:52",
+      "sourceUpdatedAtRaw": "20261208_154952",
+      "recordsReceived": 43436,
+      "recordsProcessed": 12182,
       "recordsDiscarded": 0,
       "recordsWithoutCoordinates": 0,
       "duplicateRecords": 0
@@ -31,9 +31,9 @@
     {
       "id": "OCM",
       "url": "https://api.openchargemap.io/v3/poi/",
-      "fetchedAt": "2026-12-07T14:00:52.306Z",
+      "fetchedAt": "2026-12-08T14:48:34.566Z",
       "status": "skipped",
-      "note": "OCM no refrescada en esta ejecución",
+      "note": "OCM_API_KEY no configurada; fuente opcional omitida",
       "recordsReceived": 0,
       "recordsProcessed": 0,
       "recordsDiscarded": 0,
@@ -43,18 +43,18 @@
   ],
   "validation": {
     "ok": true,
-    "checkedAt": "2026-12-08T12:40:14.169Z",
+    "checkedAt": "2026-12-08T14:48:34.566Z",
     "checks": [
       {
         "name": "registros-mínimos",
         "ok": true,
-        "detail": "11547 estaciones válidas",
+        "detail": "11542 estaciones válidas",
         "severity": "error"
       },
       {
         "name": "identificadores-únicos",
         "ok": true,
-        "detail": "11547 IDs únicos para 11547 estaciones",
+        "detail": "11542 IDs únicos para 11542 estaciones",
         "severity": "error"
       },
       {
@@ -96,37 +96,37 @@
       {
         "name": "variación-vs-anterior",
         "ok": true,
-        "detail": "0.13% de variación respecto a 11562 estaciones",
+        "detail": "0.04% de variación respecto a 11547 estaciones",
         "severity": "error"
       },
       {
         "name": "fecha-fuente-no-regresiva",
         "ok": true,
-        "detail": "fuente anterior 2026-12-08T02:02:14, actual 2026-12-08T13:40:14",
+        "detail": "fuente anterior 2026-12-08T13:40:14, actual 2026-12-08T15:48:35",
         "severity": "warning"
       },
       {
         "name": "fichero-maestro",
         "ok": true,
-        "detail": "estaciones.json con 11547 registros",
+        "detail": "estaciones.json con 11542 registros",
         "severity": "error"
       },
       {
         "name": "índices-generados",
         "ok": true,
-        "detail": "52 índices de provincia, 3264 de municipio",
+        "detail": "52 índices de provincia, 3262 de municipio",
         "severity": "error"
       },
       {
         "name": "índices-coherentes",
         "ok": true,
-        "detail": "11547 estaciones indexadas",
+        "detail": "11542 estaciones indexadas",
         "severity": "error"
       },
       {
         "name": "buscador-coherente",
         "ok": true,
-        "detail": "3264 entradas de búsqueda, 0 inválidas",
+        "detail": "3262 entradas de búsqueda, 0 inválidas",
         "severity": "error"
       },
       {
@@ -138,13 +138,13 @@
       {
         "name": "cargadores-registros-mínimos",
         "ok": true,
-        "detail": "12178 estaciones de recarga válidas",
+        "detail": "12182 estaciones de recarga válidas",
         "severity": "error"
       },
       {
         "name": "cargadores-ids-únicos",
         "ok": true,
-        "detail": "12178 IDs únicos para 12178 estaciones",
+        "detail": "12182 IDs únicos para 12182 estaciones",
         "severity": "error"
       },
       {
@@ -168,13 +168,13 @@
       {
         "name": "cargadores-fichero-maestro",
         "ok": true,
-        "detail": "cargadores/estaciones.json con 12178 registros",
+        "detail": "cargadores/estaciones.json con 12182 registros",
         "severity": "error"
       },
       {
         "name": "cargadores-índice-coherente",
         "ok": true,
-        "detail": "12178 estaciones indexadas por provincia",
+        "detail": "12182 estaciones indexadas por provincia",
         "severity": "error"
       },
       {
@@ -186,7 +186,7 @@
       {
         "name": "cargadores-índices-coherentes",
         "ok": true,
-        "detail": "24356 registros indexados para 12178 estaciones",
+        "detail": "24364 registros indexados para 12182 estaciones",
         "severity": "error"
       },
       {
@@ -204,7 +204,7 @@
       {
         "name": "cargadores-estadísticas-coherentes",
         "ok": true,
-        "detail": "12178 estaciones en estadísticas",
+        "detail": "12182 estaciones en estadísticas",
         "severity": "error"
       },
       {
@@ -222,7 +222,7 @@
       {
         "name": "cargadores-variación-vs-anterior",
         "ok": true,
-        "detail": "0.00% de variación respecto a 12178 estaciones de recarga",
+        "detail": "0.03% de variación respecto a 12178 estaciones de recarga",
         "severity": "error"
       },
       {
@@ -234,7 +234,7 @@
       {
         "name": "rutas-indice-coherente",
         "ok": true,
-        "detail": "11547 gasolineras y 12178 cargadores en 926 celdas",
+        "detail": "11542 gasolineras y 12182 cargadores en 926 celdas",
         "severity": "error"
       },
       {
@@ -246,14 +246,14 @@
     ]
   },
   "totals": {
-    "stations": 11547,
+    "stations": 11542,
     "provinces": 52,
-    "municipalities": 3264,
+    "municipalities": 3262,
     "discarded": 1,
     "duplicates": 0,
     "withoutCoordinates": 1,
-    "chargingStations": 12178,
-    "chargingPoints": 36204,
+    "chargingStations": 12182,
+    "chargingPoints": 36222,
     "chargingDuplicates": 0,
     "malformedRipreeRows": 0
   }
