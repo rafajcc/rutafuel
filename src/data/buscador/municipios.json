@@ -31162,11 +31162,10 @@
     "provinceId": "36",
     "provinceName": "Pontevedra",
     "provinceSlug": "pontevedra-36",
-    "stationCount": 4,
-    "lat": 42.427931,
-    "lon": -8.682972,
+    "stationCount": 3,
+    "lat": 42.425787,
+    "lon": -8.692815,
     "postalCodes": [
-      "36163",
       "36992",
       "36994"
     ]
@@ -31318,9 +31317,9 @@
     "provinceId": "36",
     "provinceName": "Pontevedra",
     "provinceSlug": "pontevedra-36",
-    "stationCount": 3,
-    "lat": 42.399666,
-    "lon": -8.551463,
+    "stationCount": 2,
+    "lat": 42.395889,
+    "lon": -8.537708,
     "postalCodes": [
       "36820",
       "36828"
@@ -31598,9 +31597,9 @@
     "provinceId": "27",
     "provinceName": "Lugo",
     "provinceSlug": "lugo-27",
-    "stationCount": 2,
-    "lat": 42.812014,
-    "lon": -7.623611,
+    "stationCount": 1,
+    "lat": 42.818889,
+    "lon": -7.629167,
     "postalCodes": [
       "27170"
     ]
@@ -33413,9 +33412,9 @@
     "provinceId": "46",
     "provinceName": "Valencia / València",
     "provinceSlug": "valencia-valencia-46",
-    "stationCount": 19,
-    "lat": 39.490165,
-    "lon": -0.550541,
+    "stationCount": 18,
+    "lat": 39.490509,
+    "lon": -0.549892,
     "postalCodes": [
       "46190"
     ]
@@ -36654,20 +36653,6 @@
     ]
   },
   {
-    "id": "1099",
-    "name": "Sant Quirze de Besora",
-    "slug": "sant-quirze-de-besora-1099",
-    "provinceId": "08",
-    "provinceName": "Barcelona",
-    "provinceSlug": "barcelona-08",
-    "stationCount": 1,
-    "lat": 42.096722,
-    "lon": 2.222861,
-    "postalCodes": [
-      "08580"
-    ]
-  },
-  {
     "id": "1100",
     "name": "Sant Quirze del Vallès",
     "slug": "sant-quirze-del-valles-1100",
@@ -38536,9 +38521,9 @@
     "provinceId": "08",
     "provinceName": "Barcelona",
     "provinceSlug": "barcelona-08",
-    "stationCount": 2,
-    "lat": 41.840236,
-    "lon": 2.253528,
+    "stationCount": 1,
+    "lat": 41.845722,
+    "lon": 2.233944,
     "postalCodes": [
       "08553"
     ]
@@ -39686,20 +39671,6 @@
     ]
   },
   {
-    "id": "1137",
-    "name": "Taradell",
-    "slug": "taradell-1137",
-    "provinceId": "08",
-    "provinceName": "Barcelona",
-    "provinceSlug": "barcelona-08",
-    "stationCount": 1,
-    "lat": 41.883528,
-    "lon": 2.283806,
-    "postalCodes": [
-      "08552"
-    ]
-  },
-  {
     "id": "2391",
     "name": "Tarancón",
     "slug": "tarancon-2391",
@@ -39764,11 +39735,10 @@
     "provinceId": "43",
     "provinceName": "Tarragona",
     "provinceSlug": "tarragona-43",
-    "stationCount": 30,
-    "lat": 41.125093,
-    "lon": 1.229008,
+    "stationCount": 29,
+    "lat": 41.12541,
+    "lon": 1.227985,
     "postalCodes": [
-      "43003",
       "43004",
       "43005",
       "43006",

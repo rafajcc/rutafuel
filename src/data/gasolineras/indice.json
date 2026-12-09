@@ -52,7 +52,7 @@
       "id": "08",
       "name": "Barcelona",
       "slug": "barcelona-08",
-      "stationCount": 800
+      "stationCount": 797
     },
     {
       "id": "48",
@@ -190,7 +190,7 @@
       "id": "27",
       "name": "Lugo",
       "slug": "lugo-27",
-      "stationCount": 130
+      "stationCount": 129
     },
     {
       "id": "28",
@@ -238,7 +238,7 @@
       "id": "36",
       "name": "Pontevedra",
       "slug": "pontevedra-36",
-      "stationCount": 230
+      "stationCount": 228
     },
     {
       "id": "37",
@@ -274,7 +274,7 @@
       "id": "43",
       "name": "Tarragona",
       "slug": "tarragona-43",
-      "stationCount": 233
+      "stationCount": 232
     },
     {
       "id": "44",
@@ -292,7 +292,7 @@
       "id": "46",
       "name": "Valencia / València",
       "slug": "valencia-valencia-46",
-      "stationCount": 652
+      "stationCount": 651
     },
     {
       "id": "47",
@@ -15474,7 +15474,7 @@
       "name": "Poio",
       "slug": "poio-5305",
       "provinceId": "36",
-      "stationCount": 4
+      "stationCount": 3
     },
     {
       "id": "3698",
@@ -15551,7 +15551,7 @@
       "name": "Ponte Caldelas",
       "slug": "ponte-caldelas-5306",
       "provinceId": "36",
-      "stationCount": 3
+      "stationCount": 2
     },
     {
       "id": "5307",
@@ -15684,7 +15684,7 @@
       "name": "Portomarín",
       "slug": "portomarin-4256",
       "provinceId": "27",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "7548",
@@ -16580,7 +16580,7 @@
       "name": "Riba-roja de Túria",
       "slug": "riba-roja-de-turia-7177",
       "provinceId": "46",
-      "stationCount": 19
+      "stationCount": 18
     },
     {
       "id": "4937",
@@ -18165,13 +18165,6 @@
       "stationCount": 1
     },
     {
-      "id": "1099",
-      "name": "Sant Quirze de Besora",
-      "slug": "sant-quirze-de-besora-1099",
-      "provinceId": "08",
-      "stationCount": 1
-    },
-    {
       "id": "1100",
       "name": "Sant Quirze del Vallès",
       "slug": "sant-quirze-del-valles-1100",
@@ -19079,7 +19072,7 @@
       "name": "Seva",
       "slug": "seva-1129",
       "provinceId": "08",
-      "stationCount": 2
+      "stationCount": 1
     },
     {
       "id": "6148",
@@ -19635,13 +19628,6 @@
       "stationCount": 5
     },
     {
-      "id": "1137",
-      "name": "Taradell",
-      "slug": "taradell-1137",
-      "provinceId": "08",
-      "stationCount": 1
-    },
-    {
       "id": "2391",
       "name": "Tarancón",
       "slug": "tarancon-2391",
@@ -19674,7 +19660,7 @@
       "name": "Tarragona",
       "slug": "tarragona-6494",
       "provinceId": "43",
-      "stationCount": 30
+      "stationCount": 29
     },
     {
       "id": "3997",
